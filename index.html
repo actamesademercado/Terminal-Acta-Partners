@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Terminal de Notícias</title>
+<style>
+  :root {
+    --fundo: #07090c;
+    --painel: #0d1116;
+    --linha: #1a2129;
+    --texto: #d5dbe1;
+    --suave: #84909c;
+    --ambar: #ffa028;
+    --alerta: #ff6b5e;
+    --mono: ui-monospace, "SF Mono", "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--fundo);
+    color: var(--texto);
+    font: 14px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+
+  /* Barra superior */
+  header {
+    position: sticky; top: 0; z-index: 1;
+    background: var(--painel);
+    border-bottom: 1px solid var(--linha);
+    font-family: var(--mono); font-size: 12px;
+  }
+  .barra {
+    display: flex; flex-wrap: wrap; align-items: center;
+    gap: 6px 14px; padding: 8px 14px;
+  }
+  h1 { margin: 0; font-size: 13px; color: var(--ambar); }
+  #status { margin-left: auto; color: var(--suave); }
+  #status.erro { color: var(--alerta); }
+  #filtro {
+    flex: 1 1 240px; min-width: 0; padding: 6px 10px;
+    background: var(--fundo); color: var(--texto);
+    border: 1px solid #2b3540; border-radius: 2px;
+    font: 13px var(--mono);
+  }
+  #filtro::placeholder { color: var(--suave); }
+  #tags { display: flex; flex-wrap: wrap; gap: 4px; }
+  #tags button {
+    padding: 5px 9px; cursor: pointer;
+    background: none; color: var(--suave);
+    border: 1px solid #2b3540; border-radius: 2px;
+    font: inherit;
+  }
+  #tags button:hover { color: var(--texto); }
+  #tags button[aria-pressed="true"] { background: var(--ambar); border-color: var(--ambar); color: #000; }
+  #total { color: var(--suave); }
+  :focus-visible { outline: 2px solid var(--ambar); outline-offset: 1px; }
+
+  /* Lista */
+  .dia {
+    padding: 5px 14px; color: var(--suave);
+    border-bottom: 1px solid var(--linha);
+    font: 11px var(--mono);
+  }
+  .noticia {
+    display: grid; grid-template-columns: 44px 104px minmax(0, 1fr) 170px;
+    gap: 0 12px; align-items: baseline;
+    padding: 5px 14px;
+    border-bottom: 1px solid var(--linha);
+    color: inherit; text-decoration: none;
+  }
+  .noticia:hover { background: #121820; }
+  .noticia:focus-visible { outline-offset: -2px; }
+  .noticia:visited .titulo { color: #97a2ad; }
+  .hora, .tag, .fonte { font: 12px var(--mono); }
+  .hora { color: var(--ambar); }
+  .tag { color: #6fb7e8; overflow-wrap: anywhere; }
+  .fonte { color: var(--suave); text-align: right; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .corpo { overflow-wrap: anywhere; }
+  .titulo { display: block; }
+  .resumo { display: block; color: var(--suave); font-size: 12px; }
+  .nova .hora::before { content: "●"; position: absolute; margin-left: -11px; font-size: 8px; line-height: 18px; }
+  .vazio { padding: 40px 14px; text-align: center; color: var(--suave); }
+
+  @media (max-width: 680px) {
+    .noticia { grid-template-columns: auto auto minmax(0, 1fr); gap: 2px 10px; padding: 8px 14px; }
+    .corpo { grid-column: 1 / -1; order: 1; }
+    #status { margin-left: 0; }
+    #filtro { font-size: 16px; } /* evita o zoom automático do iOS */
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="barra">
+    <h1>TERMINAL DE NOTÍCIAS</h1>
+    <span id="status" role="status">Carregando…</span>
+  </div>
+  <div class="barra" style="padding-top:0">
+    <input id="filtro" type="search" autocomplete="off" aria-label="Filtrar por palavra-chave"
+           placeholder="Filtrar por palavra-chave ( / )">
+    <div id="tags" role="group" aria-label="Filtrar por tag"></div>
+    <span id="total"></span>
+  </div>
+</header>
+<main id="lista"></main>
+
+<script>
+"use strict";
+
+const INTERVALO = 5 * 60 * 1000;            // auto-refresh: 5 minutos
+const ATRASO_ALERTA = 3 * 60 * 60 * 1000;   // avisa se os dados tiverem mais de 3 h
+const FUSO = "America/Sao_Paulo";
+
+const $ = (id) => document.getElementById(id);
+const fmt = (opcoes) => new Intl.DateTimeFormat("pt-BR", { timeZone: FUSO, ...opcoes });
+const fmtHora = fmt({ hour: "2-digit", minute: "2-digit" });
+const fmtDia = fmt({ weekday: "long", day: "2-digit", month: "2-digit", year: "numeric" });
+const fmtCompleta = fmt({ day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" });
+
+let dados = null;
+let tagAtiva = null;
+let vistas = null;       // links já exibidos, para marcar as novas
+let novas = new Set();
+let falhou = false;
+
+const normalizar = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+
+// Os textos vêm de terceiros: sempre textContent, nunca innerHTML.
+function criar(elemento, classe, texto) {
+  const el = document.createElement(elemento);
+  el.className = classe;
+  if (texto) el.textContent = texto;
+  return el;
+}
+
+function criarNoticia(n) {
+  const a = criar("a", novas.has(n.link) ? "noticia nova" : "noticia");
+  if (/^https?:\/\//i.test(n.link)) a.href = n.link;
+  a.target = "_blank";
+  a.rel = "noopener noreferrer";
+
+  const corpo = criar("span", "corpo");
+  corpo.append(criar("span", "titulo", n.titulo));
+  const resumo = n.resumo_ia || n.resumo;
+  if (resumo) corpo.append(criar("span", "resumo", resumo));
+
+  const fonte = criar("span", "fonte", n.fonte);
+  fonte.title = n.fonte;
+  a.append(
+    criar("span", "hora", fmtHora.format(new Date(n.publicado_em))),
+    criar("span", "tag", n.tags.join(" ")),
+    corpo,
+    fonte,
+  );
+  return a;
+}
+
+function desenharTags() {
+  const tags = [...new Set(dados.noticias.flatMap((n) => n.tags))].sort();
+  if (!tags.includes(tagAtiva)) tagAtiva = null;
+  $("tags").replaceChildren(...[null, ...tags].map((tag) => {
+    const b = criar("button", "", tag ?? "TODAS");
+    b.type = "button";
+    b.setAttribute("aria-pressed", String(tag === tagAtiva));
+    b.onclick = () => {
+      tagAtiva = tag;
+      for (const outro of $("tags").children) outro.setAttribute("aria-pressed", String(outro === b));
+      desenharLista();
+    };
+    return b;
+  }));
+}
+
+function desenharLista() {
+  if (!dados) return;
+  // Vários termos: todos precisam aparecer. Ignora acentos e maiúsculas.
+  const termos = normalizar($("filtro").value).split(/\s+/).filter(Boolean);
+  const visiveis = dados.noticias.filter((n) => {
+    if (tagAtiva && !n.tags.includes(tagAtiva)) return false;
+    const texto = normalizar([n.titulo, n.resumo, n.resumo_ia, n.fonte, ...n.tags].join(" "));
+    return termos.every((t) => texto.includes(t));
+  });
+
+  const linhas = [];
+  let diaAtual = "";
+  for (const n of visiveis) {
+    const dia = fmtDia.format(new Date(n.publicado_em));
+    if (dia !== diaAtual) linhas.push(criar("div", "dia", diaAtual = dia));
+    linhas.push(criarNoticia(n));
+  }
+  if (!visiveis.length) linhas.push(criar("p", "vazio", "Nenhuma notícia corresponde ao filtro."));
+  $("lista").replaceChildren(...linhas);
+  $("total").textContent = `${visiveis.length}/${dados.noticias.length}`;
+}
+
+function desenharStatus() {
+  const quando = dados && new Date(dados.atualizado_em);
+  const atrasado = quando && Date.now() - quando > ATRASO_ALERTA;
+  $("status").className = falhou || atrasado ? "erro" : "";
+  $("status").textContent =
+    (quando ? `Última atualização: ${fmtCompleta.format(quando)} (Brasília)` : "") +
+    (falhou ? `${quando ? " · " : ""}falha ao buscar dados` : atrasado ? " · dados desatualizados" : "");
+}
+
+async function atualizar() {
+  try {
+    const resposta = await fetch("./data/news.json?t=" + Date.now());
+    if (!resposta.ok) throw new Error("HTTP " + resposta.status);
+    const recebidos = await resposta.json();
+    falhou = false;
+    // Só redesenha se algo mudou: preserva rolagem, foco e filtro.
+    if (recebidos.atualizado_em !== dados?.atualizado_em) {
+      dados = recebidos;
+      const links = dados.noticias.map((n) => n.link);
+      novas = new Set(vistas ? links.filter((l) => !vistas.has(l)) : []);
+      vistas = new Set(links);
+      desenharTags();
+      desenharLista();
+    }
+  } catch (erro) {
+    console.error("Falha ao atualizar:", erro);
+    falhou = true;
+    if (!dados) $("lista").replaceChildren(criar("p", "vazio",
+      "Não foi possível carregar data/news.json. Nova tentativa em até 5 minutos."));
+  }
+  desenharStatus();
+}
+
+$("filtro").addEventListener("input", desenharLista);
+document.addEventListener("keydown", (e) => {
+  if (e.key === "/" && document.activeElement !== $("filtro")) {
+    e.preventDefault();
+    $("filtro").focus();
+  } else if (e.key === "Escape" && document.activeElement === $("filtro")) {
+    $("filtro").value = "";
+    desenharLista();
+  }
+});
+
+// Abas em segundo plano têm timers atrasados: ao voltar, busca se já passou do prazo.
+let ultimaBusca = 0;
+function talvezAtualizar(minimo) {
+  if (Date.now() - ultimaBusca < minimo) return;
+  ultimaBusca = Date.now();
+  atualizar();
+}
+setInterval(() => talvezAtualizar(INTERVALO / 2), INTERVALO);
+document.addEventListener("visibilitychange", () => {
+  if (!document.hidden) talvezAtualizar(INTERVALO);
+});
+talvezAtualizar(0);
+</script>
+</body>
+</html>

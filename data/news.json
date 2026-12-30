@@ -1,0 +1,32 @@
+{
+  "atualizado_em": "2026-12-30T19:00:00Z",
+  "noticias": [
+    {
+      "titulo": "[EXEMPLO] Manchete de mercado financeiro aparecerá aqui",
+      "resumo": "Item ilustrativo. Será substituído na primeira execução do GitHub Actions.",
+      "fonte": "Exemplo",
+      "tags": ["MERCADO"],
+      "link": "https://news.google.com/search?q=mercado%20financeiro&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "publicado_em": "2026-12-30T19:00:00Z",
+      "exemplo": true
+    },
+    {
+      "titulo": "[EXEMPLO] Manchete sobre a Selic aparecerá aqui",
+      "resumo": "Item ilustrativo. Será substituído na primeira execução do GitHub Actions.",
+      "fonte": "Exemplo",
+      "tags": ["SELIC"],
+      "link": "https://news.google.com/search?q=Selic&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "publicado_em": "2026-12-30T18:30:00Z",
+      "exemplo": true
+    },
+    {
+      "titulo": "[EXEMPLO] Manchete de tecnologia e IA aparecerá aqui",
+      "resumo": "Item ilustrativo. Será substituído na primeira execução do GitHub Actions.",
+      "fonte": "Exemplo",
+      "tags": ["IA"],
+      "link": "https://news.google.com/search?q=tecnologia%20IA&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "publicado_em": "2026-12-30T18:00:00Z",
+      "exemplo": true
+    }
+  ]
+}
