@@ -1,32 +1,506 @@
 {
-  "atualizado_em": "2026-12-30T19:00:00Z",
+  "atualizado_em": "2026-12-30T23:38:28Z",
   "noticias": [
     {
-      "titulo": "[EXEMPLO] Manchete de mercado financeiro aparecerá aqui",
-      "resumo": "Item ilustrativo. Será substituído na primeira execução do GitHub Actions.",
-      "fonte": "Exemplo",
-      "tags": ["MERCADO"],
-      "link": "https://news.google.com/search?q=mercado%20financeiro&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "publicado_em": "2026-12-30T19:00:00Z",
-      "exemplo": true
+      "titulo": "Empresas adotam GEO para aparecer em respostas de IA",
+      "resumo": "",
+      "fonte": "Portal Chapada Grande",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUzg4SWNtRHFDSnN6Z1U2Tl80Xy1sYnpmWUJnUW9mNWF6aHhPbUE5aURKVlNiR2RXNkxaUWxDVXBVU0c5OGp0S0hCQ2wwQzBGcWpHVDhjaTRhVC0zSXhfUjktR01IUzh4eDFKdVNZS2RRbjZSRlhWTThJYWlkTzd3aTFGLUVDc2hVaVhvUEV6SFVmamxOSnI1eTBxU3hsQQ?oc=5",
+      "publicado_em": "2026-12-30T23:30:38Z"
     },
     {
-      "titulo": "[EXEMPLO] Manchete sobre a Selic aparecerá aqui",
-      "resumo": "Item ilustrativo. Será substituído na primeira execução do GitHub Actions.",
-      "fonte": "Exemplo",
-      "tags": ["SELIC"],
-      "link": "https://news.google.com/search?q=Selic&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "publicado_em": "2026-12-30T18:30:00Z",
-      "exemplo": true
+      "titulo": "Diretor de Tecnologia da Vanguard revela benefícios da IA para investidores",
+      "resumo": "",
+      "fonte": "IDNFinancials",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZkxTTV9VY1VCakZFS09DSV9ZZGpjX1JmVnV5bkdKbEtQZ19pVmZZOExIU1NDcGJjWU1tc0dLd28wQzdINndfbzh2cjd2MDdNeEtSNzRpam1pQUs0OWFQem9QdlRUTGZDc2k1UjdhNG0zMU1vYzhUbGFfTnBlWHZuQWg2bTljU3d0MjJ5TXJDWWpXTTd6aDRzUGN4Vkp1QnJDek4tdDZfWGExOFR2Q0l3aWRrbkJYVVJCd2FIUC0ta21DZw?oc=5",
+      "publicado_em": "2026-12-30T23:20:00Z"
     },
     {
-      "titulo": "[EXEMPLO] Manchete de tecnologia e IA aparecerá aqui",
-      "resumo": "Item ilustrativo. Será substituído na primeira execução do GitHub Actions.",
-      "fonte": "Exemplo",
-      "tags": ["IA"],
-      "link": "https://news.google.com/search?q=tecnologia%20IA&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-      "publicado_em": "2026-12-30T18:00:00Z",
-      "exemplo": true
+      "titulo": "A Enter contra o sistema: como uma startup testou o limite da advocacia com inteligência artificial",
+      "resumo": "",
+      "fonte": "Exame",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9STjZRXzhRZkJDWmdqTDZxOEotUnd5Y2NwU29sYnAwS3ZBOXJncS1yeG54VGNWaW9uMDQyMDh4UWJKTXVkUkdwLXlrU3JrRjd4MmV1X3NaeEhYQVR2ek9KRTVUMUtJcjZTc0FBTG1JQkJVSlE?oc=5",
+      "publicado_em": "2026-12-30T23:03:36Z"
+    },
+    {
+      "titulo": "Tesouro Direto passa de 4 milhões de investidores ativos",
+      "resumo": "",
+      "fonte": "Imprensa 24h",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRUHJpMUxCeWRMbmt0S0UxZEw2NFcwbWRLYzUwQTZNZ0xKLWc2R0xTVjVUQ2JGREVyMm44MTBpcXRFOHJnem9sb3NEVmJKT0JRTFZiQ3JOWDh3NDVpN09keGNGU29fYzNiMVZzSzFNOEI4OFJXZllNQ2ZOZ2wtcmc?oc=5",
+      "publicado_em": "2026-12-30T22:55:13Z"
+    },
+    {
+      "titulo": "Inflação e fragilidade fiscal limitam espaço para queda da Selic em 2027",
+      "resumo": "",
+      "fonte": "Jornal O Sul",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWk05dXhndVQtOGpNYm1JV1NSMFpfR1dpU1p4cE9Fcm1FRzBmbFlXczlQX1BGNUFKaFcwQ2s3SXFFWER3cUVLYl93SmdBRXFaNlpvcEhCMzRtZXJDU0RkRzJPQm80dWNvWG9Xc2t0aTdsdkFtckdLeFc2cks2VHdORzhnUUZfR1RxNXpRdUxwVVdHUWhac2NoYlQ5d2k0Z9IBowFBVV95cUxQclJmOG01WXFsckw4aU0xWlhtSDE4MGVNTVhkSDZlZ25JWUl0d3hQcTZSZHdLd09NcmxzNWU1QkJvbGQ2MFBzWkpYcGtFT3R0dEdpYzJEM3lTeS1XeS14c3BkWlpVSTZORkFVTXBnei1RZy14M0lFSk9yRXMwcDhqdzdpdFBKR1IyRG56OURjTGFsaTFlWGhTQUEwLWE3bmFwTFNz?oc=5",
+      "publicado_em": "2026-12-30T22:55:02Z"
+    },
+    {
+      "titulo": "Selic em 13,75% faz quitar dívidas valer mais que investir o 13º",
+      "resumo": "",
+      "fonte": "Mix Vale",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOb3RVTy1JT2lLR0I4bmIzYWlWSC1ZOHhHNFUyOGpER1EyWlpmeC1nc1V3NXBRcG1mS3UzMXhDX2dfVW9TbFNqU185aG1BMzIwU0FmN1RIVHo2RlowU0ZnN29rSW9XSFdmQnVFaU81alJxOURaWVBFSUxqaDduUTlRTkxnanVkeE55a0pGbVNHSkhocm9aVkpqQ1M2WTkxU2ttS25Z?oc=5",
+      "publicado_em": "2026-12-30T22:54:17Z"
+    },
+    {
+      "titulo": "Tesouro Selic 2031 rende 14,09% e supera Ibovespa, FIIs e ouro em 2026",
+      "resumo": "",
+      "fonte": "ativovirtual.com.br",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWGp2WUJ2Nkdsa2lOV3E5YnNFaUU1VVh4WTBUZHVuOEM2UlRBRUpfaFRKd0dScDExM2pDS0FHcFBBYUNGazhIMS1Ka0o5RlhQRTdSRU9RYnI3dmJwZjZITlNwUnlZUVR0S05CelJEZ1lxdGplaWhzbUJEdjc5bDNUTzZUY1N0by0yWlI2NTdlVnpaakNpOXhJS3FOX0F4a2JMWFVYdUQ2QV8xSTl4MGcwdmxmeno?oc=5",
+      "publicado_em": "2026-12-30T22:20:17Z"
+    },
+    {
+      "titulo": "10 maiores quedas do Ibovespa em 2026: Qual ação mais sentiu o peso da Selic?",
+      "resumo": "",
+      "fonte": "Valor Investe",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOMkp1YzUzQmRzeWhwTXpaT0xRdVZMNk43T1JKQ0VGRUo5Ym9KR1g3NGlhbDlCTm4yRlZvbFRmNG12ekF4WmRSTDV2LXpWampKal9qVlE3a0I3bGhINF9KMExLVWU2RmNYNmM3SjJTRGxrUmFjbWY5RW5CMVJmb2Vwc2V5R3VCXzY5MHA4bVp2c204bFdGVjBnYTV0Y0luNFBUUVVDa2hBSUFqLXVfZ0lkbDk3ZmJZc2gyZE5jWWc3RXpOUXZQZ1dpa1RlYzVKUTUxa3BIUGJuamNScWxEQlVZM1NOS2htYTBYUHBYQ1NEN0JTZjBLTGxlaVVUUFJWNjlrd1HSAZACQVVfeXFMT1hrVzhUZWNKb1dGNG9udUtIbWtKTHBjMG82cS1wQ0oxNXR5YnNZUldrMmN4MjRBZ3dmYS1tOERGSXFndHRfdGtIbzhKQmdpUVczYmFob2hDWm9QQzZ3bDRmb0NoQ08temxIZ1RxaGJXT0tQSTRFSldkLXNjQkJaN3B5SURlaVlMNUNDM05wOUlVX2ZNNDMwOFFZQUlEc1pfV2ctN0NpU0FDWVZxdUUyYWhKODBsUE9tSUtfbXYtNTdRd2pZbmVUTkxqWlo3V1E4eVk0TXlrcmVWMVNUMmN3a09idEY5WUw0MFoxTnhneUxLTlBnOUdTX0xKTG1qcm9VTWoyalo0b0FjdUJRTVk3a0U?oc=5",
+      "publicado_em": "2026-12-30T22:03:43Z"
+    },
+    {
+      "titulo": "Tesouro Selic bate Ibovespa, FIIs e ouro no ranking dos melhores investimentos de 2026; veja a lista",
+      "resumo": "",
+      "fonte": "Money Times",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQT0JyX0dVbmQxa3JORzRhT2NhUVV4V3RHYldua3I1N0tpRkN1c3prcVBVTFBGT3JQYVZQeVRLdld4NUM0ODE3Y0RxbFFUZndpSFVlbXdIcEp5RGlCalF3TFZRVUlub2ZTNUNKY0d1ZTlmemVQVG1qQWZ5TGx3WDU1NnFfdnZKNW1KVXVMeW91d3p2Qm1NUzNtR2ZsRmhfNzhMVDBnc1g1VHM3eVo1bEhnSmtlbHFlTzAtRzFva25R?oc=5",
+      "publicado_em": "2026-12-30T22:01:00Z"
+    },
+    {
+      "titulo": "O que o novo lançamento da OpenAI nos ensina sobre acessibilidade digital?",
+      "resumo": "",
+      "fonte": "Estadão",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZmRSVjJpck1YZHBvbGVsNF9iNG9GSlFaT0h6TlVZMDFyTHBGTFlRWjdJY2pjVmE3WTF6ekQ4ZjF5TXRmR1BWMjZIbG5WMDVIcDV3RUNKajJ3Nk5QekRBUlFnem1JN28wUVhIWkxPSDVmb2x0RVRtOTMxWjlxdTRpUDZtWGVUeEpsUk5kZnlONkh5MHBYX1ptX185eVFJeGdmV0tUYlN3NHNDeWdDaGZlT3JJMjdXVGJ6MExJdWRR0gHDAUFVX3lxTE5GVjl6RGhwdkdnQ2ktY3VzSjlDeE5taE0tSXZ1cmpSYTFuaVU5Zm9pSEg5ZnRySUFham95QUgzVFhhNzdqM0tHY0p4R0Q0LUFrM01RWXdiWWdXa3F2SHhSOHNCVGZJTjdPQ1F1VXBkckhfZmVuV2VGU0d6Y0FULW1HYm5Uay0tdFNPRGlSWDExVkpPRnZkTG4xNjkwN0lSZzdzOU5GWGZEa2Z5LWZFTHhNbTl6Q0Fld2xYaG9qZDE0MTEwcw?oc=5",
+      "publicado_em": "2026-12-30T22:00:00Z"
+    },
+    {
+      "titulo": "Ipea projeta PIB de 1,1% e inflação de 5,3% para 2027",
+      "resumo": "",
+      "fonte": "Imprensa 24h",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5udGVSTGo4SV92UTY5Z1RfTnAzbjMxY1VnbzdXampHQWtoYmljcjFnVTFMUGhnZC11ZkxSY1luc0dHWWVON1J1djAySi1MUm5FVVFFTlMwU1FNWnJwXzJkSHB6Z0QtT1pDRkM0aDJreDFIWEl4VlE?oc=5",
+      "publicado_em": "2026-12-30T21:37:32Z"
+    },
+    {
+      "titulo": "Mercado financeiro: veja o fechamento dos indicadores",
+      "resumo": "",
+      "fonte": "Tribuna do Sertão",
+      "tags": [
+        "MERCADO"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa0YxUURsXzVwNzNHSkVrOTdsbEEzNEpMbHV3SHZaN0EzTHVRTEE1VG02SG9vRWhvOGJGa0U3UHZzb2ZzOUkzTl9rUDNlWWFBWFdjZ3doRHhlaHJfSkRtN2V2Z1NsQ2wxSmJsaENsaXFka2xOdGdmcDdqZG9SdUsySHNUd21fRmdOOEh0RS1SVjRGM29xZlNmMTRHV1hENDZfOEpJamtGNU1sUVBJa3FsQ3BR?oc=5",
+      "publicado_em": "2026-12-30T21:37:00Z"
+    },
+    {
+      "titulo": "Fechamento do mercado financeiro",
+      "resumo": "",
+      "fonte": "Vitória News",
+      "tags": [
+        "MERCADO"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BM0xXSkl1c0JLVG9KaXBxOURyekRYejQzRG9QQ2U3VmpXNWJmaU1VZC1WY0dtNlpMM0c3UGl4MXAxX3AtcWstQ2tKbkpWUnNPYlA2Mnk0VkZFZzRxQ2wxX0tvRC1FRXBlb3VFaTlZaHQ?oc=5",
+      "publicado_em": "2026-12-30T21:37:00Z"
+    },
+    {
+      "titulo": "Bolsas de NY caem com preocupações sobre IA e perspectiva de juros mais altos",
+      "resumo": "",
+      "fonte": "Valor Econômico",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeTNtNGJneUI4ak9HY3NuNWtUMGFUd1dFUk9Gb2NvNzBGQWR0ejdhUlN0bTN6Tk1DR3hyTHYta2NhZVFVTDUtc0tTYlE4Rk1fbDkxeFAxY0pncVJaaVVsdUVLQzhaZTZKU1l5RS11RzBvcTlFaDFLclhWS1lUNjNJZG5zcUV2MnVlSlhhbXZWQ3FacXBNcllGWURkc1lFSTlqT2JuVUJDbnltbE9QTk1oZlF0WHhzUmtMbFhjN0xQX0p2UWlKVl9KbE9XcHVZOWVM0gHfAUFVX3lxTE9DT3BPYlo3ZFBORS1nRWVnSEg3amxmcDg4NkhlV3JDVWlrYnNiZ3JxYnp5MVN5S1E3dFpjblNXNW90R0VMTFZwZnN0aTh6aTZLSDRmNldPVlAtWkFTaExCelBpTS1COUpQZnpGVWJnVG1oZWg5czAwUlhHSUpfSHl6UzNNUjFTUmVpbDVpM2hZaXNaWUpXQS1qSWFPc3dBOUpfVVp2MXpkT1pVdjJNdmNLMGx5NDhiMmZ2em95bmhvWW1rVUtTS3FxX25yM1htaG9rVjJrQ1lTRHZLb3o3OEk?oc=5",
+      "publicado_em": "2026-12-30T21:36:44Z"
+    },
+    {
+      "titulo": "Copom mantém Selic em 13,75% e revela novo diagnóstico",
+      "resumo": "",
+      "fonte": "BNT - Boca no Trombone",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRmVZTFA4S2h2OURzVXBRTm1UVjNab2Z0RkVEZ2VVSllobnYxUHozSUhfbUtVWE9pY1VyWjJWV19TdXdjUTk5RWEyWmlxWEVjallwMjQ1bG91dlA0UTQta29mNW5lTXBmak1FUU5WN3M2YXFZVlFiMkF3LUozTVNnejY2VQ?oc=5",
+      "publicado_em": "2026-12-30T21:34:00Z"
+    },
+    {
+      "titulo": "Tecnologia alagoana usa IA para apontar quais ruas vão alagar antes da chuva cair",
+      "resumo": "",
+      "fonte": "Alagoas Notícia Boa",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQVlCSmRCTTZMckF2UVdFbldFVU02RUYtT3k5c01aajNDYmZlMEdueF95SFhSTUM2R09OazRTdjVJVzg4Ty02bEEyMjhJV1NRZEZ1NmRpZGJWM3dfdkdLd0pnNVdZM1hzTjY2NGdEYjFhSDhxZlB2RnRhbXY4SExFcmxDOHB6aFA1Y1ZoTmxGX2xyREdqRVdabk5aYlFVdEk2RkdIak93TnVUVWcxZW8w?oc=5",
+      "publicado_em": "2026-12-30T21:09:22Z"
+    },
+    {
+      "titulo": "Receita e CFC lançam IA para tirar dúvidas sobre reforma tributária",
+      "resumo": "",
+      "fonte": "Jornal de Brasília",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdWhwNmVhMjFpRXVsMnRMenFiZVk5bWM3YVI1a3ZlOEZIaGFvQmphc0oyX3l4OHJlbTdWNHFFeVpid3ZSRlZac0JqZjVyMVRKSkpUdW80YkRmdGRFT3ZtR292MjQ1dTNTMW1kTkVoWG1PeVIxc2VSTmllRjFpczk0OW92TWlTZlZQalEyVEFrYk0zV0VnTjdHeXRzS0pmYzFvSFhTcThEaTBfUkRMVlRyUWlLMkNxQ3llcXNiRFVkTVpHdHpUZEIyVWNOdw?oc=5",
+      "publicado_em": "2026-12-30T21:05:37Z"
+    },
+    {
+      "titulo": "Dívidas da CSN podem cair, mas vencimentos bilionários desafiam 2027",
+      "resumo": "",
+      "fonte": "Crusoé",
+      "tags": [
+        "MERCADO"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wUVd5UDJXX0RlZU10R2QwTHBrZVhNQ1JZanJhUWhrUEpqcm9tdzJTY2JremN2MHJnTEN1ZUwzcnp1NVZ1RnVlN044QXNrWTRYc213ZWtvVmVlZXA2Z3loV2NHOVZmWVF3UmJpUw?oc=5",
+      "publicado_em": "2026-12-30T21:04:00Z"
+    },
+    {
+      "titulo": "Entenda quem é Alexandr Wang, o chefe de IA da Meta que chamou humanos de \"estúpidos\" e depois pediu desculpas",
+      "resumo": "",
+      "fonte": "Valor Econômico",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNHc3Z2lHcVBtRGQ2QXJjcDQ5TTdZSGE5M0J5Y1NFS0VmQ3VPeTdRXzBSNmFFWlRjS0ZyNEVvVFRYWEZLX2w4QXV6M0kwR0t5MkZsUnhkcVJhSUlzMGZnbVNoM3ljdUJMWUZ6M1FUWGNzMDFlbDlHSERNUy1Cd2tvajhETTFuSWpQYTVadlo2Z2pVTF96S2JpbmRiV0RlLW95SVY5dlNzM3VGWWNYVkdUZmtjblNqZjZYODNnNFQyRjZXblpHS2hfYWhCYmFQQ0U0MDZwU0Q4WUNpRFN5TGpVOGtvaDh1QUFYZm5DSXJLONIB_gFBVV95cUxORDM1VmstWXJHLXNwOU00SUlPZmdEZzJhUV85azBRNnRVdEcwRUxUdHQ5MGxnSHZzVG1vMHZLcWpRdlZyRjlrVFBvZXRCbkpsVkZMTWNDTFBZbThqWWFxc2FNUC15anlnS0p4bGdJRF9rbnU5NmEzYjhaMjhOQ1FMUU1RZjFiMUNCRENkbGdnQkVwVjVkYml0Y0pQd3o3Qzd5YU5ZS3pCbnpuMG9hUDByQ2V6Q3M3LWlOUFdGVkZya0hGMkJFU0lUQ3AtNzJjWGZ3elVBV3hIc2lnR1BsTzZPMzFOOUFfSmFHX2RSdFFiSTVKQlgwUlRUZGdpZUYzQQ?oc=5",
+      "publicado_em": "2026-12-30T21:02:26Z"
+    },
+    {
+      "titulo": "Bolsa, dólar, Selic e bitcoin: o que o mercado acertou e errou nas previsões para 2026",
+      "resumo": "",
+      "fonte": "Estadão",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOOC1YaXB5Z1h3aUZrWU5zTUdQbWRPRXQtWXZnRXkyYkZRWTkzTFAwSGprUFpIREd5NndFZ3pEUlV0NW5ScG9XamZyVmNseVBGUndINjZDcGVyVjh6RHluMTlxNzB1aE1fY3d1NnVwNkd1N3laWEc3WVFBTzR5QlJ0eUtaZjRXQnFndFdWWXowR21WM0ZGTG45UWFfYVAtVnU1a29Bdy10OF9nZ2owYnFuSGc4THpKZEJ5eUZSWmk1d0NNT19wajd3c0hkcGYwRUVkUkZ4SHI0cW8zVW8wQnFqTENFOXA?oc=5",
+      "publicado_em": "2026-12-30T21:02:20Z"
+    },
+    {
+      "titulo": "IA: Os momentos mais impressionantes (e assustadores) da inteligência artificial em 2026",
+      "resumo": "",
+      "fonte": "VEJA",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPT0tKUlJNWVY2LXNkNzUtNDFIOEZnNDVOeDVFZC1ZVjlBU3lqdk8zdHR5dDJhYW11dlI3cmxmQ1RRakU5ZHRseFd3S3RxU1RqYmo4Y1hmRmZsRmIyMzN2MzJQM2JoQVZ0QWZ2ZTBfZDNzYlI1MWJuSmlOem41Z1pGQ29memdsWUNxdlhzbW9DbDVySjZKME1YRHJuSktWZ1dTYm9ISm5lMXlCTVlBVVJVNVpLQWVRSmx3clRlOExvTWE?oc=5",
+      "publicado_em": "2026-12-30T20:55:30Z"
+    },
+    {
+      "titulo": "Síndrome dos juros altos: uma patologia da economia brasileira",
+      "resumo": "",
+      "fonte": "AEPET",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNc2tDZ0pzcjZpY0VoWUxpNmhuVC00T1BGZVJKaHdvQjZLVTFjOVZzdm55UFo3ZElFdV9iNy1nekw2NzZqc0xRbF9CcDVXb3ZLY21qWUxBeGVQeFZOVk4xYzJjdVdYTEJhc2pmakswd3lLR3BhM0FMTmZaTW85TDlJdjNrd0JZZF90MDJMcXZQbzlZMFFY?oc=5",
+      "publicado_em": "2026-12-30T20:54:27Z"
+    },
+    {
+      "titulo": "Avanços da IA em 2026: Inovações e Desafios Relevantes",
+      "resumo": "",
+      "fonte": "Jornal Brasília Capital",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVnY2enhNVnpRUlBhNTdjUU9OVnhYemlUZ3g1Y0lvcGk4MmNEQzFSb1Rzb1JvQTZ1S29aTkpXRldLN0xZa3BnUUQ4aVRTUUQzZnpwcDRNQzdKOW1ZeUZPWFdFTXVfcXVVeEJnaDctWUl4SWFobWhsRWM5X2hpMjEtNmNsaGZiNm8?oc=5",
+      "publicado_em": "2026-12-30T20:42:00Z"
+    },
+    {
+      "titulo": "A próxima fronteira da liderança: como gerir equipes de pessoas e agentes de IA",
+      "resumo": "",
+      "fonte": "Startups",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdENTRXZwVG8zdUVibFJsSEpoazBYNEJ0WjZoTHEtVE84aFlSUko1ZmQ4bVNkWkdzanR4bDN3YVBHR2tZcjl3bjFZNFBjeC14M3c0QlROdHJabVRfamlJRWNObTBwY3ZmQzBMbU9FLVpZM1d0ZFVoMnlHYWg0dFltMlF0V2JDN1BFQjJKRnN0OFVfYXNXR19CQ184dVRRRGpEQXg1ajFjSWUzOWpSeVVn?oc=5",
+      "publicado_em": "2026-12-30T20:16:00Z"
+    },
+    {
+      "titulo": "Dos algoritmos à ética: China prepara lei abrangente sobre IA",
+      "resumo": "",
+      "fonte": "Brasil 247",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRW05bFFFS245ZE9ZWTlXcXZUU3lqUTRiemwzV0FuaDY0Mm9hSjZaenNaMjdDTE8wVHJMaDRQY2szRXAySW1JN3JsRmlDMF9TSXJMYXlXUEtmUXpaOWNrLW9td09DbzdDMXowaE1Lbmk5dDZqS0ZxS0JzLWQyTU1CX0dWSGo4TjBJcGphR0ZNTnRYOXFEUUJVZzdvdG8?oc=5",
+      "publicado_em": "2026-12-30T20:07:53Z"
+    },
+    {
+      "titulo": "Futuro da tecnologia: cinco tendências para entender sem complicação",
+      "resumo": "",
+      "fonte": "Portal UAI",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbTlNWGV0U09VNFVmbUF2MHBoR2RTOXR4RTMxWlRVWXBwQWRkdGJZZTkxX1VzbFpsRVZmcVBSQWNfcTdfVk1lYUdLclVwWHdpbHZuX0JLNTU0TE9rRmZZcnl5c0J0YVNKbmFNcXdHR3VQeXZqODhMdFlPMkFUcWMtbUp5TTE5bUdHWUx3emg0TTVKeWIydmtxRWlkenF3OXdNOU5sU05RZ0dtY3ZFU29SU29FVmPSAboBQVVfeXFMUHVxYlJ1czNZWFpWcmZBb29KRWRlRXRTaFAxQU5FUGlJRGRxQjkweGREbUtVNzUxemhGOEFscE5CcTJ6NldUOE9MQUtvNkJLcTdVOEhKcHlraDQtWllKQXFjVmdnYnloR29Ka19lOEI5dURCWW5yejBOeHd3YmE2MkdDdUdjQmlrVlZEb25IRXMwaUdaOFVOQmdLVW9GNmdrak1LUC1YLXlfTTY1Y1hsenRGaWN6dWZjUzR3?oc=5",
+      "publicado_em": "2026-12-30T19:58:40Z"
+    },
+    {
+      "titulo": "Futuro da tecnologia na planilha: o que a IA mudou no Excel",
+      "resumo": "",
+      "fonte": "Portal UAI",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZ19fOVJxRTZ1LXlyeUwyUnFWZ3VJendaUmpJMk1nQTdYTktzdmxPeU1tVnR1SjFHN3BoTHBXMlpxOFZZLURpMVVJTDMtU0l3bml4WTFIRW5CcWFqQ202X3o1TlBpNFhxbWVtWDRQWDFOc3Z5eHBxUkFXaEp6SE1sUTYwdEJwblplWnhlTmNSLXdfdHdHN0JCNjF0M0FrcUM3OWIwRHlSU2FEWFd5TEFEQW42YU13Q1Z5Y0tqVjE1akNxMGtMWGpHa3M0VQ?oc=5",
+      "publicado_em": "2026-12-30T19:58:39Z"
+    },
+    {
+      "titulo": "IFB está com 90 vagas abertas para cursos gratuitos online",
+      "resumo": "",
+      "fonte": "LeiaJá",
+      "tags": [
+        "MERCADO"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRHk3ZENTTGlicURmekxOcDVWX0hkYnNuOE5zU2dkV2d4XzlrTUNXZExsR1FKMVB2VHdQTXB0VVVpZUp6UVZ2RmV0U1B1TThVY3g3OE1qSnB2UlN4UjhqalNzNHdyTmpjMGF1bHd0T3gxQ1JpZGM5M0RqT0JoVldlbE96dXJEQVJmSUNjcEVJSXR2VDB6UVpNR1k3VlJpcVhhbFRCQzhBcmhJMWh5Yl9fZjBvNlJ5TFZlUlU5bnJ4Q2c0blVVZ0NienBXNEFsclAtXzF1WVhqa3ZEaGN2cC04?oc=5",
+      "publicado_em": "2026-12-30T19:56:00Z"
+    },
+    {
+      "titulo": "Inteligência artificial, deepfakes e o poder tecnológico",
+      "resumo": "",
+      "fonte": "O Tempo",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQU9VOWhjNTFrdEZtOWYxaVJJbzVUblZfLVdRR0NrVnRPSE94eVV5NFZWMGEzbS1wYUprTmhnRy1nbGtkWWVic2JrNENJaG0wLXBsMnVBVEFmVzF1RXZTdGJnX3Z3b294dXpObTYwbWNhOVpWZTdvOEhQTEYzZWJuN1V4cWRxLXN3Qlhxby15dzBTQ0JBM3RXSDRsYm9ZWUtXWFMtdFk2NkVuSEpFTGgzN1lFNEVtT1dhaXg0?oc=5",
+      "publicado_em": "2026-12-30T19:55:01Z"
+    },
+    {
+      "titulo": "Chefe da IA da Meta insulta humanos e pede desculpa",
+      "resumo": "",
+      "fonte": "MaisTecnologia",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcXAtYkZXMy02eF9fQV9sQ0FJYzN2a0c3Rk9HdndzNDd5blc0RGM4YlA5TDlXRURGUm9rbzRRb1F2dmE4alVUd1AybFdpSXBrcDZXU0hHczVlUE5nY25oZmN4ampCUFBGVkUzbW1uLWFyLW1ZMWdaUldQd2txOUNEVUx2eGlaT1QzaXBN?oc=5",
+      "publicado_em": "2026-12-30T19:52:00Z"
+    },
+    {
+      "titulo": "Tem um pequeno negócio? SP oferece cursos gratuitos de inteligência artificial e vendas pelas redes sociais",
+      "resumo": "",
+      "fonte": "Espaço do Povo",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMWFYa01wVGRabEdWVjZIdEE2SVBjUy1iSUoxS3BsWjZ1c2ZCUWVSdmQyMl9scXM3U25DSlV5dXlFcEJrN2tJQTc1aG01UVZaREx0V3Jva19XRG5oZ3VULUtfZWxNblk3ckJLbW9oRTViSE44SUFiak42cjRGUGpSa3FlNmNrRXBFT0E4Q0ZFSUlQdlV3THhtOUotQ3EzUnhFRUpJN2hqVDlvS0NkN1BZQWxuQ1pLVkhMMkR2Z3NvTno1YmVzdUtRQWM4SVIxd2hZ?oc=5",
+      "publicado_em": "2026-12-30T19:39:44Z"
+    },
+    {
+      "titulo": "IA chinesa mais barata: o que os líderes precisam saber sobre o novo modelo da Moonshot AI",
+      "resumo": "",
+      "fonte": "Exame",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNT3hCR3ZRUXF0N0FsVUM3VTQwelk2ZVBndHh4cG5KNHlfaEs3RGttWExveFUwVVRxbndKd1IxZVlPYnZxcmRVQzJhLWtlMW54UnhyMHRKSVBQYlpXaUw3QjVoRUVMOUhPUDdndm44d2tNczBUaXdLQUNjWG00U0VKeVY3aDN2M0dJMW5DWi1NN1RIdmxnUU9pTW5NbkMteWFUbGVQNmowMVFKZTdnLWhvdG50YUNnSTNmUUJ5MVVqTlhmbzdXV09XY0xZZHY?oc=5",
+      "publicado_em": "2026-12-30T19:31:57Z"
+    },
+    {
+      "titulo": "Dívida federal com juros variáveis bate recorde de R$ 5 trilhões",
+      "resumo": "",
+      "fonte": "Poder360",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOVBWYkFtYy0tc04xLTB1YmpSWVQwdllvaDNQUDlfS283RVJYdkF3bFVuOG9EMlltNFRMckJ3M2w1SElydmstRlBGalJzLWs4MUR5QnMwLXJaVHp1UUtiSVlWbW1ZWEk1VDYtQ3dLdjBWb05tbTgwNThhZE1VNGlHQTRMamE5Z1hPZk5IVXJKY0JKZUFlOEE3aVAzT21NTDl5SktUN3hJZ2hGck0?oc=5",
+      "publicado_em": "2026-12-30T19:23:55Z"
+    },
+    {
+      "titulo": "Ata do Fed: quase todos os dirigentes veem novas altas de juros em 2027; veja quanto encolhe a distância para a Selic",
+      "resumo": "",
+      "fonte": "melhorinvestimento.net",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9HcmQwbHh5YjVOTF9wRml0Nk1pX29OSjZyNWtHRXVaQThYTTRIa2psWHNLdUhScDdhbWd6MUQ2SHJYaGN3dVlzRC1PaUIwWkd5UVdwVFkwMWFYNHZaa0VTdkZYdkpmeFJVN0xQaERwdWNFZw?oc=5",
+      "publicado_em": "2026-12-30T19:13:43Z"
+    },
+    {
+      "titulo": "Ministro do Trabalho atribui fechamento de vagas à taxa das blusinhas e à Selic",
+      "resumo": "",
+      "fonte": "Blog Jair Sampaio",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdGlpbkMzWDd6UFV5cjJ2Tm0tYzFfWko2MkZLUWJKUXNpcUVTN3RteWJud2xzWW5vb1hNbkhxTzZJQnlIWVhBWmkxc1l4QjZWMVYxeFFvVUFSQnpzV3dfMTlOZnFTUUVFWnZPajBkMTY1M0h0V3JCMG52VzBHcjhiZ284SGxYbHlXdTVWWm1qTjdVeFJxb2QwZ3ZiVzdLNFBSQzVkaE9kdFJ4c3Vx?oc=5",
+      "publicado_em": "2026-12-30T19:12:21Z"
+    },
+    {
+      "titulo": "Vagas de IA e ML em 2026: o que o relatório da Dice mostra",
+      "resumo": "",
+      "fonte": "iMasters",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbzZGUUNiSUZBanAtQzhlWnA0amdEdmRZZUE3MTNKa3VOckNTV0xsMGw4VzZYSzNJcHJTTXdYZGZydWdJQnUyblhzTDJXOXduZWRHUU1oaTZMNTRKekRhTm9tVmI2alIxMjRMRnNZaU96cGw1X1pyLW5rYXJNaHBZek5KdXYxZFFQZVFJMzdRMm92MldrX0VFVXhCazllNmNLLVVMdjVIdWctZw?oc=5",
+      "publicado_em": "2026-12-30T19:05:04Z"
+    },
+    {
+      "titulo": "Alertas de IA elevam procura por criptografia pós-quântica",
+      "resumo": "",
+      "fonte": "Claudio Dantas",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FOHloQXREUDB6VUdQa21vZEptUGRrQURqdmFpY2NINkhZcTNqMG5DdXRtSzA5S3N1bnRUQ1VzeVdWUlUxVTJrVUpTOEc4a19xMVpBQ2gwMGE2cE5XV09pR1VSdFF6TEZ1TVBRNjBpYkNwYTRH?oc=5",
+      "publicado_em": "2026-12-30T18:57:44Z"
+    },
+    {
+      "titulo": "Google diz que ataque ao Gemini foi relevante, mas ainda não explicou por quê",
+      "resumo": "",
+      "fonte": "Times Brasil | CNBC",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS3J5QzJWWGJVb2V4eHhPRjUwMVc4ajN1WjZQS0pMS0JZOHF4R2VHdk93b2Q0NUdSRFBSZ2sxc1dWNlFMNWZjQm1tOHNaZnNjQzBmTms2NDdvSkd0ektoUDVmNWxDN3lydVFFc0FTcHBXTTlYRGJGaTV2bW50dk5obmtKSm5lLUxpdjN5eG9KQnl0d2RENWx0SFpQUXhsV1RzTWozUXJBSlhBZ1kzSTFxNnpjT1A1UQ?oc=5",
+      "publicado_em": "2026-12-30T18:49:00Z"
+    },
+    {
+      "titulo": "GPA (PCAR3) reduz dívida federal de R$ 10,3 bi em 75,9%",
+      "resumo": "",
+      "fonte": "Guia do Investidor",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX2J1eE9Obk1nOEtLV0VaNmJ3U3pMcmplUHFQQVJpZjVicG5kZl9maWNXd3JtbHUwUHM0MGFITGdXYU1JTDBvMmItTEZpSzJmSklvZ282b0FvRnJSbmlfdld4LXp0ZV9qQ1FYTnhGdmRVaHFmTmg3ODhabDY3a0RkWDMzWGE?oc=5",
+      "publicado_em": "2026-12-30T18:48:52Z"
+    },
+    {
+      "titulo": "Ações de tecnologia sobem na Europa no fim de 2026, mas rali de IA esconde fragilidades estruturais para 2027",
+      "resumo": "",
+      "fonte": "BlockTrends",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSFFHNmREejdnQzNWLUVKaDJ1NlJfSENUMEZIY1RKN1ZqQXRTN1NCVmh6MHB5ZDJWQ0ZCVExyUUEtcDJrLTRDaUxMU1N4WXVXWEFmbmhCSk1sdU9vbTJrdW9iZmxRbmViVDhQWC10MUNfS0Uxb2tjcF9CVVN0VVptM0ludVNsVndVU0FyMg?oc=5",
+      "publicado_em": "2026-12-30T18:35:38Z"
+    },
+    {
+      "titulo": "Pesquisa diz que vagas mais difíceis são de IA e software",
+      "resumo": "",
+      "fonte": "Jornal de Brasília",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNb0tLRUFHRUF6cENaUzFnZG0tb3d5SDJkZHU4T09IaElXbFJvMjU3eDE4S3FLY243TXBJdVctdTAzNFYtNFdXZ016bTE1d1JrTjRIZ1MzOXVlTlZtdTV2eFJicng3NHBObm9USFBtMkNaU0w1N3lRb0l0cEt1eWhycW12aG82UVYyMWl5Y2NhZjM3clpwY21tcEJSMWk4Yjc1SnRKSVM4MnF0enV2M01PQXNpaEhsam94RlppNDBn?oc=5",
+      "publicado_em": "2026-12-30T18:32:58Z"
+    },
+    {
+      "titulo": "4 tendências da inteligência artificial em 2027",
+      "resumo": "",
+      "fonte": "Nexo Jornal",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUEY5b1NZVFBleXpWb1RBTjNtOFVkYzE4ejdjYTROZXdIaDQwZDV0YTlrTWxFNmRoQjJWdmJvbU1CTy1xR0RfZFBvb1RPT0gyN0pwYlprTEF5X0ZkU2FaUWRzd1Zaa3RFM3VjTWZJMkd5enMwQjYyVksyNGtpeC1RZFhnQW1fMVZNTE9TSDAtUnc0UTZMeWh2cTlWWUUzeWR0Szdr?oc=5",
+      "publicado_em": "2026-12-30T18:30:39Z"
+    },
+    {
+      "titulo": "Tesouro Nacional reduz em 58% vendas de títulos longos em 2026. Papéis atrelados à Selic ganham espaço",
+      "resumo": "",
+      "fonte": "ADVFN",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSDY5WFQ3emVBa0cwMThGZGk5bXNXazZDZmdzbmVobllPUXZGTkJDS1lhNmptUmFPTWhhNFY5Nk95MTZ3VW5lSTZOcklMeGZtcldJam9vS0tGdGJiV1ZNZFhNa043Q2VyZEVKZEYzcWhBendHMmhnXzRwSEcwSDhNa3hudFBtNWNoR2NYcDJmak02aW5fYmE1eHhMZWhqXzhvODh2dnV4RzdoRF9Mc2pjODBxQzJmd1JqN2g4NmtlLTB1czBFdVlLcC1EU2VSRjBTYmc?oc=5",
+      "publicado_em": "2026-12-30T18:19:17Z"
+    },
+    {
+      "titulo": "Chefe de IA da Microsoft prevê máquinas mais inteligentes que qualquer humano até o fim de 2027",
+      "resumo": "",
+      "fonte": "Exame",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeDNLbDQ5b2xNOVdVdFpHanV5aE1QNndpZlgzQVdEMFZCakpnZHR1MXkxQTVBVjZyTXJHNnZyNXBhaXpFM2VtNExGNWlLVFNWY3BQU0tRMF9TWjhIRVZId0RsQlpjQ0xRWTAwMUtOV29GeUJSdTYxRFUwR2Nhb3VhUmZTV2dwQlFabS0xVW9BVGlQMzhKOV83b1hkWTgyMENRVWd2ZF8zRTI5dVFLdjNyakZPOWo1ODJValR3WW9MWjZjMFhrR0hIWERlSENNMkN4S29zVg?oc=5",
+      "publicado_em": "2026-12-30T18:08:43Z"
+    },
+    {
+      "titulo": "IA não substitui o responsável legal na conformidade à LGPD",
+      "resumo": "",
+      "fonte": "TI INSIDE Online",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOWkxMGJuVnBqYXljbVhhTVlSM3c4aENyb3p2LXd2Nzhvd19tdjRCYldzQUVQbFg4ODEtekJ2cUw3RDNhdktaUlhHTVQxcmxoLVRJN2JDaVQxY0t4X3VtTFp0WE5lVUNHamR2SG9fRkY4MlM0ejN1NFVKZGFnZ0k3dDdaeWo5clpiUlI1TmtXM21OTnNYem9EZzRRSQ?oc=5",
+      "publicado_em": "2026-12-30T18:00:24Z"
+    },
+    {
+      "titulo": "Quem é Alexandr Wang? Entenda a polêmica envolvendo o chefe de IA da Meta",
+      "resumo": "",
+      "fonte": "VEJA",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaUtpMW1HQUVwMzZvNDVhN3RBOWlOdkFfRkk3Tl9sLWp1U01oUlhRbHNPTUJON2ozNWpEUm50Tl80QWZMSWdaUDluVGlaQ0FhaDM4ZnVBaXBiWm9pMmczanpPaTZWSWFCeFphMkJmMU9YeDRZaTlHZ0hKNlU0UXNSSFpMQXhtZ0ZWYUhTc1RRSGZxM3VleU53TDEwalRFZDBTMFB6S2dWMXA2RFpVM0VN?oc=5",
+      "publicado_em": "2026-12-30T18:00:06Z"
+    },
+    {
+      "titulo": "Chefe de IA da Meta pede desculpas após áudio vazado com críticas à humanidade",
+      "resumo": "",
+      "fonte": "Fast Company Brasil",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTDNCNmhWOWVwWlNScE9zZHBQZnZmNWZvY0R5UnlkandVbzRCNkhoYjhnT1pVOGhlUFZTSnBQZmI4OW5WcFRfZ0xValYydG93LWREd1RXSjBaSTFraW9tdmpyNTk2V1FTN3owM3JyQUNPYktNUFc1ZHdZSFdzX0FBSENnY2xTa0RoVEZMMWNOa09xdVI5dWZBd21WdnBma1JyR2JuYg?oc=5",
+      "publicado_em": "2026-12-30T17:49:41Z"
+    },
+    {
+      "titulo": "Mercado prevê Selic a 13% ao ano no fim de 2027",
+      "resumo": "",
+      "fonte": "Acia Araçatuba",
+      "tags": [
+        "MERCADO",
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ZMko2ZElPODJRXzlNa0VUbDIzMjB3d2ZFcnBqUkZlbWxjQ3VHNGNQc21ZcWowQ1NrUGRWcmxJWUFudnowNWhkTTUtcWp4dU9zTnQxQnV4OG1CUTYzc0JXZ216YVFSSVpaTTRIX0JTNGdtQV84OEE?oc=5",
+      "publicado_em": "2026-12-30T17:27:23Z"
+    },
+    {
+      "titulo": "Como a China deve reagir às novas restrições dos EUA a chips de IA",
+      "resumo": "",
+      "fonte": "InvestNews",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNLWdXZTVxbzhzdGg3TmxfTEVOS0M5ZEhSZzUycFpNNVJva1lraW4wSHFONF81cExEZmFlbjdCMEJMVjk4QU5UenVqbERJWDNoemllVjNOTnJjNTMxenFHUERWZS1KYlE4VEFkUlpNQ3NXNTNKMWp6MW81aFBVc0I2UFBnRdIBiAFBVV95cUxQTEN1VVhDaV9kejJlS1pTZ0tLcDh5SkJVSkVGVjZpQ0t1LTEzaDdVSG52cUJtYlo0M3N4eE1TLUlEeGtjZERiWHJsRXFTbllpZFUxMll2UW8ydmViT3JNeTAzTGhyNXcwaUZRRW9fTld2eFdRNTdYOG94dzVycm56dlkzVHFQclhr?oc=5",
+      "publicado_em": "2026-12-30T17:08:45Z"
+    },
+    {
+      "titulo": "Chefe de IA da Meta prevê substituição de trabalhadores e diz que Inteligência Artificial será superior aos humanos",
+      "resumo": "",
+      "fonte": "Agenda Capital",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPV0c2REd4anJYdUl2OU1fb2lyeWItSlFXRnBqMVNranZ6YjNUajh5c3V5NFBvR1BDS2x6bzFRWnJESjBLZGdqOEYyUlctUDltN2swTHQwZWdzekp6TjNrRHR6M3REVHBYQTNPY29lZ083Vl94VzhMNXA1d0RNMEpROWpIS0hMZW84VG5RS05IUkhRRVNaa0RlT2JuVktTYUlHRWtoc1k5UEM1MTdEUTYydWlBNjR3aC1INGdUMURwLXFyM1J6YUhZUTNFSHlDOHZxVjEtUnhhY0NpUU9vWnc?oc=5",
+      "publicado_em": "2026-12-30T17:05:37Z"
     }
   ]
 }
