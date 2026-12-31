@@ -1,6 +1,36 @@
 {
-  "atualizado_em": "2026-12-31T22:33:23Z",
+  "atualizado_em": "2026-12-31T23:23:46Z",
   "noticias": [
+    {
+      "titulo": "Poupança perde de novo para o CDI em 2026; veja quanto rendeu",
+      "resumo": "",
+      "fonte": "TV Sim Brasil",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNX29sYjdQLU1BbFBxU2cxV3ZZWklEbURIV0MzekszVWIweFl6Sk4zUlQ5SWZOR3JHdm40M3R5RldhVkM4OF8zZ0NXRmZlUjM5cEhXcUlZUWJQdWdDbTRFaUd1VnZmcUtwRUhaRGg2XzY1TUFoMllCZ2N3SXR6Rnkwei1KRGtWS2Y5bVlWbjZ1TE9PQkZoRmtzVEg2M1M1eVhhcGFtaC1MUExaTmo3ZTA4RWVRY21rRFRz?oc=5",
+      "publicado_em": "2026-12-31T23:19:16Z"
+    },
+    {
+      "titulo": "Poupança rende 8,24% em 2026; R$ 10 mil viram R$ 10.824,20, menos que CDB e Tesouro Selic",
+      "resumo": "",
+      "fonte": "Espaço do Povo",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93eXZBOVNEV21INzQzT0ZuYkVKb1FsYkRhajFnZ3hBaEZqVW1xWnJ3Um0taW5hOGI0MGs4ZnFXRWNadU9HV1J5T2syS3VpV2lMdmFfNEoyREk3QjdFTEg5QVI5ako4eS12?oc=5",
+      "publicado_em": "2026-12-31T22:57:28Z"
+    },
+    {
+      "titulo": "Wall Street encerra 2026 com desempenho morno e incertezas sobre o futuro da IA",
+      "resumo": "",
+      "fonte": "Plantão Brasil",
+      "tags": [
+        "MERCADO"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOckdvZW9GNFFFV3NIN2xROUw5SXlpdUwyeHcwSVJEVHFnRTl1clVUbDV4eFdvejdLaDlPVGN6a0R6SE96elNYS3ItM0dNY3hpMmo0M01JRUVhZXBXTmotRF9NekRad0NhSXRmX3h3ZEZPWkdzRkVIU1dzb3lXYVdhaFJJaWw1YnY4QUJIT2YzR1Z1R2s5S3ZCTnhHblZueGRpb1JSd0MzWmxaTGVQUnMtdjktRC1rRk1aUDFUbS1zMlVIeFE?oc=5",
+      "publicado_em": "2026-12-31T22:54:49Z"
+    },
     {
       "titulo": "PureLink Control leva IA à automação audiovisual",
       "resumo": "",
@@ -463,44 +493,14 @@
       "publicado_em": "2026-12-31T13:50:26Z"
     },
     {
-      "titulo": "Entre ameaças à humanidade e um ponto de viragem: O que dizem os chefes da IA?",
+      "titulo": "Lava-rápidos e estética automotiva: reúso de 80% corta R$ 33,6 mil/ano na conta de água",
       "resumo": "",
-      "fonte": "Tek Notícias",
+      "fonte": "PIRANOT",
       "tags": [
-        "IA"
+        "SELIC"
       ],
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNemlwcmFpTEM4NVMwX3ZJTVhKNnRvMFh1QmZlemRiSmFacTkwMjZXYXkySTQyWXJYWmVyYWYzLVZBbzJLeUZ0ZGp6c3c3LW43M042azc0UDljUWxQajFTclFFREN4WGN1VDlKYjUyTC1YNmlMUloybC1xd2hldTdkaHJnMmR1YUt6UG9uUXdnOUlGS0dwaE9NOUloT0d1RWtfWGhtblY2NGRwUGlSRWdqcWRuODU1cmZSVVptdC0zSWx6RVpkaVE?oc=5",
-      "publicado_em": "2026-12-31T13:37:48Z"
-    },
-    {
-      "titulo": "IA em 2027: quatro tendências que podem mudar o futuro da tecnologia",
-      "resumo": "",
-      "fonte": "Fast Company Brasil",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOampXZXJZZDh4dkdfMC1xaU45S1FQUVBsYzdNekFzVFZCN2lGVUJkM0hRbGpiWTI0YXZlRXduV0k2alNGTVlmdjdYRFp1bGxPZmtKNmE0eFJqb3VMWjFfNkJ1azFVZ3BCUVhLeEViOTVHR1RNdmR2Rkk2OFBqOUYwZ09vWnNvYUxicVpVZ0VaRHFSQmJCS1hR?oc=5",
-      "publicado_em": "2026-12-31T13:32:41Z"
-    },
-    {
-      "titulo": "Automação com IA em empresas pede arquitetura, não só prompt",
-      "resumo": "",
-      "fonte": "Portal VV8",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOR0loUWxsNTREMnRrODk0Y3I3MVBfbzVJbzJhX05paWh2WTc1QjY4TjFiOU9TY1VJNVFSX1lxbnJBdzBVTkJ0aGRXbEYxMjFZREdnb0EtMlkxZk4yQ2VMejRpQkdpa3Q3eXRzcXNyWW4xM1Z3Uy1qX2hzUk1wbWJ6Mlo2UXNKZWJ1YjVhZTMwY2RJMWRKTjh6WTBvUXdncEE?oc=5",
-      "publicado_em": "2026-12-31T13:26:43Z"
-    },
-    {
-      "titulo": "O que Kate Crawford revela sobre os impactos da inteligência artificial?",
-      "resumo": "",
-      "fonte": "Revista Fórum",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HNzJOZEtEc1A0TDZoSEliVUVqLWl5SEp4YkhpVnZON2QzU3JoWGh0ajZmaFRwSnhxOVptbC1WQjNlVFY3aUtwaXFkN1BxLUpuYmREeFBLZ1o0Z1RGVWxtdFRFM3ZoMDJ5NGtIdWdfdmxpQQ?oc=5",
-      "publicado_em": "2026-12-31T13:25:58Z"
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1nbXYxYkw1eU1IYWtDSHpaaTJKbEI1eUVfRkRoenlYVzVtc25EcXRaSzN0djl4QUFScFU1OU1waENjSmJUUFpQQTRMOG1keTdkVkRFOEFiODNhZVVETlR5WjNTTWgzTFZfQktGNlRmY21KRkU?oc=5",
+      "publicado_em": "2026-12-31T13:40:00Z"
     }
   ]
 }
