@@ -1,6 +1,36 @@
 {
-  "atualizado_em": "2026-12-31T15:37:43Z",
+  "atualizado_em": "2026-12-31T16:37:54Z",
   "noticias": [
+    {
+      "titulo": "185 startups viram unicórnios em 2026, com IA na liderança",
+      "resumo": "",
+      "fonte": "www.ativovirtual.com.br",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTkdLMEFlM194MmY5V2Z6Zy1EVzl4ZGZEandfdjFZQzFOUG9EOTRXbE1ETEpsbWdHNVIxMnlPeDZiR2d5Mk9kRXlpMXJzQWd0VXo2VHo3X2dNczRyN1VlZ090TWpTVjBKazFGX2hkUFpyR1kxZFdKakdPOU5IOFdwbnVGVXl2S1RzcmVaZVB6a1VjVWFWaHEyWVFGLVM5elltWjE2eTJjSQ?oc=5",
+      "publicado_em": "2026-12-31T16:05:42Z"
+    },
+    {
+      "titulo": "Artistas de IA no Spotify em queda: de 14 milhões para 5 milhões de ouvintes em 6 meses",
+      "resumo": "",
+      "fonte": "Hardware.com.br",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORUxzc1NLMlNRblpWMUdFQkhXRDBRNkVSOU1fQzFzMnRPSXlJOS1GakdYNmNvSnhyNjBIX2NBbjFWN25rZmRScHE3M0lWMVQwbC1jc1hpOE1rMkRQaW1jWEs0b2NSZmF2cDBXOGtOQkNIdjhhT2FnVUZqTmQya28xbG14TQ?oc=5",
+      "publicado_em": "2026-12-31T15:46:45Z"
+    },
+    {
+      "titulo": "A grande despesa do Estado é com os juros sobre a dívida",
+      "resumo": "",
+      "fonte": "Hora do Povo",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQajY1QUZ5ZTB0MjJnTTA3VFJaWkdjaVBwZHRnYm54TU85M0dKMC1DSndyby1Mc3ZfSGpHQ2x5LWFaY2N2Skc5bXFfeDVpZHV5dmRtZzdyTlNObTYzYmdISmRqaENSZjVqYTlOeFl1Wk5LbEtmSWU1eURrczk1eUFvNk5jd1RxMmhEdU9V?oc=5",
+      "publicado_em": "2026-12-31T15:35:46Z"
+    },
     {
       "titulo": "Dívida pública: por que preocupa o mercado financeiro?",
       "resumo": "",
@@ -242,6 +272,26 @@
       "publicado_em": "2026-12-31T11:40:44Z"
     },
     {
+      "titulo": "15 previsões sobre IA para 2027 que parecem saídas da ficção científica",
+      "resumo": "",
+      "fonte": "Mundo Conectado",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRWdleHVKM1ZkSzRxblRwTDhqU21OZFd5OWUtMG9ydHhBRDJfS1pPUFZZY3BhTU10RGpOYm1QZi1HQmc2N3d3aW1zMVEwMDNjNFRXRzVsNDZ2ZkNnTTJjSmxFejdLbnp1dlh2dzlqS0NjazZ3SXdhVXc2azdWNTdKSk9vZzRWaUhXaTU3bjhHdk9TREZXclNUbXNUS0Zzdw?oc=5",
+      "publicado_em": "2026-12-31T11:35:00Z"
+    },
+    {
+      "titulo": "Mega da Virada 2026: veja quanto rende o prêmio de R$ 1 bilhão na poupança, no Tesouro Selic e na Bolsa",
+      "resumo": "",
+      "fonte": "THMais",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcWp6UzFsNExaeG02T210WGE2R09qRkhGQkVIM2hsSS1HbFVaZVZzaDA2aUNfaGU0ME5GQ1hHUDNkVUFwSm81M0NPSHA0YTdEeHMxOFNEbG9ZOEpITWZFc214aXNxcXBWXzNpWk1oMktxbFlTSWdXNlhJSnA4Vmw2alJnMFFfR1pSX3JKTlZJbEt6UnZNekZKNFNzU2xRd0VyaUZjSWNKUVhnZmU0SlZuU0VLQW1Ra1pfcUE5RDhxNkNaVnR4eV9uRGJqWk9HODJXQjVrajhWeHVzZ2s?oc=5",
+      "publicado_em": "2026-12-31T11:30:59Z"
+    },
+    {
       "titulo": "Assistente de IA da SpaceX teria sido treinado indevidamente com tecnologia da Anthropic; Musk minimiza o caso",
       "resumo": "",
       "fonte": "G1",
@@ -260,6 +310,16 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYi1Nb0dyQjVWUkJQQ1NVZ1ZhYmdIeUZ2S2xOQzhHeDZ4bHJRLXBWUEVPNjNUZGdxVWZRWUszUjQ2RXNMcm4xa1kwMVk1bkZJTnp2MjBzSnhVbkRWSl85bnh4UU5zNkUwUGtDUUdZZDRud2pid05DMGlaQUZvVktNblVkTVdPOEhvQ0liRmpLT2ZaaVdvaUpCZXMtZnpzVzcyRHJTM3ZnVVlsVzdiMklybHJrREtrSElYeFBtVGF3SElIS2RMREVoZmR3?oc=5",
       "publicado_em": "2026-12-31T11:19:45Z"
+    },
+    {
+      "titulo": "Anthropic eleva segurança a prioridade em janeiro após barrar ataque",
+      "resumo": "",
+      "fonte": "ativovirtual.com.br",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOGhPbGVrc0hZaXFYMHhHdTZHRXcwcmZSaWVMT25OM2JLRm8zVUxpZ1BFNnNkQ2VadmRzT0FZbFZFZ2J2Q1RnVWU4TlVBczVjZGswY2twWWJ5UzRkSUlUVTczaDhtcHUyQUNqWjZGUmlqUDJjclVBbGhCc04zVkhQMTM5SDJQUlJJZWJYX3lfb2NyT0V2WUlfRm5iUGVISkRId2ltRm1IR0tld0RGbDBNTTlZSjI1dw?oc=5",
+      "publicado_em": "2026-12-31T11:17:24Z"
     },
     {
       "titulo": "IA já é exigida em 85% das seleções para cargos de alto escalão",
@@ -440,66 +500,6 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVW9LV0J3UUI3eHdIRk1EdmJua3ZaTUt2aXVFQnJ3ZDd6d0lVSHQ0TmZlNlJNSUU4cTBhNWlmQlhtZ1ZqLS04S0xEbVJkal9XaTZkUkxXaUZMZDVUWmo2MlJ2N19iRk5za3JlRFppNllJYzYwNjJQZGVhM0ZuX05Bcm53cnEwQXdkbThLcHJXR3V0M19VQTI0OW5kZ2xrVkJnWWo1TVpxZzdyZ09MREh4c0M2MnRwTjFwR1N5VkdFc202RmF3SWFZMVpwNmxYZ2g5TjRhNW0wRHhIc3RLWmNTVHljVVZ3QQ?oc=5",
       "publicado_em": "2026-12-31T07:00:00Z"
-    },
-    {
-      "titulo": "Mercado de carbono, CBIOs e PSA movimentam potencial de 1318,4 mil tCO₂e/ano e R$ 135,3 mi/ano nas 30 cidades",
-      "resumo": "",
-      "fonte": "PIRANOT",
-      "tags": [
-        "SELIC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQV2RiU0tYTkNudXFGTVQ5Mm1VYTNHNHNYRWdhUVEySjFhRUZ1QnFKbUprbHhzSWYxeGs5QXpqS2ptTlBZWkJyVXE2clYweDZWSFU0NjFpeTdZNkFZbjhCaHMtemFQU1VoUGVnVEIta0FhR2w3SjRpZFlUZWlSNFFFSkYzV0otWS12eGRTS3ZhV1RlQUsw?oc=5",
-      "publicado_em": "2026-12-31T06:09:40Z"
-    },
-    {
-      "titulo": "Warriors trocam Draymond e pegam Anthony Davis dos Wizards",
-      "resumo": "",
-      "fonte": "SpaceMoney",
-      "tags": [
-        "MERCADO"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVlIzOU1KeU5QSXlWMmszY1RwbmV1LU44dXRFVXBBcGFsQWxNZ1B0TTZ3MW9hTlZxQm9ESThaSVliTDhOTlpwQzZmV3BTaF9FdklyVWZ3M3RTM2RRT1E2WXRXemFDU2VRczlYU08xOG1JSTFpUjNoRGFVenc5ZzNpYnZmVDkwUQ?oc=5",
-      "publicado_em": "2026-12-31T06:05:00Z"
-    },
-    {
-      "titulo": "Selic pode cair a 12% em 2027, mas governo precisa fazer ‘dever de casa’ no fiscal, vê Asset 1",
-      "resumo": "",
-      "fonte": "Estadão",
-      "tags": [
-        "SELIC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNaVNtUmtEQ2JKcWpiWlZ2TXB2MzZ5VXhSbnJZZmlHLXVEc05hSWFtQXBEXzJTb1hCWHpTS1FwWDdKeHZiMDlhVVE1RUcteThpV3E4Q3RqMU9heS0wWWhFWHBmcHp0MFZEaGFvY3dTQi1jMTF5ZjNUT2lLZElWVzZYUnR2UFl5aW1rOXB2S1F3UnkzVDY0TFl1NnRQdXVhM015OG91V0RzSzFGd0ZNdDJWbjZDQjd5SjRjaTdnOV9IMEdnTUpUVVVDTmFZdWd1c05pdVpwUjBCN3ppNHVsWGoxTEFRUlpub3dDbVN3RnJmdw?oc=5",
-      "publicado_em": "2026-12-31T05:51:37Z"
-    },
-    {
-      "titulo": "Mega da Virada 2026: veja quanto rende o prêmio de R$ 1 bilhão na poupança, no Tesouro Selic e na Bolsa",
-      "resumo": "",
-      "fonte": "THMais",
-      "tags": [
-        "SELIC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcWp6UzFsNExaeG02T210WGE2R09qRkhGQkVIM2hsSS1HbFVaZVZzaDA2aUNfaGU0ME5GQ1hHUDNkVUFwSm81M0NPSHA0YTdEeHMxOFNEbG9ZOEpITWZFc214aXNxcXBWXzNpWk1oMktxbFlTSWdXNlhJSnA4Vmw2alJnMFFfR1pSX3JKTlZJbEt6UnZNekZKNFNzU2xRd0VyaUZjSWNKUVhnZmU0SlZuU0VLQW1Ra1pfcUE5RDhxNkNaVnR4eV9uRGJqWk9HODJXQjVrajhWeHVzZ2s?oc=5",
-      "publicado_em": "2026-12-31T04:33:59Z"
-    },
-    {
-      "titulo": "Cuba não tem ticker: onde o mercado financeiro precifica o risco do conflito",
-      "resumo": "",
-      "fonte": "Estadão",
-      "tags": [
-        "MERCADO"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOWYwZklvRVc1WjRrVmFGbGdRbVVhV1FnaGpLcXhISzJLZlgzT2EzSDBqdUl4YldoZUpaYXBGQ2lDWjA5NEJjbnlKOEt0dm5MZDNrWGJrMEtibEpzdk00SWpwWVRmX3RMY2FKcFFTbm50SEVSZzNCMjNJQ0tIN3RWTjB4NjkxWDBtWTBMMTRoMWUteTFYVmREMTBpS0x5cVNhSTIwQmgyZGpkME9qT2E2bVZqZDd4SVNrNi10QjdEMEJycWlxTk9JYzZaaHFHWV9yZTJsTmNiNA?oc=5",
-      "publicado_em": "2026-12-31T04:19:47Z"
-    },
-    {
-      "titulo": "Bitcoin supera US$ 50 mil e acelera liquidação de vendidos",
-      "resumo": "",
-      "fonte": "SpaceMoney",
-      "tags": [
-        "MERCADO"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcGVXdW5kNHdFOEZrdTJnZTcxZHdVdmFHZHI0SDlsMG1reGVIaGN6WS1ROVF2RHBheFYzNktZbV9kWlVGVWt4al9wUVlWSExLX0FiNXFSRTFNbnh2SzNlbktZOGxRWlNFTVl1bDZyazROdWNCeFJXalpzUFkzdmx6UU42TUhRX256RUF4N0RyNE1yQmxfamMyMGRYSUpTRGh0RXJ3?oc=5",
-      "publicado_em": "2026-12-31T03:37:00Z"
     }
   ]
 }
