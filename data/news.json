@@ -1,15 +1,15 @@
 {
-  "atualizado_em": "2026-12-30T23:38:51Z",
+  "atualizado_em": "2026-12-31T00:30:45Z",
   "noticias": [
     {
       "titulo": "Empresas adotam GEO para aparecer em respostas de IA",
       "resumo": "",
-      "fonte": "Portal Chapada Grande",
+      "fonte": "Acreaovivo.com",
       "tags": [
         "IA"
       ],
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUzg4SWNtRHFDSnN6Z1U2Tl80Xy1sYnpmWUJnUW9mNWF6aHhPbUE5aURKVlNiR2RXNkxaUWxDVXBVU0c5OGp0S0hCQ2wwQzBGcWpHVDhjaTRhVC0zSXhfUjktR01IUzh4eDFKdVNZS2RRbjZSRlhWTThJYWlkTzd3aTFGLUVDc2hVaVhvUEV6SFVmamxOSnI1eTBxU3hsQQ?oc=5",
-      "publicado_em": "2026-12-30T23:30:38Z"
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbXFwRTRyY2hJcWZhQnpKTFlWZzctMjN4aS1pLW5WbnNicFV0UFVpRkxFMXpEQlJ4c3dVVUYzT3IzczhHMC1KWGVoUWJQaVFvZzBVdjlCTFZsU3V1aEJfMzZMX3BhZmJIUFRjYkhYSUdSWDhrZE1hYXMweXYzSzd1dF9JZ2tlQmhVSVNUckdSRlRpeE9raTItZlZn?oc=5",
+      "publicado_em": "2026-12-30T23:47:37Z"
     },
     {
       "titulo": "Diretor de Tecnologia da Vanguard revela benefícios da IA para investidores",
@@ -102,6 +102,16 @@
       "publicado_em": "2026-12-30T22:00:00Z"
     },
     {
+      "titulo": "Selic pode cair a 12% em 2027, mas governo precisa fazer ‘dever de casa’ no fiscal, vê Asset 1",
+      "resumo": "",
+      "fonte": "Estadão",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNaVNtUmtEQ2JKcWpiWlZ2TXB2MzZ5VXhSbnJZZmlHLXVEc05hSWFtQXBEXzJTb1hCWHpTS1FwWDdKeHZiMDlhVVE1RUcteThpV3E4Q3RqMU9heS0wWWhFWHBmcHp0MFZEaGFvY3dTQi1jMTF5ZjNUT2lLZElWVzZYUnR2UFl5aW1rOXB2S1F3UnkzVDY0TFl1NnRQdXVhM015OG91V0RzSzFGd0ZNdDJWbjZDQjd5SjRjaTdnOV9IMEdnTUpUVVVDTmFZdWd1c05pdVpwUjBCN3ppNHVsWGoxTEFRUlpub3dDbVN3RnJmdw?oc=5",
+      "publicado_em": "2026-12-30T21:56:36Z"
+    },
+    {
       "titulo": "Quem é o brasileiro eleito o melhor sommelier da América Latina pelo 50 Best",
       "resumo": "",
       "fonte": "Estadão",
@@ -148,7 +158,7 @@
       "tags": [
         "IA"
       ],
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeTNtNGJneUI4ak9HY3NuNWtUMGFUd1dFUk9Gb2NvNzBGQWR0ejdhUlN0bTN6Tk1DR3hyTHYta2NhZVFVTDUtc0tTYlE4Rk1fbDkxeFAxY0pncVJaaVVsdUVLQzhaZTZKU1l5RS11RzBvcTlFaDFLclhWS1lUNjNJZG5zcUV2MnVlSlhhbXZWQ3FacXBNcllGWURkc1lFSTlqT2JuVUJDbnltbE9QTk1oZlF0WHhzUmtMbFhjN0xQX0p2UWlKVl9KbE9XcHVZOWVM0gHfAUFVX3lxTE9DT3BPYlo3ZFBORS1nRWVnSEg3amxmcDg4NkhlV3JDVWlrYnNiZ3JxYnp5MVN5S1E3dFpjblNXNW90R0VMTFZwZnN0aTh6aTZLSDRmNldPVlAtWkFTaExCelBpTS1COUpQZnpGVWJnVG1oZWg5czAwUlhHSUpfSHl6UzNNUjFTUmVpbDVpM2hZaXNaWUpXQS1qSWFPc3dBOUpfVVp2MXpkT1pVdjJNdmNLMGx5NDhiMmZ2em95bmhvWW1rVUtTS3FxX25yM1htaG9rVjJrQ1lTRHZLb3o3OEk?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeTNtNGJneUI4ak9HY3NuNWtUMGFUd1dFUk9Gb2NvNzBGQWR0ejdhUlN0bTN6Tk1DR3hyTHYta2NhZVFVTDUtc0tTYlE4Rk1fbDkxeFAxY0pncVJaaVVsdUVLQzhaZTZKU1l5RS11RzBvcTlFaDFLclhWS1lUNjNJZG5zcUV2MnVlSlhhbXZWQ3FacXBNcllGWURkc1lFSTlqT2JuVUJDbnltbE9QTk1oZlF0WHhzUmtMbFhjN0xQX0p2UWlKVl9KbE9XcHVZOWVM?oc=5",
       "publicado_em": "2026-12-30T21:36:44Z"
     },
     {
@@ -242,6 +252,16 @@
       "publicado_em": "2026-12-30T20:42:00Z"
     },
     {
+      "titulo": "Crise da Nvidia abre espaço para concorrentes, mas liderança em chips permanece, avalia especialista em IA",
+      "resumo": "",
+      "fonte": "Times Brasil | CNBC",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMk5yVXZRaXFhRlJBSUxHLTZhcjRWQ1NTMFN5RFpGTm5xMWxzWmpYSFV2VWloTUZvM0kwNkF6aUVXckdPdjFKZVRYTldxaUd3UGllTDVMVlRUb05zQlVLZ2lNbEhkd0pSYUZLcnB3X25GcGEwdjZiVk1Yb21iMEF5UnRqR3pOUGJycEVkaFFLWHN1VHlGVkd3b0w0SWZORnBBQnVZZGZzcGQ1Y2I0UVgzM3ROMkR2RFNGV2c?oc=5",
+      "publicado_em": "2026-12-30T20:25:00Z"
+    },
+    {
       "titulo": "A próxima fronteira da liderança: como gerir equipes de pessoas e agentes de IA",
       "resumo": "",
       "fonte": "Startups",
@@ -250,6 +270,17 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdENTRXZwVG8zdUVibFJsSEpoazBYNEJ0WjZoTHEtVE84aFlSUko1ZmQ4bVNkWkdzanR4bDN3YVBHR2tZcjl3bjFZNFBjeC14M3c0QlROdHJabVRfamlJRWNObTBwY3ZmQzBMbU9FLVpZM1d0ZFVoMnlHYWg0dFltMlF0V2JDN1BFQjJKRnN0OFVfYXNXR19CQ184dVRRRGpEQXg1ajFjSWUzOWpSeVVn?oc=5",
       "publicado_em": "2026-12-30T20:16:00Z"
+    },
+    {
+      "titulo": "Mercado eleva previsão de inflação e reduz a de crescimento econômico",
+      "resumo": "",
+      "fonte": "diariodigital.com.br",
+      "tags": [
+        "MERCADO",
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWnJBdGx1SWlwXzVNaDBLMUVCNTl2VUtQeDhFdXJQWEVxcF9KUEl2d0tMZlJYSDN1VnNmVnJOdXJrekVaMzFOVFBfV0h3dHJxVUREdjIzd3U3UVRLbVVDQVpyWWRGUTFxNW5sTlc2dlhXZkE1Wm95R2ZPRkU4U2tTaDNTRWZIb1BzV2h4dFREWGFHVHBTcjg4RU9jdVFTZU5WYjR4aGprRUV2UGF6RXpPeNIBsAFBVV95cUxPY0dkN3RKS0dqNTZYay0zRkFrYXlzZEFyYzY4R2YyUjFnMjdMaWxiXy1LSzlUdERRanRwUUczdno3c21ielBCazk1MmhZSmhWUEQyYmVXbTNzUkpZTUVkSmRuNnBvSDMtQm1HVE1ZWXpEa3BZbUpkUTV3OGNlZmJ0VEtERkhiU0pmVm5ORGZmS2l3dHVIT0lTZU43OFlqOWNQZ0hTV3ZOSmFoRWNQVjhqeA?oc=5",
+      "publicado_em": "2026-12-30T20:10:00Z"
     },
     {
       "titulo": "Dos algoritmos à ética: China prepara lei abrangente sobre IA",
@@ -278,7 +309,7 @@
       "tags": [
         "IA"
       ],
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZ19fOVJxRTZ1LXlyeUwyUnFWZ3VJendaUmpJMk1nQTdYTktzdmxPeU1tVnR1SjFHN3BoTHBXMlpxOFZZLURpMVVJTDMtU0l3bml4WTFIRW5CcWFqQ202X3o1TlBpNFhxbWVtWDRQWDFOc3Z5eHBxUkFXaEp6SE1sUTYwdEJwblplWnhlTmNSLXdfdHdHN0JCNjF0M0FrcUM3OWIwRHlSU2FEWFd5TEFEQW42YU13Q1Z5Y0tqVjE1akNxMGtMWGpHa3M0VQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUHIxTk4tN0phOUw5ZEg5U2dOZGllbFNFa1BoVWJGM0pPTk1ZWDJHeWFnOF9ZZ1NteVdpRlRBRGNFUU1UQTVxR19PNk8zRlBJTU9udFM0X1d2cVRNb2p6a3BzZ1k2eElYc3BoRnUydEczTjVSeGg5UFQtbzJnbDI3cFczcDJrVGg3RnRmNUFRRk01MjJuN1NVNXBhWm1sNXZBMkJOTF9wbTFYaXBHYjFDQVk3ODZnUQ?oc=5",
       "publicado_em": "2026-12-30T19:58:39Z"
     },
     {
@@ -452,6 +483,16 @@
       "publicado_em": "2026-12-30T18:08:43Z"
     },
     {
+      "titulo": "Atacarejo, Supermercado ou Feira 2027: Mapa IBGE 7060 & Economia no CDI | DATAX 3.0",
+      "resumo": "",
+      "fonte": "PIRANOT",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb3FodlV0S0w0akZWdUpZZjQxTGYwUXdOeWl4WDdCd1VRVV9WbkYzOV9FaG5iWVJ3RmJYVEp0OGpwT1JSTmxlckxGRVJ2Y2hfb0wweUxoOGF6Z2VjN2hrLXVtaWZqaHAteU80Z0lER0lMWFFrcDhiS0xxWkxveTFTbnRrYUZ2SVZQcUY5V1BqTGZQR1FxSW8wa2hZaHg0YW5ub1RYUzhR?oc=5",
+      "publicado_em": "2026-12-30T18:01:24Z"
+    },
+    {
       "titulo": "IA não substitui o responsável legal na conformidade à LGPD",
       "resumo": "",
       "fonte": "TI INSIDE Online",
@@ -460,47 +501,6 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOWkxMGJuVnBqYXljbVhhTVlSM3c4aENyb3p2LXd2Nzhvd19tdjRCYldzQUVQbFg4ODEtekJ2cUw3RDNhdktaUlhHTVQxcmxoLVRJN2JDaVQxY0t4X3VtTFp0WE5lVUNHamR2SG9fRkY4MlM0ejN1NFVKZGFnZ0k3dDdaeWo5clpiUlI1TmtXM21OTnNYem9EZzRRSQ?oc=5",
       "publicado_em": "2026-12-30T18:00:24Z"
-    },
-    {
-      "titulo": "Quem é Alexandr Wang? Entenda a polêmica envolvendo o chefe de IA da Meta",
-      "resumo": "",
-      "fonte": "VEJA",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaUtpMW1HQUVwMzZvNDVhN3RBOWlOdkFfRkk3Tl9sLWp1U01oUlhRbHNPTUJON2ozNWpEUm50Tl80QWZMSWdaUDluVGlaQ0FhaDM4ZnVBaXBiWm9pMmczanpPaTZWSWFCeFphMkJmMU9YeDRZaTlHZ0hKNlU0UXNSSFpMQXhtZ0ZWYUhTc1RRSGZxM3VleU53TDEwalRFZDBTMFB6S2dWMXA2RFpVM0VN?oc=5",
-      "publicado_em": "2026-12-30T18:00:06Z"
-    },
-    {
-      "titulo": "Dívida tributária do GPA (PCAR3) cai 76% em acordo com a Receita; Assaí garante R$ 2,42 bi",
-      "resumo": "",
-      "fonte": "melhorinvestimento.net",
-      "tags": [
-        "SELIC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1lM3RUVjY3emNRQUgydUVkTHA2OGFsTlR5UHdRRVJvd3lDTUwtT1RLMDVvbjlyRWUtU0d5V2x3X0VBT1psRzQtQ1FQTlN5WFJUZ1BpaTBiYWFjckFmVm43Y1dOS2JmNkVuSW1RYjlnd21KeG45RWpqVXlZQQ?oc=5",
-      "publicado_em": "2026-12-30T17:53:39Z"
-    },
-    {
-      "titulo": "Chefe de IA da Meta pede desculpas após áudio vazado com críticas à humanidade",
-      "resumo": "",
-      "fonte": "Fast Company Brasil",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTDNCNmhWOWVwWlNScE9zZHBQZnZmNWZvY0R5UnlkandVbzRCNkhoYjhnT1pVOGhlUFZTSnBQZmI4OW5WcFRfZ0xValYydG93LWREd1RXSjBaSTFraW9tdmpyNTk2V1FTN3owM3JyQUNPYktNUFc1ZHdZSFdzX0FBSENnY2xTa0RoVEZMMWNOa09xdVI5dWZBd21WdnBma1JyR2JuYg?oc=5",
-      "publicado_em": "2026-12-30T17:49:41Z"
-    },
-    {
-      "titulo": "Mercado prevê Selic a 13% ao ano no fim de 2027",
-      "resumo": "",
-      "fonte": "Acia Araçatuba",
-      "tags": [
-        "MERCADO",
-        "SELIC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ZMko2ZElPODJRXzlNa0VUbDIzMjB3d2ZFcnBqUkZlbWxjQ3VHNGNQc21ZcWowQ1NrUGRWcmxJWUFudnowNWhkTTUtcWp4dU9zTnQxQnV4OG1CUTYzc0JXZ216YVFSSVpaTTRIX0JTNGdtQV84OEE?oc=5",
-      "publicado_em": "2026-12-30T17:27:23Z"
     }
   ]
 }
