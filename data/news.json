@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-31T23:23:46Z",
+  "atualizado_em": "2026-12-31T23:56:01Z",
   "noticias": [
     {
       "titulo": "Poupança perde de novo para o CDI em 2026; veja quanto rendeu",
@@ -253,6 +253,16 @@
       "publicado_em": "2026-12-31T17:38:00Z"
     },
     {
+      "titulo": "Incidentes cibernéticos restringem serviços de bancos",
+      "resumo": "",
+      "fonte": "Claudio Dantas",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1sb2o2VS1qbzFXV05McmQ2N1JFU3hNdldGZlh0WGNuS1NfZkoyX3JWY3dyRjBjYVdQcnVwZWRPVUpmdG9lb19vOFV1eW9XQzloSmlkNWZUNEowN1RjNHpJQWhqV21yYWloUjFTWF9iTW8yNXYwOXQzdzhhUQ?oc=5",
+      "publicado_em": "2026-12-31T17:37:00Z"
+    },
+    {
       "titulo": "Cuba não tem ticker: onde o mercado financeiro precifica o risco do conflito",
       "resumo": "",
       "fonte": "Estadão",
@@ -491,16 +501,6 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeDB0N19seGdwMG5hY3ExV2YyYV9mbU1YYlk4aEwxWlBDazRXc2padEZOY3IxMGh3WEd4djBqTXI2SE1wNzUzcFRMd3lud0dsUlVmNHNnS29xQm5BQVhpNzhBT2RqWUY5RkZKbFJOeTlhS0VuUXplYzNGUTgzZTdKdjFEa1J2SWQ1NUJKSlpIN0lNRXZwaGtQVE1icXZBamFPN19WNXh4SGdnTktkZDZYT0NLUGpYMHZHZnA3dDI3dm9RcVdZZk1yYkNPZXQ?oc=5",
       "publicado_em": "2026-12-31T13:50:26Z"
-    },
-    {
-      "titulo": "Lava-rápidos e estética automotiva: reúso de 80% corta R$ 33,6 mil/ano na conta de água",
-      "resumo": "",
-      "fonte": "PIRANOT",
-      "tags": [
-        "SELIC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1nbXYxYkw1eU1IYWtDSHpaaTJKbEI1eUVfRkRoenlYVzVtc25EcXRaSzN0djl4QUFScFU1OU1waENjSmJUUFpQQTRMOG1keTdkVkRFOEFiODNhZVVETlR5WjNTTWgzTFZfQktGNlRmY21KRkU?oc=5",
-      "publicado_em": "2026-12-31T13:40:00Z"
     }
   ]
 }
