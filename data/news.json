@@ -1,6 +1,66 @@
 {
-  "atualizado_em": "2026-12-31T01:49:19Z",
+  "atualizado_em": "2026-12-31T02:39:38Z",
   "noticias": [
+    {
+      "titulo": "LG Electronics apresentará LG Onspire na CES 2027, colocando a inteligência artificial no centro do veículo",
+      "resumo": "",
+      "fonte": "Estadão Blue Studio",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPdWNPWjM0ZjNvd0cxdFJyQlVqVnFsZFplZm0wSy05QUI2dmR6cFptOWp6SlNLcUkxNUc4OHBwX3NrSmFwTmcyWEdKSVAyLWtQWXNnUVN3YUV4UTgxT1B3emktY3FjblhRS01jMzN5bWh3S25yd2xOUkNtamc0VnJfeUFwVTU5U0FCOEphVmxJUlN6Q3pKWU1oOHVmd2ZzN1daeU9hcXJISXRTVXlKM2U4TWZfcm96YmZoU3dWanlJcWlIRGpyelYyLVFUU0VCcjd3aEVtUlh0QTh5MmlWUUJMMVJYenU3dFc0S1VMSXJ5NExxc3RTYmF3bng1RmpzV0Q3MlYtc2JR?oc=5",
+      "publicado_em": "2026-12-31T02:03:45Z"
+    },
+    {
+      "titulo": "Economia brasileira em 2026 teve queda da Selic, pressões externas e desafio fiscal, avalia especialista",
+      "resumo": "",
+      "fonte": "83 Agora",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ0ZYcXlDSk03N0NQWlVmTl85OUtlcVdpbHgwaGZhWkZab1dqZHd5OVlJbXNMSHVrcFdFWE1QSlNHLWZfOTFoNjZxYjZneFdSNmk1NTFoVWJxd1Y0clJZTUVIMm94T0FzUnJwLW45ZDVHODI2SzNtal9IMTU3Q2lSSS1PWXpWMTVUeG5ST3JSNjM1WmdoeU9ZbTRiTHVhbHFIMWF2Y0poMU42bGNwT1VtY0xKTER6ZjZaSUtzejJfTmdmMkxJ?oc=5",
+      "publicado_em": "2026-12-31T02:01:08Z"
+    },
+    {
+      "titulo": "Com juro alto, renda fixa tem melhor desempenho em 2026; bitcoin e ouro têm maiores baixas",
+      "resumo": "",
+      "fonte": "Folha de S.Paulo",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbFJOWVRocjk5dUtNWVlBbVJCYzFqTnJ4Q2Ewd0poS2pQcS1YUHo1YXVwZEhZWVdSdVplaG11YWY5dWlwSEZpTlhheGd4VmtLcWIyVURYQ2VZZGxjYWVnWHdzVHNjWjh3b2RTRWZDclZmZG1La09UbTg5cDlxTVdZU0tKSzVITEVuNTZDVDJhUm5iOGdoTVVaYlBaZ3lOY2VFQWZWbjBXMXdyMHFYelN0dlYwR1U5ejVyZEpyMlFkbGRaVHpjNFBXWTlHT3dTbklpQlMxVVQ0bw?oc=5",
+      "publicado_em": "2026-12-31T02:00:00Z"
+    },
+    {
+      "titulo": "VÍDEO: Queda de juros, tensões globais e desafio fiscal marcam a economia em 2026, avalia Laisson Coelho",
+      "resumo": "",
+      "fonte": "Diário do Sertão",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNUUQwMTF0UUNfT3lyWEc2RTZ4RFp2amZYTm0yQ0FoekhjU21JNllBNDIzMFVzcTJpbG1pUUdRLXZwOEVrWEl0dlJKTmdxSUlfSlpaMGdpWkFqLUJvMmx2bE53bVZ3SV9PUmFldVEwRk1jRVBmcWZuaGZMV01DM0tUa2paTW9FZTh1bVlsVVV0YkxBRGd4VkpZSU5ZMjlfczAxLUJXTXlIdEtJVUliUXJ1TnBPN2dQU3BNRW9WVWo1blJiOUVVRS0zaUNFQ0puRFR1dEdtRlV0TVdkU3BaeG9wbUwyRERYeFo1UHhn?oc=5",
+      "publicado_em": "2026-12-31T01:56:00Z"
+    },
+    {
+      "titulo": "Anthropic bloqueia tentativa de ciberataque após invasão a modelos de IA do Google",
+      "resumo": "",
+      "fonte": "Rádio Itatiaia",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQc2I2Njd2aXVIandqUElmcUNhYU9KN1BDQmlsNWN1WjVvWktMZU5HY2tyaDJrTVFFaDhWcFpsdFZEeW5DR1F3YWIwN2FjOGczWUsxTnRPNXd2MWEteHhPUGxiQy1SZzFNc0YtRldKQy1QOTdHN0c4MkRRdktNY1JJcDJrWF81cy1rTEtnYmtJb1dSVzN6Q2x4d2owbnd1RzJWOHl4RDVMLUxFbDlWSEo3ZkRuN09TWHFzOXNhOGtnWGZNYzVBdS00SF9KLUg?oc=5",
+      "publicado_em": "2026-12-31T01:54:00Z"
+    },
+    {
+      "titulo": "LG Electronics planeja estrear sistema automotivo de IA Onspire na CES",
+      "resumo": "",
+      "fonte": "Unite.AI",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQN0o4RmhhU0l3dEtPNkY5UnhOc0dxaURLM2xjYnRvUGJvWmdsRTFudWIwd3BpRllhcHg3akpSRHY2aGo4U0FpdzlpZ3B2VWNYUl9BdXpaS0lrY3NaUGpiNk1sbjVNZ1JaaUhQQVI2a1ROX0J0WVpmTXF0VEt5c2Y2dXFTMU81MWdnQWxMZHZ3?oc=5",
+      "publicado_em": "2026-12-31T01:30:04Z"
+    },
     {
       "titulo": "Vibecoding põe IA nas mãos de quem não programa",
       "resumo": "",
@@ -10,6 +70,16 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOa25zZ1EtWENNZHhDckhOSG5MbzZIS2JtZUlFWHYxellzTmdyalR5SlYtdkNwUGE5eFpHREpaUG9VV3dBUHluVnhfZFplc3BDSjZlVF9wQ2phQU1ael9VODBtdk8wTnNrMzk4dmEwZjlsTE5KOWFUZkhaNUlqQ05PWU9SdDE4OHZnaHd5LVRheDM0UWJQa1lLYmJ4UmI?oc=5",
       "publicado_em": "2026-12-31T01:00:00Z"
+    },
+    {
+      "titulo": "Chefe de IA da Microsoft prevê incidente grave envolvendo IA fora de controle em 2027",
+      "resumo": "",
+      "fonte": "Olhar Digital",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNLS1oa2gweXRZN0NwcmRpcHZoYlpKRjlWSEtQRlJvS1luNTJCU09KVW9WN3Vhd0dMNkNCYl8td3d5SnBCajE2aG5Fd1JadnVmUF9oS2E4cm96a3JQY3I5RjAyRThvdk1iUkJzOFJTYlVhS2p1OFNMS0V6VzBtY2dCZE1xRThNai1PRmJnX29qX3hOcmhzcEVlOW4zVEU5Ym1TVGFoczJnMURZZ1FFby1uRjdFMUlvTHJsOUl4emhPRXNmOGkxVmFBcV94cVRpazdyVTdnWFp2NG1UU2dLcUJpWXZMQQ?oc=5",
+      "publicado_em": "2026-12-31T00:44:00Z"
     },
     {
       "titulo": "Agência pernambucana investe em GEO e audiovisual com IA",
@@ -282,6 +352,16 @@
       "publicado_em": "2026-12-30T21:02:20Z"
     },
     {
+      "titulo": "Ataques com IA na Austrália e o relógio da LGPD",
+      "resumo": "",
+      "fonte": "Monitor Mercantil",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZVBERThrQnNPd0dKNXJkRlFwUGZrVURqUjQtUXc1bXNsRnQ1dk96RTZuQ0FyUFVSb1ZiZy1VMlNEOTlmc21OVlQ5Q1g2c0RXV1BmN3BsVFVqZFN5aFduZDdsQ05FT2hfT1k4Y1d1YjBQa2hob2gyU3NyQTNObnlnU1RyWlhWWXc?oc=5",
+      "publicado_em": "2026-12-30T20:57:00Z"
+    },
+    {
       "titulo": "IA: Os momentos mais impressionantes (e assustadores) da inteligência artificial em 2026",
       "resumo": "",
       "fonte": "VEJA",
@@ -421,86 +501,6 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNT3hCR3ZRUXF0N0FsVUM3VTQwelk2ZVBndHh4cG5KNHlfaEs3RGttWExveFUwVVRxbndKd1IxZVlPYnZxcmRVQzJhLWtlMW54UnhyMHRKSVBQYlpXaUw3QjVoRUVMOUhPUDdndm44d2tNczBUaXdLQUNjWG00U0VKeVY3aDN2M0dJMW5DWi1NN1RIdmxnUU9pTW5NbkMteWFUbGVQNmowMVFKZTdnLWhvdG50YUNnSTNmUUJ5MVVqTlhmbzdXV09XY0xZZHY?oc=5",
       "publicado_em": "2026-12-30T19:31:57Z"
-    },
-    {
-      "titulo": "Dívida federal com juros variáveis bate recorde de R$ 5 trilhões",
-      "resumo": "",
-      "fonte": "Poder360",
-      "tags": [
-        "SELIC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOVBWYkFtYy0tc04xLTB1YmpSWVQwdllvaDNQUDlfS283RVJYdkF3bFVuOG9EMlltNFRMckJ3M2w1SElydmstRlBGalJzLWs4MUR5QnMwLXJaVHp1UUtiSVlWbW1ZWEk1VDYtQ3dLdjBWb05tbTgwNThhZE1VNGlHQTRMamE5Z1hPZk5IVXJKY0JKZUFlOEE3aVAzT21NTDl5SktUN3hJZ2hGck0?oc=5",
-      "publicado_em": "2026-12-30T19:23:55Z"
-    },
-    {
-      "titulo": "Ata do Fed: quase todos os dirigentes veem novas altas de juros em 2027; veja quanto encolhe a distância para a Selic",
-      "resumo": "",
-      "fonte": "melhorinvestimento.net",
-      "tags": [
-        "SELIC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9HcmQwbHh5YjVOTF9wRml0Nk1pX29OSjZyNWtHRXVaQThYTTRIa2psWHNLdUhScDdhbWd6MUQ2SHJYaGN3dVlzRC1PaUIwWkd5UVdwVFkwMWFYNHZaa0VTdkZYdkpmeFJVN0xQaERwdWNFZw?oc=5",
-      "publicado_em": "2026-12-30T19:13:43Z"
-    },
-    {
-      "titulo": "Ministro do Trabalho atribui fechamento de vagas à taxa das blusinhas e à Selic",
-      "resumo": "",
-      "fonte": "Blog Jair Sampaio",
-      "tags": [
-        "SELIC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdGlpbkMzWDd6UFV5cjJ2Tm0tYzFfWko2MkZLUWJKUXNpcUVTN3RteWJud2xzWW5vb1hNbkhxTzZJQnlIWVhBWmkxc1l4QjZWMVYxeFFvVUFSQnpzV3dfMTlOZnFTUUVFWnZPajBkMTY1M0h0V3JCMG52VzBHcjhiZ284SGxYbHlXdTVWWm1qTjdVeFJxb2QwZ3ZiVzdLNFBSQzVkaE9kdFJ4c3Vx?oc=5",
-      "publicado_em": "2026-12-30T19:12:21Z"
-    },
-    {
-      "titulo": "Vagas de IA e ML em 2026: o que o relatório da Dice mostra",
-      "resumo": "",
-      "fonte": "iMasters",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbzZGUUNiSUZBanAtQzhlWnA0amdEdmRZZUE3MTNKa3VOckNTV0xsMGw4VzZYSzNJcHJTTXdYZGZydWdJQnUyblhzTDJXOXduZWRHUU1oaTZMNTRKekRhTm9tVmI2alIxMjRMRnNZaU96cGw1X1pyLW5rYXJNaHBZek5KdXYxZFFQZVFJMzdRMm92MldrX0VFVXhCazllNmNLLVVMdjVIdWctZw?oc=5",
-      "publicado_em": "2026-12-30T19:05:04Z"
-    },
-    {
-      "titulo": "Alertas de IA elevam procura por criptografia pós-quântica",
-      "resumo": "",
-      "fonte": "Claudio Dantas",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FOHloQXREUDB6VUdQa21vZEptUGRrQURqdmFpY2NINkhZcTNqMG5DdXRtSzA5S3N1bnRUQ1VzeVdWUlUxVTJrVUpTOEc4a19xMVpBQ2gwMGE2cE5XV09pR1VSdFF6TEZ1TVBRNjBpYkNwYTRH?oc=5",
-      "publicado_em": "2026-12-30T18:57:44Z"
-    },
-    {
-      "titulo": "Google diz que ataque ao Gemini foi relevante, mas ainda não explicou por quê",
-      "resumo": "",
-      "fonte": "Times Brasil | CNBC",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS3J5QzJWWGJVb2V4eHhPRjUwMVc4ajN1WjZQS0pMS0JZOHF4R2VHdk93b2Q0NUdSRFBSZ2sxc1dWNlFMNWZjQm1tOHNaZnNjQzBmTms2NDdvSkd0ektoUDVmNWxDN3lydVFFc0FTcHBXTTlYRGJGaTV2bW50dk5obmtKSm5lLUxpdjN5eG9KQnl0d2RENWx0SFpQUXhsV1RzTWozUXJBSlhBZ1kzSTFxNnpjT1A1UQ?oc=5",
-      "publicado_em": "2026-12-30T18:49:00Z"
-    },
-    {
-      "titulo": "GPA (PCAR3) reduz dívida federal de R$ 10,3 bi em 75,9%",
-      "resumo": "",
-      "fonte": "Guia do Investidor",
-      "tags": [
-        "SELIC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX2J1eE9Obk1nOEtLV0VaNmJ3U3pMcmplUHFQQVJpZjVicG5kZl9maWNXd3JtbHUwUHM0MGFITGdXYU1JTDBvMmItTEZpSzJmSklvZ282b0FvRnJSbmlfdld4LXp0ZV9qQ1FYTnhGdmRVaHFmTmg3ODhabDY3a0RkWDMzWGE?oc=5",
-      "publicado_em": "2026-12-30T18:48:52Z"
-    },
-    {
-      "titulo": "Ações de tecnologia sobem na Europa no fim de 2026, mas rali de IA esconde fragilidades estruturais para 2027",
-      "resumo": "",
-      "fonte": "BlockTrends",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSFFHNmREejdnQzNWLUVKaDJ1NlJfSENUMEZIY1RKN1ZqQXRTN1NCVmh6MHB5ZDJWQ0ZCVExyUUEtcDJrLTRDaUxMU1N4WXVXWEFmbmhCSk1sdU9vbTJrdW9iZmxRbmViVDhQWC10MUNfS0Uxb2tjcF9CVVN0VVptM0ludVNsVndVU0FyMg?oc=5",
-      "publicado_em": "2026-12-30T18:35:38Z"
     }
   ]
 }
