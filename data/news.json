@@ -1,6 +1,26 @@
 {
-  "atualizado_em": "2026-12-31T07:58:40Z",
+  "atualizado_em": "2026-12-31T08:46:44Z",
   "noticias": [
+    {
+      "titulo": "Dos juros à Eletrobras: as promessas econômicas que Lula 3 não cumpriu",
+      "resumo": "",
+      "fonte": "UOL Economia",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZWZKZVBERHNRQ2RqUWpObVBQbkhuSm5NTnV4WTk2MnpYVnh6NC1IU1A5OUdkOWVyNG9zWmV3eExvMHZweTlVVldMRHdhQzE5RU1GZl9JNk12SXFhZEY1Ry1DNjNwbTNlRVRFV1lxb3Q4UmowQUxjTUptWkFaNlhBbE9yYUdjWjN5TDBrSm1RRzVXMkxiNC0yUy03TWlpdUlEb0hWNGZWbmNBOU1kb003RWhUVW5fZUNXZmNfTmR1dV8xcEZzbUEwMlA1MWRvdw?oc=5",
+      "publicado_em": "2026-12-31T08:30:00Z"
+    },
+    {
+      "titulo": "🎙️PODCAST | O Café da Manhã desta quinta-feira (31) debate os caminhos que a inteligência artificial pode percorrer e o que merece atenção nessa área, com a cientista da computação e pesquisadora Nina da Hora e o jornalista Sérgio Spagnuolo, cofun",
+      "resumo": "",
+      "fonte": "Instagram",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mWkRmVlRYSEJ0VXZJOVhoMHhoZVExSmF4R0hqMjVwOTB0M2RILTQwT1QtZWxtZGtUb0VxR20zdVMyaFFodWpzRzZBNzA2OTB1N2hLTFd3?oc=5",
+      "publicado_em": "2026-12-31T08:00:23Z"
+    },
     {
       "titulo": "Ganhador da Mega da Virada deve evitar decisões precipitadas; veja o que fazer com prêmio bilionário",
       "resumo": "",
@@ -89,7 +109,7 @@
         "IA"
       ],
       "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPdWNPWjM0ZjNvd0cxdFJyQlVqVnFsZFplZm0wSy05QUI2dmR6cFptOWp6SlNLcUkxNUc4OHBwX3NrSmFwTmcyWEdKSVAyLWtQWXNnUVN3YUV4UTgxT1B3emktY3FjblhRS01jMzN5bWh3S25yd2xOUkNtamc0VnJfeUFwVTU5U0FCOEphVmxJUlN6Q3pKWU1oOHVmd2ZzN1daeU9hcXJISXRTVXlKM2U4TWZfcm96YmZoU3dWanlJcWlIRGpyelYyLVFUU0VCcjd3aEVtUlh0QTh5MmlWUUJMMVJYenU3dFc0S1VMSXJ5NExxc3RTYmF3bng1RmpzV0Q3MlYtc2JR?oc=5",
-      "publicado_em": "2026-12-31T02:03:45Z"
+      "publicado_em": "2026-12-31T02:03:51Z"
     },
     {
       "titulo": "Economia brasileira em 2026 teve queda da Selic, pressões externas e desafio fiscal, avalia especialista",
@@ -480,26 +500,6 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNc2tDZ0pzcjZpY0VoWUxpNmhuVC00T1BGZVJKaHdvQjZLVTFjOVZzdm55UFo3ZElFdV9iNy1nekw2NzZqc0xRbF9CcDVXb3ZLY21qWUxBeGVQeFZOVk4xYzJjdVdYTEJhc2pmakswd3lLR3BhM0FMTmZaTW85TDlJdjNrd0JZZF90MDJMcXZQbzlZMFFY?oc=5",
       "publicado_em": "2026-12-30T20:54:27Z"
-    },
-    {
-      "titulo": "Avanços da IA em 2026: Inovações e Desafios Relevantes",
-      "resumo": "",
-      "fonte": "Jornal Brasília Capital",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVnY2enhNVnpRUlBhNTdjUU9OVnhYemlUZ3g1Y0lvcGk4MmNEQzFSb1Rzb1JvQTZ1S29aTkpXRldLN0xZa3BnUUQ4aVRTUUQzZnpwcDRNQzdKOW1ZeUZPWFdFTXVfcXVVeEJnaDctWUl4SWFobWhsRWM5X2hpMjEtNmNsaGZiNm8?oc=5",
-      "publicado_em": "2026-12-30T20:42:00Z"
-    },
-    {
-      "titulo": "Crise da Nvidia abre espaço para concorrentes, mas liderança em chips permanece, avalia especialista em IA",
-      "resumo": "",
-      "fonte": "Times Brasil | CNBC",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMk5yVXZRaXFhRlJBSUxHLTZhcjRWQ1NTMFN5RFpGTm5xMWxzWmpYSFV2VWloTUZvM0kwNkF6aUVXckdPdjFKZVRYTldxaUd3UGllTDVMVlRUb05zQlVLZ2lNbEhkd0pSYUZLcnB3X25GcGEwdjZiVk1Yb21iMEF5UnRqR3pOUGJycEVkaFFLWHN1VHlGVkd3b0w0SWZORnBBQnVZZGZzcGQ1Y2I0UVgzM3ROMkR2RFNGV2c?oc=5",
-      "publicado_em": "2026-12-30T20:25:00Z"
     }
   ]
 }
