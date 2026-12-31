@@ -1,6 +1,86 @@
 {
-  "atualizado_em": "2026-12-31T13:50:12Z",
+  "atualizado_em": "2026-12-31T14:41:44Z",
   "noticias": [
+    {
+      "titulo": "China estabelece novas regras de contraespionagem que abrangem IA e drones",
+      "resumo": "",
+      "fonte": "China 2 Brazil",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV01uUU1ueGRnOHZVX055NWt4RmZseGc4akk1alpYdkNreDVKYVRXeVhaX1FhU1llV2x5QTkzMDlRTF9BVUtrdW4xRmxRNXhOS3VIQzJuVzhGZFpCLW9WSm1Zd2JPckp1MEptakpJeHk0X3NjdV85Q2VxWGF2Wm9nUE1tNy1wQXVtS29GVGRfM180NUFROEZCZDgxTU1sWDRXVnpUaA?oc=5",
+      "publicado_em": "2026-12-31T14:13:13Z"
+    },
+    {
+      "titulo": "Chefe de IA da Meta fala em substituir empreendedores por inteligência artificial, mas declaração sobre limitações humanas termina em pedido de desculpas",
+      "resumo": "",
+      "fonte": "Estado de Minas",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQR1FsMzF0emVlQk9UcGszMXkyMGF2VzNRNUdMVWUxczNUYnNIOTBDb3djZG9nTHYzRWlKWV9HbUtKWmVydkszSnlxR3pUVV9oSG9xWGRPWUNXUzdBUDNSZ3FBQ0NROEVrOWhEcGlBbG1fMW5wSXIyVUQycVVrbERUdll0cWhJSnZuVnBFUjd3WHpBXy02QVRZdHU4aFBrUy11a1NMeXlfQ3VhTVVVS2I0UXN5ejdWV0RzTzgtanhrMW1RXzM1UHZPRzNWY3E2NlF4QzlRSTR1OVRoN1JTN3pSZUdfQ1pYUkFMZURLTVk1WVI4TlZhdHprUXhYRW94NVQ5bkNVbnBvRUJzbFBvM2M5NE9MaGs2T1gtbkN2NnFTSUY4ZkxmWHJuN0F2c05yR2_SAbQCQVVfeXFMTU1MaFVMVHdjMmlkS0o2ZE9KOFNaRE1PMDRCZEhBNGh5Z0lXTVd1azMza2tGR2NldmxwS0RtMlVHZzRpTFlRWF9xcVZiUExjUFlOenpKdUdwYURQeElwQmdXOWg0NVFhNXZxNWpUQVh6TnpybEE4Szk0UURZd3FUUkdlNVBZa09IX0JMcTZQdnZSMFdlcm0xMzR4X0tOT0NWVzJJSlZrRUgwejVzSFJ3enExMkJ2NU9fdkNZbFhmc3BSdlZNR1BCSF9TeFozOGZQd3h1Y2wyVFFCY0ZWODQ2ZG5Ya1JRUW1kUWNyQXVoZVpUTjJWVkw3bWUzMU1TZ3EzVTRxQlRkdllXSVJJdmh1c0tUUVcycUF6a1pqYlNoRmdJT3JpaFlDd1pIWWxVR18wUjZWUC0?oc=5",
+      "publicado_em": "2026-12-31T14:09:00Z"
+    },
+    {
+      "titulo": "Números do BC sobre dívida pública desmentem o próprio BC",
+      "resumo": "",
+      "fonte": "Hora do Povo",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ29nY25YcDZFMTdHN3ZESlh1SGp6WjZPVjVsOW1ybzVnUXBPLW5ma19qZEhyaHRqNmtUNXBhQUFVc3VEcXlDNEdiVlRfLWx3azZ6ekhUdHgzS1NxN0paWERuY2FNenRTWkd4MUZMOXI0dUczVjlJN0NNNzFPZkZ0cVIzUUNHdXpEeFd3aQ?oc=5",
+      "publicado_em": "2026-12-31T14:04:24Z"
+    },
+    {
+      "titulo": "Poupança ficou para trás em 2026: veja quanto renderam R$ 10 mil na renda fixa",
+      "resumo": "",
+      "fonte": "InfoMoney",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTUYxOThhakR3MGdoNGZGcDMtUkIzVndZOGoyVHREaFFESlZaZC1iRVB6THNTdVRKRFNIWFZmakRFZFRpMnc5TUZDUVl4ejREOHVyZk91ZFZkTnU2ajhmOW5sZFNjcVMyUnpjQWlWUzg3MS1CWURwY2lXcjRUR3lHV19yazRkaVJkeDlKRlFEcERJcGVicG44QzF6QkE1dnJQVENEa241dEJBYk4zY3BuZHpNR3VTYXpKRm9wZtIBwgFBVV95cUxNNEdJdEpObjY2bG1DOXczVjcxQVZ5aVh6enhqSEdsRzdMaXphcG9iZktHN1FYWXhyVVBnX0dFSDJkbDY0V05JMmJqUWU5MHV2d1VHQW1tNG1PajgwOFU1ajlIMnBfNDdPZzNJUnVjMmtONmNzb0lNQThOWHlpU2JFaXVnek9RRWFUX2VLUHpJVnA2Y1Jwa0VyRURpV0VmZ1F5czNxRVloRkFhTVBtWUYyWWZqVVg1clVQMGp6WF91bVAxdw?oc=5",
+      "publicado_em": "2026-12-31T14:00:00Z"
+    },
+    {
+      "titulo": "Polo de inteligência artificial em Goiás mira formação profissional e atração de investimentos",
+      "resumo": "",
+      "fonte": "Jornal Opção",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYzBxeVNuSWNvNjVNT0pFX3RleG1yRWhvd19CeXJaSmF6RDgyTDJkcmJpNFFsQ3RtUU5sQ2VHSVpkZVNYanZnWnZDd2Q5SjlqUFg2Y0RyZ1VPRnBlZnRES3l3X1oySW1RUmQxSGQxbU5aOEdTdXdvWTlUR0lIRTY1TnhpWFZCZHBEVm1GcUV2VWktNmdYVnpvalBqcVZRWFpWS0tIeUU1LTJCNno2T0trMFlDdHVrNVVqdGs3N0RSTlhtdk5GMDh6eGRtLXpDRVF0TWhvNGIyZlVNYms0?oc=5",
+      "publicado_em": "2026-12-31T13:52:00Z"
+    },
+    {
+      "titulo": "A Centenária e Disputada Corrida de São Silvestre Entra na Era da Inteligência Artificial",
+      "resumo": "",
+      "fonte": "Forbes Brasil",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeDB0N19seGdwMG5hY3ExV2YyYV9mbU1YYlk4aEwxWlBDazRXc2padEZOY3IxMGh3WEd4djBqTXI2SE1wNzUzcFRMd3lud0dsUlVmNHNnS29xQm5BQVhpNzhBT2RqWUY5RkZKbFJOeTlhS0VuUXplYzNGUTgzZTdKdjFEa1J2SWQ1NUJKSlpIN0lNRXZwaGtQVE1icXZBamFPN19WNXh4SGdnTktkZDZYT0NLUGpYMHZHZnA3dDI3dm9RcVdZZk1yYkNPZXQ?oc=5",
+      "publicado_em": "2026-12-31T13:50:26Z"
+    },
+    {
+      "titulo": "Entre ameaças à humanidade e um ponto de viragem: O que dizem os chefes da IA?",
+      "resumo": "",
+      "fonte": "Tek Notícias",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNemlwcmFpTEM4NVMwX3ZJTVhKNnRvMFh1QmZlemRiSmFacTkwMjZXYXkySTQyWXJYWmVyYWYzLVZBbzJLeUZ0ZGp6c3c3LW43M042azc0UDljUWxQajFTclFFREN4WGN1VDlKYjUyTC1YNmlMUloybC1xd2hldTdkaHJnMmR1YUt6UG9uUXdnOUlGS0dwaE9NOUloT0d1RWtfWGhtblY2NGRwUGlSRWdqcWRuODU1cmZSVVptdC0zSWx6RVpkaVE?oc=5",
+      "publicado_em": "2026-12-31T13:37:48Z"
+    },
+    {
+      "titulo": "IA em 2027: quatro tendências que podem mudar o futuro da tecnologia",
+      "resumo": "",
+      "fonte": "Fast Company Brasil",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOampXZXJZZDh4dkdfMC1xaU45S1FQUVBsYzdNekFzVFZCN2lGVUJkM0hRbGpiWTI0YXZlRXduV0k2alNGTVlmdjdYRFp1bGxPZmtKNmE0eFJqb3VMWjFfNkJ1azFVZ3BCUVhLeEViOTVHR1RNdmR2Rkk2OFBqOUYwZ09vWnNvYUxicVpVZ0VaRHFSQmJCS1hR?oc=5",
+      "publicado_em": "2026-12-31T13:32:41Z"
+    },
     {
       "titulo": "Automação com IA em empresas pede arquitetura, não só prompt",
       "resumo": "",
@@ -52,16 +132,6 @@
       "publicado_em": "2026-12-31T13:13:00Z"
     },
     {
-      "titulo": "IA em 2027: quatro tendências que podem mudar o futuro da tecnologia",
-      "resumo": "",
-      "fonte": "Fast Company Brasil",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOampXZXJZZDh4dkdfMC1xaU45S1FQUVBsYzdNekFzVFZCN2lGVUJkM0hRbGpiWTI0YXZlRXduV0k2alNGTVlmdjdYRFp1bGxPZmtKNmE0eFJqb3VMWjFfNkJ1azFVZ3BCUVhLeEViOTVHR1RNdmR2Rkk2OFBqOUYwZ09vWnNvYUxicVpVZ0VaRHFSQmJCS1hR?oc=5",
-      "publicado_em": "2026-12-31T13:05:19Z"
-    },
-    {
       "titulo": "IA nas escolas: veja o que alunos e professores poderão fazer",
       "resumo": "",
       "fonte": "DOL",
@@ -70,6 +140,16 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUk5JSlIzU2hxb2g4emhMZF9uaGxOVUhCaDlSSzk2Mk54bnI1MW8wemo0OUl2YzQ4VGlDZkpqMU9HTzFESS00VjhjdExXTjF3SU1EVFU5VldJN1NhaHBlZmtEOGdrLVI3OFdWOUx6TWdjTC12RHJMNGpLWDFMYzVFWWRNSnhhTFY2THZUZ1UxWlo4S3NHSWVrdVd4NFpYZDNjWDgyQVJ4MUZsR2Z4c2fSAbYBQVVfeXFMTi1CVXdEdm9pbTd3SThmcXh3dnFHSTlMQnp4bWV2Z2FlMllBdlJ5eUNDcTZ2Z0hLS2lTTERhVWdOdllkaDI1X1Y4ZjZ3a2FUVDgyOWQ0Sm9aWG5ua2tPTGp0Q3MtREQ3SjJGcnRiWTNtYUxpVHFaU292a2lpUHh0cnJ0WnFwNktWYW53cEp3UUtWVmJCLWRQRFNWcUVIVzdMNjFoel9qLWZOa0s3cG4wQW1MYko4WWc?oc=5",
       "publicado_em": "2026-12-31T12:56:14Z"
+    },
+    {
+      "titulo": "Considerando a tradicional rota das startups, a fintech Awa Finance fez algo incomum: levantou US$ 1 milhão com investidores, mas decidiu devolver o dinheiro meses depois, após mudar completamente de negócio. A aposta em inteligência artificial (IA) red",
+      "resumo": "",
+      "fonte": "Instagram",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE42REtKRlRoVUV5VjRvSTlfRDBjWTBLNW9rNDdjX1k3cWNUZ0g0VkdZanlTLVdSQVFaOXlreWNHWFFrcXdXRUlFakxSN1dURUViUFE?oc=5",
+      "publicado_em": "2026-12-31T12:52:03Z"
     },
     {
       "titulo": "IA fecha 2026 no vermelho e expõe fragilidade do rali global",
@@ -332,6 +412,16 @@
       "publicado_em": "2026-12-31T07:00:00Z"
     },
     {
+      "titulo": "Mercado de carbono, CBIOs e PSA movimentam potencial de 1318,4 mil tCO₂e/ano e R$ 135,3 mi/ano nas 30 cidades",
+      "resumo": "",
+      "fonte": "PIRANOT",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQV2RiU0tYTkNudXFGTVQ5Mm1VYTNHNHNYRWdhUVEySjFhRUZ1QnFKbUprbHhzSWYxeGs5QXpqS2ptTlBZWkJyVXE2clYweDZWSFU0NjFpeTdZNkFZbjhCaHMtemFQU1VoUGVnVEIta0FhR2w3SjRpZFlUZWlSNFFFSkYzV0otWS12eGRTS3ZhV1RlQUsw?oc=5",
+      "publicado_em": "2026-12-31T06:09:40Z"
+    },
+    {
       "titulo": "Warriors trocam Draymond e pegam Anthony Davis dos Wizards",
       "resumo": "",
       "fonte": "SpaceMoney",
@@ -402,104 +492,14 @@
       "publicado_em": "2026-12-31T03:00:00Z"
     },
     {
-      "titulo": "LG Electronics apresentará LG Onspire na CES 2027, colocando a inteligência artificial no centro do veículo",
+      "titulo": "Inteligência artificial muda a busca por viagens e hospedagens de férias",
       "resumo": "",
-      "fonte": "Estadão Blue Studio",
+      "fonte": "Visite Brasília",
       "tags": [
         "IA"
       ],
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPdWNPWjM0ZjNvd0cxdFJyQlVqVnFsZFplZm0wSy05QUI2dmR6cFptOWp6SlNLcUkxNUc4OHBwX3NrSmFwTmcyWEdKSVAyLWtQWXNnUVN3YUV4UTgxT1B3emktY3FjblhRS01jMzN5bWh3S25yd2xOUkNtamc0VnJfeUFwVTU5U0FCOEphVmxJUlN6Q3pKWU1oOHVmd2ZzN1daeU9hcXJISXRTVXlKM2U4TWZfcm96YmZoU3dWanlJcWlIRGpyelYyLVFUU0VCcjd3aEVtUlh0QTh5MmlWUUJMMVJYenU3dFc0S1VMSXJ5NExxc3RTYmF3bng1RmpzV0Q3MlYtc2JR?oc=5",
-      "publicado_em": "2026-12-31T02:03:51Z"
-    },
-    {
-      "titulo": "Economia brasileira em 2026 teve queda da Selic, pressões externas e desafio fiscal, avalia especialista",
-      "resumo": "",
-      "fonte": "83 Agora",
-      "tags": [
-        "SELIC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ0ZYcXlDSk03N0NQWlVmTl85OUtlcVdpbHgwaGZhWkZab1dqZHd5OVlJbXNMSHVrcFdFWE1QSlNHLWZfOTFoNjZxYjZneFdSNmk1NTFoVWJxd1Y0clJZTUVIMm94T0FzUnJwLW45ZDVHODI2SzNtal9IMTU3Q2lSSS1PWXpWMTVUeG5ST3JSNjM1WmdoeU9ZbTRiTHVhbHFIMWF2Y0poMU42bGNwT1VtY0xKTER6ZjZaSUtzejJfTmdmMkxJ?oc=5",
-      "publicado_em": "2026-12-31T02:01:08Z"
-    },
-    {
-      "titulo": "Com juro alto, renda fixa tem melhor desempenho em 2026; bitcoin e ouro têm maiores baixas",
-      "resumo": "",
-      "fonte": "Folha de S.Paulo",
-      "tags": [
-        "SELIC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbFJOWVRocjk5dUtNWVlBbVJCYzFqTnJ4Q2Ewd0poS2pQcS1YUHo1YXVwZEhZWVdSdVplaG11YWY5dWlwSEZpTlhheGd4VmtLcWIyVURYQ2VZZGxjYWVnWHdzVHNjWjh3b2RTRWZDclZmZG1La09UbTg5cDlxTVdZU0tKSzVITEVuNTZDVDJhUm5iOGdoTVVaYlBaZ3lOY2VFQWZWbjBXMXdyMHFYelN0dlYwR1U5ejVyZEpyMlFkbGRaVHpjNFBXWTlHT3dTbklpQlMxVVQ0bw?oc=5",
-      "publicado_em": "2026-12-31T02:00:00Z"
-    },
-    {
-      "titulo": "VÍDEO: Queda de juros, tensões globais e desafio fiscal marcam a economia em 2026, avalia Laisson Coelho",
-      "resumo": "",
-      "fonte": "Diário do Sertão",
-      "tags": [
-        "SELIC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQOUZ6Wkk1ejRlVVBTdG9wb19GSnA1YVNsTk5NX0FEeUc3ZFlONHpHMFV5dFRCY2w0UlRidTdDYzNybXBZTHppV3IwMFZkbHFkYmFNdW9uSTFOX29DeWVhcmJVSjdacmhQbGJGYXBYUTgwdGI4R3NybklUcjNtb3RWT0NMWDJIVkVvTkp1VlBwYnZXTV9lSUh6MFNjNXh5YjRwMEczY2d5X0hjNDRqTnRNUE9NekRZWVl0RUNvOGpUWWRidXhDNVVQdjliWjdVWFlNVm5FbjdSRG9iby1lbzcyX25rSFVUeHlMMnBCWlR5NUg?oc=5",
-      "publicado_em": "2026-12-31T01:56:00Z"
-    },
-    {
-      "titulo": "Anthropic bloqueia tentativa de ciberataque após invasão a modelos de IA do Google",
-      "resumo": "",
-      "fonte": "Rádio Itatiaia",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQc2I2Njd2aXVIandqUElmcUNhYU9KN1BDQmlsNWN1WjVvWktMZU5HY2tyaDJrTVFFaDhWcFpsdFZEeW5DR1F3YWIwN2FjOGczWUsxTnRPNXd2MWEteHhPUGxiQy1SZzFNc0YtRldKQy1QOTdHN0c4MkRRdktNY1JJcDJrWF81cy1rTEtnYmtJb1dSVzN6Q2x4d2owbnd1RzJWOHl4RDVMLUxFbDlWSEo3ZkRuN09TWHFzOXNhOGtnWGZNYzVBdS00SF9KLUg?oc=5",
-      "publicado_em": "2026-12-31T01:54:00Z"
-    },
-    {
-      "titulo": "LG Electronics planeja estrear sistema automotivo de IA Onspire na CES",
-      "resumo": "",
-      "fonte": "Unite.AI",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQN0o4RmhhU0l3dEtPNkY5UnhOc0dxaURLM2xjYnRvUGJvWmdsRTFudWIwd3BpRllhcHg3akpSRHY2aGo4U0FpdzlpZ3B2VWNYUl9BdXpaS0lrY3NaUGpiNk1sbjVNZ1JaaUhQQVI2a1ROX0J0WVpmTXF0VEt5c2Y2dXFTMU81MWdnQWxMZHZ3?oc=5",
-      "publicado_em": "2026-12-31T01:30:04Z"
-    },
-    {
-      "titulo": "Vibecoding põe IA nas mãos de quem não programa",
-      "resumo": "",
-      "fonte": "Jornal Ibiá",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOa25zZ1EtWENNZHhDckhOSG5MbzZIS2JtZUlFWHYxellzTmdyalR5SlYtdkNwUGE5eFpHREpaUG9VV3dBUHluVnhfZFplc3BDSjZlVF9wQ2phQU1ael9VODBtdk8wTnNrMzk4dmEwZjlsTE5KOWFUZkhaNUlqQ05PWU9SdDE4OHZnaHd5LVRheDM0UWJQa1lLYmJ4UmI?oc=5",
-      "publicado_em": "2026-12-31T01:00:00Z"
-    },
-    {
-      "titulo": "Agência pernambucana investe em GEO e audiovisual com IA",
-      "resumo": "",
-      "fonte": "Inteligência Brasil Imprensa",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNM0VvUW9STzBGMndYNzlnQTFOMkpETmxVUnZpNG1VdzVYTmRtQjhQbEx5QXZSVjN4Q1BrUlZLM2hUUkV0c2swQnBFdmZnM0FpUjBvZTRkMEpjU1VCQzFyeDgyanBhdHdRcEt2U0x0YWdqQWpoUnNTS3ZqZTFTcUNWU1BYc2dQcFhvODlPUXZXYi1QOExP?oc=5",
-      "publicado_em": "2026-12-31T00:45:00Z"
-    },
-    {
-      "titulo": "Chefe de IA da Microsoft prevê incidente grave envolvendo IA fora de controle em 2027",
-      "resumo": "",
-      "fonte": "Olhar Digital",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNLS1oa2gweXRZN0NwcmRpcHZoYlpKRjlWSEtQRlJvS1luNTJCU09KVW9WN3Vhd0dMNkNCYl8td3d5SnBCajE2aG5Fd1JadnVmUF9oS2E4cm96a3JQY3I5RjAyRThvdk1iUkJzOFJTYlVhS2p1OFNMS0V6VzBtY2dCZE1xRThNai1PRmJnX29qX3hOcmhzcEVlOW4zVEU5Ym1TVGFoczJnMURZZ1FFby1uRjdFMUlvTHJsOUl4emhPRXNmOGkxVmFBcV94cVRpazdyVTdnWFp2NG1UU2dLcUJpWXZMQQ?oc=5",
-      "publicado_em": "2026-12-31T00:44:00Z"
-    },
-    {
-      "titulo": "Grupo Pão de Açúcar fecha acordo com a União e reduz dívida de R$ 10,3 bilhões para R$ 2,47 bilhões",
-      "resumo": "",
-      "fonte": "G1",
-      "tags": [
-        "SELIC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Nbk5oNkw0X0FpSlF1RzdURUY4SGdDY05kVEtlVXJRdWtUYlVCSGxraGFLalYtZjUzUnhrQlppREkybDNPR0FmODdkMS1WNjFtV1RlcXBSRFdOX2lscmdFUEtRLUFRd2I5VkczUlY0V1FUcHFQMTNhTXpBRdIBigFBVV95cUxPN1pEMm1sdlItZWE0b2hVdm5mYk84c2JhbXF5bEhiVF9tdVdqLWhwZzVRZ3RmTFhqaWhBUVFWNVlCNklQT3ZSdFBHX2tJM0YzNGQ0NERaV0lOYVRQaEtiVldweFlycUZBVTBaTEE0ZDltMEMxVlFfdWVXdXUyZERoNWtTZ1R3NDJGNVE?oc=5",
-      "publicado_em": "2026-12-31T00:24:52Z"
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc3d5X01uenNJMUFXblZhLTh3aVh6ajJiZUp1RXZQa0FBMFJsbV91amM3SU1CbFVwMGJ3bktKTDM5dlZ5SDlpZk03Z3ozaVR2SDZTSjFINXFxdG1UQ0VVWXhjNzd2VjdIYXA5RllXYlFCNi1rOHo0dDRScG1XeFJqWUNwX3Z5Sk9qT21xNzNZS19SeDBfak43UG1fWU02bG9lOWQ4ck1IWTFSMWszNTUxVw?oc=5",
+      "publicado_em": "2026-12-31T02:18:59Z"
     }
   ]
 }
