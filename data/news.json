@@ -1,6 +1,56 @@
 {
-  "atualizado_em": "2026-12-31T00:30:45Z",
+  "atualizado_em": "2026-12-31T01:49:19Z",
   "noticias": [
+    {
+      "titulo": "Vibecoding põe IA nas mãos de quem não programa",
+      "resumo": "",
+      "fonte": "Jornal Ibiá",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOa25zZ1EtWENNZHhDckhOSG5MbzZIS2JtZUlFWHYxellzTmdyalR5SlYtdkNwUGE5eFpHREpaUG9VV3dBUHluVnhfZFplc3BDSjZlVF9wQ2phQU1ael9VODBtdk8wTnNrMzk4dmEwZjlsTE5KOWFUZkhaNUlqQ05PWU9SdDE4OHZnaHd5LVRheDM0UWJQa1lLYmJ4UmI?oc=5",
+      "publicado_em": "2026-12-31T01:00:00Z"
+    },
+    {
+      "titulo": "Agência pernambucana investe em GEO e audiovisual com IA",
+      "resumo": "",
+      "fonte": "O Repórter Regional",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUTJrRWtQT0dKTXlsbGp2QUQzU1VrbGJqMl9velUwUk1tRGFHc0d2QmtWb0tUQTVsTlQtdUxUaGtoMnJuTFFYVDdjYkdQNlZQUVVfbUFRZVA5anBPY2xvb3ZzR2hVWW12Mkg5UXdiMzZ1T0pOQWtuYU1YSmlKTjQwbTZOQ0N6eFF6WnU4ZlFELWVGNXh1U3hfbWVsZ0Z0ODdjTTkxeTdVcTlvWTha?oc=5",
+      "publicado_em": "2026-12-31T00:42:44Z"
+    },
+    {
+      "titulo": "Grupo Pão de Açúcar fecha acordo com a União e reduz dívida de R$ 10,3 bilhões para R$ 2,47 bilhões",
+      "resumo": "",
+      "fonte": "G1",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Nbk5oNkw0X0FpSlF1RzdURUY4SGdDY05kVEtlVXJRdWtUYlVCSGxraGFLalYtZjUzUnhrQlppREkybDNPR0FmODdkMS1WNjFtV1RlcXBSRFdOX2lscmdFUEtRLUFRd2I5VkczUlY0V1FUcHFQMTNhTXpBRdIBigFBVV95cUxPN1pEMm1sdlItZWE0b2hVdm5mYk84c2JhbXF5bEhiVF9tdVdqLWhwZzVRZ3RmTFhqaWhBUVFWNVlCNklQT3ZSdFBHX2tJM0YzNGQ0NERaV0lOYVRQaEtiVldweFlycUZBVTBaTEE0ZDltMEMxVlFfdWVXdXUyZERoNWtTZ1R3NDJGNVE?oc=5",
+      "publicado_em": "2026-12-31T00:24:52Z"
+    },
+    {
+      "titulo": "Lula busca aproximação com mercado financeiro e setores críticos ao governo, avalia especialista",
+      "resumo": "",
+      "fonte": "Tribuna do Sertão",
+      "tags": [
+        "MERCADO"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWWF6TjRjcHVTMmhPeG9fdjZVVk9FRnFncXZWU3AxOEEwNmcwNzFHOUkxc1ZmTHkzamppUFpjenh4Vi1wRXA2Tk1JWUI2OVp2b1lDX1B5c19XVzhRSFZWNDY3U1E2RHp6N1B5elpOUG8xamhob05rWHliS3FuMXVQckRFRVVjaURYanZ4ODRpWGhqa0VWUW9WZG5iZm9aSjl4N01nRXRRZUN5ZnpPR0tGdWJxNVVXcEY3MGpVYl9CZkdYWEd1Y2lMRy1SVE0wVmFUaDg3aUptbndPQnpDY1psMXV1WFkwUDFVUEFv?oc=5",
+      "publicado_em": "2026-12-31T00:06:00Z"
+    },
+    {
+      "titulo": "Vale do Silício: profissionais começam a fumar por acreditar que IA vai curar o câncer",
+      "resumo": "",
+      "fonte": "Mundo Conectado",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVDR3dGN0bTFieFNmYUtVOWc1V2lKNnRLT3R5Y0YxU0NzUWJOS2lNeE5odmV4aC1takI0aXhTcEQyZDVUM1VqQ1FBQjJsQl9lZm84SmN0ejJNb2doSER2S0dCcFNza1JadHRVRVc5Q19kUFV1Tl9Gc2QweHRUejRCYXNseUFFS0huVjVNSnJqdENlYkEyeFBtaDFuNA?oc=5",
+      "publicado_em": "2026-12-31T00:04:00Z"
+    },
     {
       "titulo": "Empresas adotam GEO para aparecer em respostas de IA",
       "resumo": "",
@@ -132,16 +182,6 @@
       "publicado_em": "2026-12-30T21:37:32Z"
     },
     {
-      "titulo": "Mercado financeiro: veja o fechamento dos indicadores",
-      "resumo": "",
-      "fonte": "Tribuna do Sertão",
-      "tags": [
-        "MERCADO"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa0YxUURsXzVwNzNHSkVrOTdsbEEzNEpMbHV3SHZaN0EzTHVRTEE1VG02SG9vRWhvOGJGa0U3UHZzb2ZzOUkzTl9rUDNlWWFBWFdjZ3doRHhlaHJfSkRtN2V2Z1NsQ2wxSmJsaENsaXFka2xOdGdmcDdqZG9SdUsySHNUd21fRmdOOEh0RS1SVjRGM29xZlNmMTRHV1hENDZfOEpJamtGNU1sUVBJa3FsQ3BR?oc=5",
-      "publicado_em": "2026-12-30T21:37:00Z"
-    },
-    {
       "titulo": "Fechamento do mercado financeiro",
       "resumo": "",
       "fonte": "Vitória News",
@@ -149,6 +189,16 @@
         "MERCADO"
       ],
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BM0xXSkl1c0JLVG9KaXBxOURyekRYejQzRG9QQ2U3VmpXNWJmaU1VZC1WY0dtNlpMM0c3UGl4MXAxX3AtcWstQ2tKbkpWUnNPYlA2Mnk0VkZFZzRxQ2wxX0tvRC1FRXBlb3VFaTlZaHQ?oc=5",
+      "publicado_em": "2026-12-30T21:37:00Z"
+    },
+    {
+      "titulo": "Mercado financeiro: veja o fechamento dos indicadores",
+      "resumo": "",
+      "fonte": "Tribuna do Sertão",
+      "tags": [
+        "MERCADO"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa0YxUURsXzVwNzNHSkVrOTdsbEEzNEpMbHV3SHZaN0EzTHVRTEE1VG02SG9vRWhvOGJGa0U3UHZzb2ZzOUkzTl9rUDNlWWFBWFdjZ3doRHhlaHJfSkRtN2V2Z1NsQ2wxSmJsaENsaXFka2xOdGdmcDdqZG9SdUsySHNUd21fRmdOOEh0RS1SVjRGM29xZlNmMTRHV1hENDZfOEpJamtGNU1sUVBJa3FsQ3BR?oc=5",
       "publicado_em": "2026-12-30T21:37:00Z"
     },
     {
@@ -169,6 +219,16 @@
         "SELIC"
       ],
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRmVZTFA4S2h2OURzVXBRTm1UVjNab2Z0RkVEZ2VVSllobnYxUHozSUhfbUtVWE9pY1VyWjJWV19TdXdjUTk5RWEyWmlxWEVjallwMjQ1bG91dlA0UTQta29mNW5lTXBmak1FUU5WN3M2YXFZVlFiMkF3LUozTVNnejY2VQ?oc=5",
+      "publicado_em": "2026-12-30T21:34:00Z"
+    },
+    {
+      "titulo": "Copom keeps Selic at 13.75% and reveals new diagnosis",
+      "resumo": "",
+      "fonte": "bntonline.com.br",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQS3gyZUhseG5XcVhHS054UU5TMFRqVU9LUWlQempEa05KNFBmN19mVXFuT3I4dlE2RVZWcFJZMnRQMnNTZF8tWEU1YUZJcFRTb2daeS1jejZydmJzQTdPYUhrREFQU0tDamhJSGpyYnJpZGZKQVZoTmZzNFFnZGlmLWdXZlB3NGRJTS1ObzdhdEFRdw?oc=5",
       "publicado_em": "2026-12-30T21:34:00Z"
     },
     {
@@ -441,66 +501,6 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSFFHNmREejdnQzNWLUVKaDJ1NlJfSENUMEZIY1RKN1ZqQXRTN1NCVmh6MHB5ZDJWQ0ZCVExyUUEtcDJrLTRDaUxMU1N4WXVXWEFmbmhCSk1sdU9vbTJrdW9iZmxRbmViVDhQWC10MUNfS0Uxb2tjcF9CVVN0VVptM0ludVNsVndVU0FyMg?oc=5",
       "publicado_em": "2026-12-30T18:35:38Z"
-    },
-    {
-      "titulo": "Pesquisa diz que vagas mais difíceis são de IA e software",
-      "resumo": "",
-      "fonte": "Jornal de Brasília",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNb0tLRUFHRUF6cENaUzFnZG0tb3d5SDJkZHU4T09IaElXbFJvMjU3eDE4S3FLY243TXBJdVctdTAzNFYtNFdXZ016bTE1d1JrTjRIZ1MzOXVlTlZtdTV2eFJicng3NHBObm9USFBtMkNaU0w1N3lRb0l0cEt1eWhycW12aG82UVYyMWl5Y2NhZjM3clpwY21tcEJSMWk4Yjc1SnRKSVM4MnF0enV2M01PQXNpaEhsam94RlppNDBn?oc=5",
-      "publicado_em": "2026-12-30T18:32:58Z"
-    },
-    {
-      "titulo": "4 tendências da inteligência artificial em 2027",
-      "resumo": "",
-      "fonte": "Nexo Jornal",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUEY5b1NZVFBleXpWb1RBTjNtOFVkYzE4ejdjYTROZXdIaDQwZDV0YTlrTWxFNmRoQjJWdmJvbU1CTy1xR0RfZFBvb1RPT0gyN0pwYlprTEF5X0ZkU2FaUWRzd1Zaa3RFM3VjTWZJMkd5enMwQjYyVksyNGtpeC1RZFhnQW1fMVZNTE9TSDAtUnc0UTZMeWh2cTlWWUUzeWR0Szdr?oc=5",
-      "publicado_em": "2026-12-30T18:30:39Z"
-    },
-    {
-      "titulo": "Tesouro Nacional reduz em 58% vendas de títulos longos em 2026. Papéis atrelados à Selic ganham espaço",
-      "resumo": "",
-      "fonte": "ADVFN",
-      "tags": [
-        "SELIC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSDY5WFQ3emVBa0cwMThGZGk5bXNXazZDZmdzbmVobllPUXZGTkJDS1lhNmptUmFPTWhhNFY5Nk95MTZ3VW5lSTZOcklMeGZtcldJam9vS0tGdGJiV1ZNZFhNa043Q2VyZEVKZEYzcWhBendHMmhnXzRwSEcwSDhNa3hudFBtNWNoR2NYcDJmak02aW5fYmE1eHhMZWhqXzhvODh2dnV4RzdoRF9Mc2pjODBxQzJmd1JqN2g4NmtlLTB1czBFdVlLcC1EU2VSRjBTYmc?oc=5",
-      "publicado_em": "2026-12-30T18:19:17Z"
-    },
-    {
-      "titulo": "Chefe de IA da Microsoft prevê máquinas mais inteligentes que qualquer humano até o fim de 2027",
-      "resumo": "",
-      "fonte": "Exame",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeDNLbDQ5b2xNOVdVdFpHanV5aE1QNndpZlgzQVdEMFZCakpnZHR1MXkxQTVBVjZyTXJHNnZyNXBhaXpFM2VtNExGNWlLVFNWY3BQU0tRMF9TWjhIRVZId0RsQlpjQ0xRWTAwMUtOV29GeUJSdTYxRFUwR2Nhb3VhUmZTV2dwQlFabS0xVW9BVGlQMzhKOV83b1hkWTgyMENRVWd2ZF8zRTI5dVFLdjNyakZPOWo1ODJValR3WW9MWjZjMFhrR0hIWERlSENNMkN4S29zVg?oc=5",
-      "publicado_em": "2026-12-30T18:08:43Z"
-    },
-    {
-      "titulo": "Atacarejo, Supermercado ou Feira 2027: Mapa IBGE 7060 & Economia no CDI | DATAX 3.0",
-      "resumo": "",
-      "fonte": "PIRANOT",
-      "tags": [
-        "SELIC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb3FodlV0S0w0akZWdUpZZjQxTGYwUXdOeWl4WDdCd1VRVV9WbkYzOV9FaG5iWVJ3RmJYVEp0OGpwT1JSTmxlckxGRVJ2Y2hfb0wweUxoOGF6Z2VjN2hrLXVtaWZqaHAteU80Z0lER0lMWFFrcDhiS0xxWkxveTFTbnRrYUZ2SVZQcUY5V1BqTGZQR1FxSW8wa2hZaHg0YW5ub1RYUzhR?oc=5",
-      "publicado_em": "2026-12-30T18:01:24Z"
-    },
-    {
-      "titulo": "IA não substitui o responsável legal na conformidade à LGPD",
-      "resumo": "",
-      "fonte": "TI INSIDE Online",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOWkxMGJuVnBqYXljbVhhTVlSM3c4aENyb3p2LXd2Nzhvd19tdjRCYldzQUVQbFg4ODEtekJ2cUw3RDNhdktaUlhHTVQxcmxoLVRJN2JDaVQxY0t4X3VtTFp0WE5lVUNHamR2SG9fRkY4MlM0ejN1NFVKZGFnZ0k3dDdaeWo5clpiUlI1TmtXM21OTnNYem9EZzRRSQ?oc=5",
-      "publicado_em": "2026-12-30T18:00:24Z"
     }
   ]
 }
