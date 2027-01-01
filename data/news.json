@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2027-01-01T04:47:47Z",
+  "atualizado_em": "2027-01-01T05:46:59Z",
   "noticias": [
     {
       "titulo": "Diretor de tecnologia da Anthropic pede desculpas por falhas de privacidade do Claude e anuncia auditorias",
@@ -25,12 +25,22 @@
     {
       "titulo": "Tendências para 2027: Tecnologia, autonomia e design",
       "resumo": "",
-      "fonte": "comlimao.com",
+      "fonte": "Com limão",
       "tags": [
         "IA"
       ],
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2SG5Da3lGdVZJODVSTmtublhxdXAtaFBjUk93dG02TUJZTUQ5aHVRM0hJZVB4d01SVTlBT2ZGR0ZDLVVXSmdoUUw4RjRZc2tBcGw0Z3d5V2xMTmVCN0twTXA2Y1FYSklLRFE?oc=5",
       "publicado_em": "2027-01-01T03:01:00Z"
+    },
+    {
+      "titulo": "Conta de luz no verão 2027 e Lei 14.300: estudo compara tarifas CPFL e Elektro em 30 cidades e prova retorno solar de 32,3% a.a. contra o CDI",
+      "resumo": "",
+      "fonte": "PIRANOT",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeloxN19LNGNCNnR1c3E3bnJqdFNCcmZTanRPZXBVZDc4NVhyOEpMd0FpeHZ6MjZGTVhONS1yeFFyaFotSk1lWFEyZmhIc2hkSlFuVEpkSUFIeEg2SmFZcFFnMnhRNUFiT2NBQzZENEVtaUctWnB3WHBwbVhVX0xCZlFtNHJUN2xx?oc=5",
+      "publicado_em": "2027-01-01T02:58:33Z"
     },
     {
       "titulo": "20 acontecimentos que transformaram o mercado de inteligência artificial em 2026",
@@ -73,6 +83,16 @@
       "publicado_em": "2026-12-31T23:19:16Z"
     },
     {
+      "titulo": "Wall Street encerra 2026 com desempenho morno e incertezas sobre o futuro da IA",
+      "resumo": "",
+      "fonte": "Plantão Brasil",
+      "tags": [
+        "MERCADO"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOckdvZW9GNFFFV3NIN2xROUw5SXlpdUwyeHcwSVJEVHFnRTl1clVUbDV4eFdvejdLaDlPVGN6a0R6SE96elNYS3ItM0dNY3hpMmo0M01JRUVhZXBXTmotRF9NekRad0NhSXRmX3h3ZEZPWkdzRkVIU1dzb3lXYVdhaFJJaWw1YnY4QUJIT2YzR1Z1R2s5S3ZCTnhHblZueGRpb1JSd0MzWmxaTGVQUnMtdjktRC1rRk1aUDFUbS1zMlVIeFE?oc=5",
+      "publicado_em": "2026-12-31T23:09:40Z"
+    },
+    {
       "titulo": "Poupança rende 8,24% em 2026; R$ 10 mil viram R$ 10.824,20, menos que CDB e Tesouro Selic",
       "resumo": "",
       "fonte": "Espaço do Povo",
@@ -81,16 +101,6 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93eXZBOVNEV21INzQzT0ZuYkVKb1FsYkRhajFnZ3hBaEZqVW1xWnJ3Um0taW5hOGI0MGs4ZnFXRWNadU9HV1J5T2syS3VpV2lMdmFfNEoyREk3QjdFTEg5QVI5ako4eS12?oc=5",
       "publicado_em": "2026-12-31T22:57:28Z"
-    },
-    {
-      "titulo": "Wall Street encerra 2026 com desempenho morno e incertezas sobre o futuro da IA",
-      "resumo": "",
-      "fonte": "Plantão Brasil",
-      "tags": [
-        "MERCADO"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOckdvZW9GNFFFV3NIN2xROUw5SXlpdUwyeHcwSVJEVHFnRTl1clVUbDV4eFdvejdLaDlPVGN6a0R6SE96elNYS3ItM0dNY3hpMmo0M01JRUVhZXBXTmotRF9NekRad0NhSXRmX3h3ZEZPWkdzRkVIU1dzb3lXYVdhaFJJaWw1YnY4QUJIT2YzR1Z1R2s5S3ZCTnhHblZueGRpb1JSd0MzWmxaTGVQUnMtdjktRC1rRk1aUDFUbS1zMlVIeFE?oc=5",
-      "publicado_em": "2026-12-31T22:54:49Z"
     },
     {
       "titulo": "PureLink Control leva IA à automação audiovisual",
@@ -132,16 +142,6 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUzRRYzVYYngzV3hkdEY1R1NuMlhrLWdSdWdGSEQ4cDlTbUVDNFVLRjB2SDV1ZXhSOTF0OWpKaW5vX1l0eFY5emg4TnJxbklnWnFPVXRaWlJZbFRMTmNnd2pVNmZDOGRFVzdiT3dOMjljdXNuazN3MzNkRXdXSUhoUWw2YVJaRzBVMU14OHAwWXVqQkxOMnRsTnh4TkQ1eUlYTk5DbWNVbm9ocnlES25fSg?oc=5",
       "publicado_em": "2026-12-31T21:27:46Z"
-    },
-    {
-      "titulo": "Conta de luz no verão 2027 e Lei 14.300: estudo compara tarifas CPFL e Elektro em 30 cidades e prova retorno solar de 32,3% a.a. contra o CDI",
-      "resumo": "",
-      "fonte": "PIRANOT",
-      "tags": [
-        "SELIC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeloxN19LNGNCNnR1c3E3bnJqdFNCcmZTanRPZXBVZDc4NVhyOEpMd0FpeHZ6MjZGTVhONS1yeFFyaFotSk1lWFEyZmhIc2hkSlFuVEpkSUFIeEg2SmFZcFFnMnhRNUFiT2NBQzZENEVtaUctWnB3WHBwbVhVX0xCZlFtNHJUN2xx?oc=5",
-      "publicado_em": "2026-12-31T21:01:32Z"
     },
     {
       "titulo": "O que dá para fazer em Mogi com o prêmio de R$ 1 bilhão da Mega da Virada?",
@@ -444,6 +444,16 @@
       "publicado_em": "2026-12-31T16:39:16Z"
     },
     {
+      "titulo": "Moderna fecha 2026 com alta de 781% e lidera o S&P 500",
+      "resumo": "",
+      "fonte": "SpaceMoney",
+      "tags": [
+        "MERCADO"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPd2o3WDNQa0EtclVmSmpvRWMtV1JfVnkwMjZHU2hqWnFuZDdZWXI3UFdPSlc1TUYxZWdLelRBNVlVcUVXZWY5amkzRjZoWlRKV3ZLdlFKaWdYbU1rRUYtc09EbC1qMldPTTBJUDUwelltM1ZObzEzYWI1ZjdkYUpKR1lsSWx4UUFRM3BRU19JYw?oc=5",
+      "publicado_em": "2026-12-31T16:36:00Z"
+    },
+    {
       "titulo": "Fusão nuclear: startups usam IA para reduzir conta de US$ 100 milhões",
       "resumo": "",
       "fonte": "ativovirtual.com.br",
@@ -492,16 +502,6 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONG9nc2JFdXNLTDJfZ0dVWlJjc3FhcnllSTZfN1dVMUVCcnc5OEI2aEtwTEoxemtGZFVPMDZReUxlY2h6YmlZVUtXdFdQUzd3TkhDeDZTVTdTYVBUbmRPaUhIQ04xWnZVVlZ6aUlSNHJldWNxVlpLaDVBaVJ5R2FhcmN5cUZNN2FJby0wTWNIbGczQ0lR?oc=5",
       "publicado_em": "2026-12-31T15:43:00Z"
-    },
-    {
-      "titulo": "A grande despesa do Estado é com os juros sobre a dívida",
-      "resumo": "",
-      "fonte": "Hora do Povo",
-      "tags": [
-        "SELIC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQajY1QUZ5ZTB0MjJnTTA3VFJaWkdjaVBwZHRnYm54TU85M0dKMC1DSndyby1Mc3ZfSGpHQ2x5LWFaY2N2Skc5bXFfeDVpZHV5dmRtZzdyTlNObTYzYmdISmRqaENSZjVqYTlOeFl1Wk5LbEtmSWU1eURrczk1eUFvNk5jd1RxMmhEdU9V?oc=5",
-      "publicado_em": "2026-12-31T15:35:46Z"
     }
   ]
 }
