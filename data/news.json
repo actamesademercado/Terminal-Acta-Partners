@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2027-01-01T22:28:49Z",
+  "atualizado_em": "2027-01-01T23:02:00Z",
   "noticias": [
     {
       "titulo": "Hakeem Jeffries, futuro chefe da Câmara dos EUA, pede pausa na IA",
@@ -42,9 +42,19 @@
       "publicado_em": "2027-01-01T21:57:29Z"
     },
     {
+      "titulo": "Selic pode cair a 12% em 2027, mas governo precisa fazer ‘dever de casa’ no fiscal, vê Asset 1",
+      "resumo": "",
+      "fonte": "Estadão",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNaVNtUmtEQ2JKcWpiWlZ2TXB2MzZ5VXhSbnJZZmlHLXVEc05hSWFtQXBEXzJTb1hCWHpTS1FwWDdKeHZiMDlhVVE1RUcteThpV3E4Q3RqMU9heS0wWWhFWHBmcHp0MFZEaGFvY3dTQi1jMTF5ZjNUT2lLZElWVzZYUnR2UFl5aW1rOXB2S1F3UnkzVDY0TFl1NnRQdXVhM015OG91V0RzSzFGd0ZNdDJWbjZDQjd5SjRjaTdnOV9IMEdnTUpUVVVDTmFZdWd1c05pdVpwUjBCN3ppNHVsWGoxTEFRUlpub3dDbVN3RnJmdw?oc=5",
+      "publicado_em": "2027-01-01T21:44:01Z"
+    },
+    {
       "titulo": "Inteligência artificial transforma as vendas",
       "resumo": "",
-      "fonte": "www.band.com.br",
+      "fonte": "Band",
       "tags": [
         "IA"
       ],
@@ -491,16 +501,6 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUkRVMWtHQXNUQzNzdUVsY18tT1NNVExCc0xQazFoc1lVQWZwLUU4M3plUTFkbThiZHhFM0t5RjMtZjRvd3pDODAwdDcwRXhWckRFcWNkbHFyS3gxSlFaeTR3c2k4eVhGTURoanN0b1ZpOUd0TVpIelJfRFlKN2dsYmlZSjdwZzhxaE9lZ3BGeHpTYV9qVU55NmU1X3VrbVJDVjZVZmVwenV4TWt5WEdSZXZka2dYemZaSExLbF9lWGpwdw?oc=5",
       "publicado_em": "2027-01-01T13:07:38Z"
-    },
-    {
-      "titulo": "Small caps: por que essas ações são mais sensíveis aos juros altos?",
-      "resumo": "",
-      "fonte": "BPMoney",
-      "tags": [
-        "SELIC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOEtvOEFtbExBYUw5ODg3N3QzV3JpbElYWHZGZmJkSjVzSGtDQzhtWUdDVWtpTUsyYzY1elJvTXhmT3FrTDV3STNzM1lUZGxwdllNUk96OW5wRjg3MVo4WFMzVUN5Q2RGZlk1cVl4Vjd1dXlRYThLcGNGaDJHSVd1c2NyWnZXN0E?oc=5",
-      "publicado_em": "2027-01-01T13:00:00Z"
     }
   ]
 }
