@@ -1,6 +1,56 @@
 {
-  "atualizado_em": "2027-01-01T10:13:40Z",
+  "atualizado_em": "2027-01-01T11:09:12Z",
   "noticias": [
+    {
+      "titulo": "IA para pequenas empresas: três tarefas para testar sem abrir mão da revisão",
+      "resumo": "",
+      "fonte": "Exame",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVVYzSTBpOXE2Q2RjSHJBWEkwSG1yOWpyaHVoeFhNVXFmaHNhTXU4XzkwOVJLZWZLcGZDTDE2MGltNGtjOVhqWi1BZXU1SkNLcGg1eE8wQ25BanhnN2FxQ29Ud24wd0E3bTUwNGFXV0ZYeEx0R0lGczlDcnB6clc0VS1KMGs1c0JLNHJQX1o5WDd3LVB5VmhFTWQwWUxhRngtRVdHRFNXVVpQRzAweGJNZWJkNGk?oc=5",
+      "publicado_em": "2027-01-01T11:03:36Z"
+    },
+    {
+      "titulo": "Muse da Meta pode roubar seus dados? Veja como se proteger",
+      "resumo": "",
+      "fonte": "Canaltech",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNamM4cUFkSl9vWWtoNGtNQzBmbTd3cWpleEV5THhDUUpEYnBvaWE4WmNTMXZ5VFhqT1NYRjlvUm5hOTY5SmlWek5SUlZ3YUwwYUNkRGxHLXZLUnVCTUhpUU5RMWZXU3l0cnNGZGxHaGlYWDJKQmJMa190amRJRHowMWNtdUZLOXZTd3U4?oc=5",
+      "publicado_em": "2027-01-01T11:00:00Z"
+    },
+    {
+      "titulo": "Coreia do Sul impulsionada pela IA regista maior crescimento das exportações em 53 anos",
+      "resumo": "",
+      "fonte": "Euronews.com",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcDlaTlIwMW42LTViRjUxdDVFSkNpYkQyYVVWSW5hNDhMRWVlQUZ3eDUwWERmazVpd2hTVkVnd2J3NWM1alVyYnB6NklPeGN4QVVPWnEyMFg5OVNfTDRucjRVa0tvYTdhRzhXZ1R0SW1lSWd5TnBhSmlYVUI0SUZhM3daZGZqYldyc0lEOWl5dnZia3p3V0NmSGV6R0JJSEZvZVhhVV9WaFFUMTRzMVE3LTluOXdnaG93OXJpWk9zMA?oc=5",
+      "publicado_em": "2027-01-01T10:54:39Z"
+    },
+    {
+      "titulo": "IA Claude usada para espionagem e armas: entenda relatório da Anthropic",
+      "resumo": "",
+      "fonte": "Gazeta do Povo",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQM2kweExQRmhXV2Fpci1FRm83RGdocDVhaUE4UjVzeUlHeUk5S1lGNlBjQjJjcktJN0lUUjNkWnQ1YUpRYlBLZFNjOWV0akxBNVdjRTBwUUtMeGx1Q3Vxckpodl9nQ0hDVzR1QjRDY3JNMWY3R2xJNDRWbVQxXzNmbk1LNi1NUjV6MWpQajI1TkpfUnI2V2l5OXVLQnFkcVkxX0VmZTZyNXNUQlVBWURtS0Q0bw?oc=5",
+      "publicado_em": "2027-01-01T10:47:00Z"
+    },
+    {
+      "titulo": "Boletim Focus projeta alta de 0,60% do PIB em 2027, com Selic a 12,75%",
+      "resumo": "",
+      "fonte": "Acia Araçatuba",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWE9VdDZVd0pyenVDaklxUnZpZnFRRHRxU0wtNDBoQWktdXR4WmhobnNEd2IyUzN5N21DbTlrZkNLVXZrVlptSzF3RWQ1elNPV1R5SmNqSkNnOHp3NmV5SVp4TzVKSGNZcmcxYXQ0eEpsc3V3MXdqYTdidlFUVHFlUERhTXBibHBnOUdtQ242V0phQQ?oc=5",
+      "publicado_em": "2027-01-01T10:18:33Z"
+    },
     {
       "titulo": "Quem ganhou do CDI em 2026? Veja os melhores e piores investimentos de renda fixa no ano",
       "resumo": "",
@@ -30,6 +80,16 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdFNGeDFOZ2ZIM0ZWb0g4Q3FRYWJoRG5jUGlKU25lQXExYnEtSWNKR3VfaVU3Z292VWM0NWFjRm5RaGZlTkg3UzZfVjl1VkVYRURldVVHV0FxTmU2a29JWWpTMlFhOE4xTlZ0VFhjOHhvVXcwQk1GQ21nUDk0a08yODNBRFJkTUlIb1lN?oc=5",
       "publicado_em": "2027-01-01T10:00:00Z"
+    },
+    {
+      "titulo": "O ANO DA OBSOLESCÊNCIA SILENCIOSA",
+      "resumo": "",
+      "fonte": "revista piauí",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96bmQ1QUk1LUt4d241d2VGemNabjRuTnV2MlpYa0NWNmN1MnlxcFBVN3FEOEZ6ZTQwTDRiX1dsSVhMaDh5bDJDMnVITFdXdnBlbnMyNHViSFVQVHdwdmF5c1U4MmRfY0N4ZDZ5bjNBclh2QUxw?oc=5",
+      "publicado_em": "2027-01-01T09:40:46Z"
     },
     {
       "titulo": "Veja o que dá para comprar com R$ 1 bilhão da Mega da Virada, quanto o prêmio rende por mês na poup…",
@@ -80,6 +140,16 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWFVGRzViVF81akwxMFBRenV0N19WSDN6SExpWHZIMEQwLXFiTWRRQWRIUWVHeVhvUi11WFRTVjBiU0t3X0Y4VGpBQm1Kd2pQT2o0N1JObld3VHBpU0RNSmdjWURVcElwUV95R2RxNmszdlBveGszblZIa1RIR01pRnFicXUxWl96YU5DWElacER4bzJTS2V1bi1XcTFjS09TR1ZURTQ0ZUIxc2lGWGlYbWVVV0p0Unc?oc=5",
       "publicado_em": "2027-01-01T08:00:00Z"
+    },
+    {
+      "titulo": "Taiwan deverá crescer 13,6% em 2026. Procura de tecnologia de IA é o motor de crescimento",
+      "resumo": "",
+      "fonte": "SAPO 24",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWnJSY2FXTUJ3dXJnMUY2NFB5VDlaZWd1aXBCaUtPYW5nRFlmMDFrdTREYVlvZ2lGaDg4VWtsaGNZMF96bjhSZVZ1Y1I5MW45cjBHZTZWMTZwSmxFRHl4ZkxZSXdtX3F5ZVVCQm1WN2MzMl85UHNCU3FDV05LQklwRzVmYXZSMFo1R0R4TzhyY0U5ZWRPRUNXaVRRc1pxTk4tbVd2TUxfci1Tb1dyTzlPampwc3BZOGdfYnFkM19mN2FOVEk0M2gtQkhSVjFfemM1?oc=5",
+      "publicado_em": "2027-01-01T07:45:00Z"
     },
     {
       "titulo": "Financismo aposta em PIB fraco e Selic alta",
@@ -432,76 +502,6 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUmd3X3BqTGd0aWJ3V0lyU1dRdjlTZllvZ2h1N19mWUFyN1FFUGpock9nSDl4UXRHWlhNWFpfOXZFYW5XSEVHcVRTelFZOHJjM0FPUTM0QVRFVGFGYjBTRXNvZ3FMMjU0Ulh6SVpmS09rbnNSb29GVmc5d19RTURCajhn?oc=5",
       "publicado_em": "2026-12-31T18:49:12Z"
-    },
-    {
-      "titulo": "Orinu Em-boxer: Tempo e acessibilidade",
-      "resumo": "",
-      "fonte": "Com limão",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBnTlAybkptWGJpY0h1eVRMV2lmQmFPOFkyWmZyX0pubHpPNkczaWxnSmlmTVVYdzU0RFpEeVByaE8yNkoybmRGUGNtMlozS1EtNkdVd0RsQkg3a0hzM1E2SWZqcXJBbjk1U3ZzdW80RWV6Wjhu?oc=5",
-      "publicado_em": "2026-12-31T18:48:39Z"
-    },
-    {
-      "titulo": "15 previsões de IA para 2027 expõem o dilema das big techs",
-      "resumo": "",
-      "fonte": "BlockTrends",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQY0FJbEVMbWNrTnBzbVRIeUQ4dFk3dE96M2lJTGk5TmJpb2w5VVhQXzdBQTdYaVlQeGlNWEtDM3IxbzJIbl85bk1pWFRSREpiYU1SZmNUMTMzc3pabWlzR3JtUkFtV2N0eEVESGI5RFE0OThpclZkX0RWVW9ZNUp2OFJ1WERycklIYnRXYW1nanlNZDZoM1Zz?oc=5",
-      "publicado_em": "2026-12-31T18:35:42Z"
-    },
-    {
-      "titulo": "China estabelece novas regras de contraespionagem que abrangem IA e drones",
-      "resumo": "",
-      "fonte": "China 2 Brazil",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV01uUU1ueGRnOHZVX055NWt4RmZseGc4akk1alpYdkNreDVKYVRXeVhaX1FhU1llV2x5QTkzMDlRTF9BVUtrdW4xRmxRNXhOS3VIQzJuVzhGZFpCLW9WSm1Zd2JPckp1MEptakpJeHk0X3NjdV85Q2VxWGF2Wm9nUE1tNy1wQXVtS29GVGRfM180NUFROEZCZDgxTU1sWDRXVnpUaA?oc=5",
-      "publicado_em": "2026-12-31T18:24:43Z"
-    },
-    {
-      "titulo": "Economia digital brasileira soma R$ 93,69 bi/ano; PJ otimizada reduz carga de 28,5% para até 3,05%",
-      "resumo": "",
-      "fonte": "PIRANOT",
-      "tags": [
-        "SELIC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMjlXZThTbWpQYjlnZmtJeWNPU2x1cVBVZDV0dm9EUTBKQVJGdDZNRE9iNkxWNlVoODZ3Z2QwM3UxaVY2d3BEOVdUUkVLOE4tMFpxcXZMV1JtbWV6NG9RaEptbzV6NHQwUDJsODhtckJjaVpqcWY0dklmQ0hsQ2k5T043UWJpNFB4c3h1VmhTNmZXOUxvN0RF?oc=5",
-      "publicado_em": "2026-12-31T18:10:00Z"
-    },
-    {
-      "titulo": "Sony alterar a política de privacidade do PlayStation relacionada à inteligência artificial",
-      "resumo": "",
-      "fonte": "Times Brasil | CNBC",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOX1VoRWhyUXZhckpacUpGVWVud2p2V1JRMDVFUk9FX3pJaFdGV21SZTJDNjBoWlljRzhOZk1CZFRGZXMxcHFaN0s3eUtUb3FuUnVyUVU2dUk2X0c0akxfZGtKa0FYLV9rMG15UWF5MG9kN0E0MVZJZ1R6T0tna2w0ZTdRd29aa2xYZTd2cExrV3c2N21fOHVUOXNFUmhJUEs2OHhVSy1VU29KaTJpRi1PendjYTdPNDNwaEs2YVotVQ?oc=5",
-      "publicado_em": "2026-12-31T18:00:00Z"
-    },
-    {
-      "titulo": "11 tendências que devem dominar o mercado de criptomoedas em 2027",
-      "resumo": "",
-      "fonte": "Portal do Bitcoin",
-      "tags": [
-        "MERCADO"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUlR3SVBGb1JrV2FiY2w5UGt2V1hMbHhEUmNZa3IxVU05aGk1NHhVVG96WkxmRi1UdTU4MnJVeF9ObUJsSjhjVmRDTnoxckcyN3U3akRXWkhEd0xqT19GT0NOcjRMQ0cwMlpKOWNaclYyNS1id3poYldHbHk5V2VLOUYtUDYxZ0JNaGRBcnZaaU83bVI1QmE2eE9hWndBbUJZUS0w0gGoAUFVX3lxTE4zcUtiN3RGb0YtNFdWREU3SkpBNXpQTnFFSDN3Q2FGNlFpcXdmWWpJZnljcFI5dDZiWDY2eXREa3o0TWY5X05TQWhmRVJ3bGR1LW53VzhPbWZWaW02N3ZLVmtSZ1d4ZTh5TlpyMUt2bFlhVUpjVWFYTDJyNjYybHp3WTJLZUN2dXhNai1fVmdDWDdvX2VtNnJCd2ozRlg0RE1PYU1aVktiRg?oc=5",
-      "publicado_em": "2026-12-31T17:58:00Z"
-    },
-    {
-      "titulo": "Até 75% da jornada do RH é dedicada a tarefas manuais; veja como a IA pode mudar esse cenário",
-      "resumo": "",
-      "fonte": "Confederação Nacional de Dirigentes Lojistas",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYUluMDhkU3pOOTVteVF4RVEzRWdyc25GNXNJUnVpb0JuYUh2QnhVY0I5S0lrSER5eng2ZlRPS1dFMkk0Q1FFX0FjYk1yNzA5UlU4U2NLZmtXRW9ST1gyWWhnM0t5d25sbHZEVTdmZlpGeWN6Xzh6dUJkdXVzQWlkakp5aU4zem15d0VUYzAtSl8xem9HQkZDM24yZDBKUHFhQnJhNEduRDlCa2drcEhkZzBSODg1VnJnWWxMZVRR?oc=5",
-      "publicado_em": "2026-12-31T17:54:27Z"
     }
   ]
 }
