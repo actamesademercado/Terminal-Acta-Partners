@@ -1,6 +1,16 @@
 {
-  "atualizado_em": "2027-01-01T17:07:19Z",
+  "atualizado_em": "2027-01-01T17:56:09Z",
   "noticias": [
+    {
+      "titulo": "Alemanha explora computação fotónica para acelerar a IA e reduzir consumo de energia",
+      "resumo": "",
+      "fonte": "Euronews.com",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeXlQcklOZGl0cjlRdEszeW1NYm5fUWc4ZEM0Q1FUQTMxaDVSa0xCaEJFWUllVUg2OThYTXhyTkZnakV0OG1UWldvbTMtT0otVW5KeHE1MS1DNmlzUHdhY0RFVnljczZWc1Rkc1RSTFFUZ3pwX0RjQ1h5bkpzajdvMm43WUk5Q01nU3VmcHJOZGtqa2J1dDZFeVEzcndZYlp0eWY5UlFxbGluQ01GcWhLY00xcW9keWdNOVNv?oc=5",
+      "publicado_em": "2027-01-01T17:06:09Z"
+    },
     {
       "titulo": "Venturus destaca 75 tecnologias para 2027 em novo radar",
       "resumo": "",
@@ -22,10 +32,21 @@
       "publicado_em": "2027-01-01T16:26:52Z"
     },
     {
+      "titulo": "China propõe lei para controlar riscos extremos da IA",
+      "resumo": "",
+      "fonte": "Olhar Digital",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMWZJd09IamJVTGRnN3ZmVy1WSkJGN0ZBXzdGeXAxM1ZjMEl4UU5ReEhDc3ROSXIweDBPQUIxQURGcWRCMVJrX2Iyb2llZzJ4MnVZcnUzTzhqUWxqeE9LcEt2bS1CSUlQRV9MN0o1cWRCZGxLanZrYWlUYXNmc3VvWmtTNkRuWEJyQ0FiSmFDejFPNnQ3TXRxMXl5QjhnaF9HVnVsREVBRGFJaHZCaF9OR2I5TWhEcXMz?oc=5",
+      "publicado_em": "2027-01-01T16:23:00Z"
+    },
+    {
       "titulo": "Mercado: B3 reabre segunda com Focus e IPCA no radar Bolsa ficou fechada no dia 31 e no feriado desta sexta (1º) e volta na segunda (4), às 10h; janeiro tem IPCA no dia 12 e reuniões do Copom e do Fed nos dias 26 e 27",
       "resumo": "",
       "fonte": "Portal Terra da Luz",
       "tags": [
+        "MERCADO",
         "SELIC"
       ],
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPU0lQdTVTaVEwU3czZlpTaFRhNTJGZlJyaHlxUW5vUThIc3kyaVIweF90VU9TcVhwem5fVUVCeDI0TDJpalRNWGNpLTBqdnI5dWhyMDdCaEVhN0x1YXcxVlNncUE1M1RxM1l6TlFBTHZuQjVHSnRKMnZyYmx1NXZPR251cEtNbXdST2Jub0JhZTJNT3Rad1VZQW93?oc=5",
@@ -150,6 +171,16 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPM1VrOFFaSVMwTkRJVUlNTGI1Q3NfNVRiMS0zb2lqWTh4R1IzUEdndW11Rk1mLVNydjBVR1BMSXJZOEo2dlNBTnNIb29KSlF1cVJOMjhEMFRhQjBjYkpmRFVYOHJPUEZURVp4aDlUTWJuLWNNVDJPZjJ3Q05xTl8wdg?oc=5",
       "publicado_em": "2027-01-01T14:49:51Z"
+    },
+    {
+      "titulo": "Veja tendências para agro, energia, farma, tecnologia e bancos em 2027, segundo 5 especialistas",
+      "resumo": "",
+      "fonte": "Jornal de Brasília",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWXhEbWtJMlFQRlNlNC1FdXpYWVB5blVjUkRiRjJ4STFYRk1RODg3YUFqN0t3dnpfV2otVjBybTQ1bWw5NVdaZ3RxNy1OeHZZdGpfY1JDM0d1b3hGSDFrTVdldWpwZXFoNDJQMXVERkt1YXRHckJYaDRGVWpFNFQtYjhoVWhwS0p6dXlHRTZJRk9ycWIwb1poUUVZWmc2eXBwd2hrMG05dkNZb094UFhXcXFVdTVlU0U5YmlkbjF3SEhFZllkX0g4RmVUWlFZYXNZVDRvVFpQZF9sZw?oc=5",
+      "publicado_em": "2027-01-01T14:38:24Z"
     },
     {
       "titulo": "Economia brasileira perde ritmo em 2026, com juros altos e inflação resistente",
@@ -362,6 +393,26 @@
       "publicado_em": "2027-01-01T11:24:06Z"
     },
     {
+      "titulo": "Empresas estão produzindo mais com IA. Mas estão crescendo mais?",
+      "resumo": "",
+      "fonte": "IT Forum",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAxQkNzX3BRYjQtRjY3c3JRYmhFZ1k2XzhIeHdNVHJKdjlyTnJyUWdLOTIwLTVTUlRFT0dTRW5YVWprbkw0N0RLdDlVemtuRm5xU3JURlByemxqZHdFUnlGTDI0cTZGc0V1UXVzOVV2TWpabVlWOXV3bNIBfkFVX3lxTE5yNWsyVzBqR0xpUTBmdU1rNUhaZjFveXhqTXNGbHNlQW42MEJEbmN5ZnpDNlNoZ3BNck01RFFaZTVCWWwzbDFSMEhId2x3VlVycWRUakczQlp3SnBuMDMyaHJMcWNuUWMxem9sbzNnLWp5SFJodnlmdzlsM3ltZw?oc=5",
+      "publicado_em": "2027-01-01T11:08:37Z"
+    },
+    {
+      "titulo": "ROI de IA em 2027: como o CIO deve priorizar projetos",
+      "resumo": "",
+      "fonte": "iMasters",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNXgtMzNZV0REOUE1ZkJxaWlhYlRVRjQycmZsNkM0R21ZTmsya0xJcE9jckRMSHI1Q0ZuWVlGQXBERXYzN015YVRZaHNDRlZ2bVZwNWt3OEhrSjJkVGo2WWszR3VIRldxQW1DNjhaRDgyRU00eU1VUTBVNjFCWGpwS0diNUM1a0Y0QTBGekIxYU9fNm8?oc=5",
+      "publicado_em": "2027-01-01T11:04:12Z"
+    },
+    {
       "titulo": "IA para pequenas empresas: três tarefas para testar sem abrir mão da revisão",
       "resumo": "",
       "fonte": "Exame",
@@ -450,56 +501,6 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWE9VdDZVd0pyenVDaklxUnZpZnFRRHRxU0wtNDBoQWktdXR4WmhobnNEd2IyUzN5N21DbTlrZkNLVXZrVlptSzF3RWQ1elNPV1R5SmNqSkNnOHp3NmV5SVp4TzVKSGNZcmcxYXQ0eEpsc3V3MXdqYTdidlFUVHFlUERhTXBibHBnOUdtQ242V0phQQ?oc=5",
       "publicado_em": "2027-01-01T10:18:33Z"
-    },
-    {
-      "titulo": "Novas marcas, fábricas e tecnologias que transformaram o mercado de caminhões",
-      "resumo": "",
-      "fonte": "Estadão",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPU0ZCa2lVTjdBNmczOEJJbXRHZGtLZW9ZMk45UTlsby1mMXJ4N3RpSnVTUFVUWXVIWWptbGJENENTR1NnSHp6SElvODJTb0VSTGdheE5YY0REb0ozOU5SSjF3bl95R2swdnNFOGdvdHY3NmxuZk5EMGFHdUswRDVzUGN1ZVoweE4yU20xTTROenhmU05CdjUzdjNlckdILTVGSmxDdXRWUkVmUV84TlNIVFVrQWFWQnc0dWNNaVdMbW43cTUyM2dkLTZHN0tyZ2l4V1JpcEJaSks?oc=5",
-      "publicado_em": "2027-01-01T10:04:44Z"
-    },
-    {
-      "titulo": "Anthropic admite 2º vazamento de dados do Claude com títulos e URLs",
-      "resumo": "",
-      "fonte": "ativovirtual.com.br",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVlpmZ3QyNXBlWjJOQm5tN2ozTE9wZmNHSzY2WWJNeXRGYVhNTXhwYzJEaUp1QjBVMEMtWjdZWFkyRHhaVHoxOVlzdkw3VVZLZTBTOVRmMjRLSlU1Sm5xcHluMWxDc2Z3UFZIeHprTEp4NTFad0ZIUFpEcGNyWmVPcDBvZ2t1NWJ1eEcyR294cFFxUU5lNjZhN201RUZ2bkFXaFloaE13bHJHSVNmeDBqTlFfcw?oc=5",
-      "publicado_em": "2027-01-01T10:03:08Z"
-    },
-    {
-      "titulo": "Quem ganhou do CDI em 2026? Veja os melhores e piores investimentos de renda fixa no ano",
-      "resumo": "",
-      "fonte": "Seu Dinheiro",
-      "tags": [
-        "SELIC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNlI0NGJzY2o1MFI0bzlieWdDbkdLNm5NcHhWSVMwOGdsX25leEUyMWE5OG9ZWVZybllMYTNtSDlReFdFLWNldkwxaTFpZkZYTUg2MDlCLTg3SmwyS01sOGFBUWFKUE10NzJWcW1JQm1ib1pPc3ZrMjZEMlNFd2d5bi1EVDY3MFY4RUtmQ3lEbUNsTkZuaGZsWklGZldoNWJvRG9rRGRDOG1GcUN1NnRvYm1YQWJyRml6NVdXZXhZaw?oc=5",
-      "publicado_em": "2027-01-01T10:03:00Z"
-    },
-    {
-      "titulo": "Sicoob Credisul credita cerca de R$100 mi aos cooperados",
-      "resumo": "",
-      "fonte": "G1",
-      "tags": [
-        "SELIC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTHFTYm80QWljbkxmSFRkTGZYSXJBSWs1c29WMkNtcEoyb096aTNvWGlEX1dMa1VFdUg1a2Y4V0V2SWRYYkZzb0ZlenEtVkhqNlVKOHZZNlNkQ0lmdzdGbWNlVlBMYkg1SHZDX0wyUDFVMFNGNzlCOWFsU1c2Vk9QU2JtSHFxQlkxYzN2cC1DbDN0bENuakpudlBJdEo5b3RoSTIyejEycl9jcHhJeGFBa3BQV2JXOE1ZeExvMDFnRGVqZ1A5Q1Rsdzg4ZkNUZG44S0pzalVWdkFra3VPb0Z5ZVJ4bkdhbVBueUHSAfgBQVVfeXFMUDJkdldJNVlEaTFRS1RGQUM4bGNzRTRsRVBhX1B0RkFXS0pIZ3h5QktjQnFBeVl0ajNxWExPQUVYTmNQUkpadkZBTFkzZTNTLUxraXFBSEFUX0FnUDB0a21CM1RkdU9rZklWcWlibWo1M0FfRDluUnZBQlkwUTlWR0hWUHNDX3IxOE1JczRmUFozdk1EV3hobHBRQ0J0XzlKVTBpR0hqcFVoRkVocFM1RmlLV2U5TE9oRnAzVi0xeW1sOVd3bmtpNTNTU2IwTVpSWU1TN3ZDdWNHcDNWemZDUFdka25iTmhVdDRkdTYtTTkzTXEtMUxPMXo?oc=5",
-      "publicado_em": "2027-01-01T10:00:01Z"
-    },
-    {
-      "titulo": "Inflação deve travar cortes da Selic em 2027, diz especialista",
-      "resumo": "",
-      "fonte": "BM&C",
-      "tags": [
-        "SELIC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdFNGeDFOZ2ZIM0ZWb0g4Q3FRYWJoRG5jUGlKU25lQXExYnEtSWNKR3VfaVU3Z292VWM0NWFjRm5RaGZlTkg3UzZfVjl1VkVYRURldVVHV0FxTmU2a29JWWpTMlFhOE4xTlZ0VFhjOHhvVXcwQk1GQ21nUDk0a08yODNBRFJkTUlIb1lN?oc=5",
-      "publicado_em": "2027-01-01T10:00:00Z"
     }
   ]
 }
