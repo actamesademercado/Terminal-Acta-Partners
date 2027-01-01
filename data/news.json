@@ -1,6 +1,16 @@
 {
-  "atualizado_em": "2027-01-01T03:44:45Z",
+  "atualizado_em": "2027-01-01T04:47:47Z",
   "noticias": [
+    {
+      "titulo": "Diretor de tecnologia da Anthropic pede desculpas por falhas de privacidade do Claude e anuncia auditorias",
+      "resumo": "",
+      "fonte": "Unite.AI",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd0QyQm5KVmVNb0liMzZpeUdTcThMQkNkbXJYeWNJWHk3ajI0c1ZmSUtKUWFqbU9KTlluVXJKWkRzYW5xR1pFeUhxVVd6VDFrTVA3MU9mdGZjWFBuUl9xdy1oVlNwQlUzRlJwTTRFRi1sOTJHSFRRaWpnYmNCVjlIcVkzb29BdGhMTG1sS1FGdFduNm1obnFseUZFOA?oc=5",
+      "publicado_em": "2027-01-01T03:39:07Z"
+    },
     {
       "titulo": "Renda fixa lidera investimentos em 2026 e bitcoin fica em último",
       "resumo": "",
@@ -474,6 +484,16 @@
       "publicado_em": "2026-12-31T15:46:45Z"
     },
     {
+      "titulo": "Dívida pública pressiona juros, inflação e investimentos",
+      "resumo": "",
+      "fonte": "SpaceMoney",
+      "tags": [
+        "MERCADO"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONG9nc2JFdXNLTDJfZ0dVWlJjc3FhcnllSTZfN1dVMUVCcnc5OEI2aEtwTEoxemtGZFVPMDZReUxlY2h6YmlZVUtXdFdQUzd3TkhDeDZTVTdTYVBUbmRPaUhIQ04xWnZVVlZ6aUlSNHJldWNxVlpLaDVBaVJ5R2FhcmN5cUZNN2FJby0wTWNIbGczQ0lR?oc=5",
+      "publicado_em": "2026-12-31T15:43:00Z"
+    },
+    {
       "titulo": "A grande despesa do Estado é com os juros sobre a dívida",
       "resumo": "",
       "fonte": "Hora do Povo",
@@ -482,26 +502,6 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQajY1QUZ5ZTB0MjJnTTA3VFJaWkdjaVBwZHRnYm54TU85M0dKMC1DSndyby1Mc3ZfSGpHQ2x5LWFaY2N2Skc5bXFfeDVpZHV5dmRtZzdyTlNObTYzYmdISmRqaENSZjVqYTlOeFl1Wk5LbEtmSWU1eURrczk1eUFvNk5jd1RxMmhEdU9V?oc=5",
       "publicado_em": "2026-12-31T15:35:46Z"
-    },
-    {
-      "titulo": "Transportadoras poupam R$ 52.313/ano no LP Carga e creditam R$ 328.812 em diesel e pneus na LC 214",
-      "resumo": "",
-      "fonte": "PIRANOT",
-      "tags": [
-        "SELIC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ1dqcTdUTG1VRjBzNm0zT2lvYmk2U0JhSEtRMWZVODdnMHltX0JITmw3Q2JKdmI1UDR1NVIydmpPekJQdUJHOHM1akxYWTFZSXgwR19aUVYzX3NPY0gwRl9SZE9SZEp2NWwxSlRjazZYM0NtWjFyalJib1Y1SW1IYm9iTWE5MXBpSHpUNUYza0FsVEw0VlRzT0c2ZDJpV2JrQlE?oc=5",
-      "publicado_em": "2026-12-31T15:20:00Z"
-    },
-    {
-      "titulo": "Mega da Virada 2026: veja quanto renderia o prêmio de R$ 1 bilhão nos principais tipos de investimento",
-      "resumo": "",
-      "fonte": "CNN Brasil",
-      "tags": [
-        "SELIC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPbFYwdHlGc3N3aklQSzRieVpwQlVyX0NCQ04tNmc4M2N5bDJpb2EyUllhSGRCQm5RNXFVV01sanZVVEtFTk1PQmJsZlBES0lLMU9GaGhNWXhtUWd4QnZVLUcxeXk5NkpaMnRvWjNaaUpSeHJ4ZjRkU25oQm8yYUp3MlBvN0xOUmtsakRaV1lsVVZfS0VxM1JLc2JJdmJEMU1IMXUySkhxSmNWVkJnYmZoZDJpSDZJMmU5eVlRX0FlbGg3cEtwT3laME4zam5OSkFSN19SMDNtWGxSWU9mNWFoVHdLejhTVXNLUmc4QnlmRkRheS1n?oc=5",
-      "publicado_em": "2026-12-31T15:19:54Z"
     }
   ]
 }
