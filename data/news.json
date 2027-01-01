@@ -1,6 +1,16 @@
 {
-  "atualizado_em": "2027-01-01T05:46:59Z",
+  "atualizado_em": "2027-01-01T06:50:22Z",
   "noticias": [
+    {
+      "titulo": "IA em 2027: tecnologia imprevisível redefine ciência e robótica",
+      "resumo": "",
+      "fonte": "Euronews.com",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNc25CYmNpUXJWbUtXU2JEV1Qwdk03T0NFTHFDV1ZwNjJtU1VqMXhFaWZSM1FDdWtDWGdxQTdVRExNRDFOVGJadU1FQW5rT0toZmxIUVkwVlJ2LXd3YlRiQnhtbmh1R2ROVmlQVm11cXRyeTJYbHdwRXZ6WkFuTm1iYkRwb1NxSEUzSTNackJxSjJEXzdXV0RFZDh6dlltQQ?oc=5",
+      "publicado_em": "2027-01-01T06:00:46Z"
+    },
     {
       "titulo": "Diretor de tecnologia da Anthropic pede desculpas por falhas de privacidade do Claude e anuncia auditorias",
       "resumo": "",
@@ -41,6 +51,16 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeloxN19LNGNCNnR1c3E3bnJqdFNCcmZTanRPZXBVZDc4NVhyOEpMd0FpeHZ6MjZGTVhONS1yeFFyaFotSk1lWFEyZmhIc2hkSlFuVEpkSUFIeEg2SmFZcFFnMnhRNUFiT2NBQzZENEVtaUctWnB3WHBwbVhVX0xCZlFtNHJUN2xx?oc=5",
       "publicado_em": "2027-01-01T02:58:33Z"
+    },
+    {
+      "titulo": "PGBL com portabilidade (0,25%) supera CDB em R$ 145.498 em 15 anos",
+      "resumo": "",
+      "fonte": "PIRANOT",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNjV3VElramYzd081V0t0RFR3REpPSm1iR08yakNUTktsUjA3TG12eVhQQTdEUGJYQ1ptUWIzSnZJR251aVRNTUVPTlA3UzVwenN0d3JzbExCTWJCMkQ1N2ZQOHFid0xzd2pnMmxaQURQQzFiTVZOa09lc2RGSV9EZ0FoY3Q3OGdhNHBDRA?oc=5",
+      "publicado_em": "2027-01-01T02:50:00Z"
     },
     {
       "titulo": "20 acontecimentos que transformaram o mercado de inteligência artificial em 2026",
@@ -482,26 +502,6 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTkdLMEFlM194MmY5V2Z6Zy1EVzl4ZGZEandfdjFZQzFOUG9EOTRXbE1ETEpsbWdHNVIxMnlPeDZiR2d5Mk9kRXlpMXJzQWd0VXo2VHo3X2dNczRyN1VlZ090TWpTVjBKazFGX2hkUFpyR1kxZFdKakdPOU5IOFdwbnVGVXl2S1RzcmVaZVB6a1VjVWFWaHEyWVFGLVM5elltWjE2eTJjSQ?oc=5",
       "publicado_em": "2026-12-31T16:05:42Z"
-    },
-    {
-      "titulo": "Artistas de IA no Spotify em queda: de 14 milhões para 5 milhões de ouvintes em 6 meses",
-      "resumo": "",
-      "fonte": "Hardware.com.br",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORUxzc1NLMlNRblpWMUdFQkhXRDBRNkVSOU1fQzFzMnRPSXlJOS1GakdYNmNvSnhyNjBIX2NBbjFWN25rZmRScHE3M0lWMVQwbC1jc1hpOE1rMkRQaW1jWEs0b2NSZmF2cDBXOGtOQkNIdjhhT2FnVUZqTmQya28xbG14TQ?oc=5",
-      "publicado_em": "2026-12-31T15:46:45Z"
-    },
-    {
-      "titulo": "Dívida pública pressiona juros, inflação e investimentos",
-      "resumo": "",
-      "fonte": "SpaceMoney",
-      "tags": [
-        "MERCADO"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONG9nc2JFdXNLTDJfZ0dVWlJjc3FhcnllSTZfN1dVMUVCcnc5OEI2aEtwTEoxemtGZFVPMDZReUxlY2h6YmlZVUtXdFdQUzd3TkhDeDZTVTdTYVBUbmRPaUhIQ04xWnZVVlZ6aUlSNHJldWNxVlpLaDVBaVJ5R2FhcmN5cUZNN2FJby0wTWNIbGczQ0lR?oc=5",
-      "publicado_em": "2026-12-31T15:43:00Z"
     }
   ]
 }
