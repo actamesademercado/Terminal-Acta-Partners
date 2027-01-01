@@ -1,6 +1,96 @@
 {
-  "atualizado_em": "2027-01-01T12:00:30Z",
+  "atualizado_em": "2027-01-01T13:26:40Z",
   "noticias": [
+    {
+      "titulo": "Especialistas antecipam impacto da IA no emprego e nos robots humanoides em 2027",
+      "resumo": "",
+      "fonte": "Euronews.com",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWHh3bXBhd2dTVlEwcXBmQlVaaUY2aTV1MU9UcGRIbFpxLW1hZzV3cG94dHJlSE5MbFZjdVUzNXF5Rms3M3dfTEhITXFJVXNsaFRVRlZhdE5jSEU1SlJhYkNqSy1iSjBXY011UDNrQnlSWk1fMUhFWW9pVFU5S2tLcDF0Zm1pLS1FbGNpUmdwUVNUSkVEZng0YldmdV9QSkVKek5yT2VGcWtxVGNnQnNZYmVLSktsUQ?oc=5",
+      "publicado_em": "2027-01-01T13:12:51Z"
+    },
+    {
+      "titulo": "China pede controles rígidos sobre IA para conter 'riscos extremos' em novo projeto de lei",
+      "resumo": "",
+      "fonte": "Rádio Itatiaia",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMmxucHpWOV9BVERGTUJsX3hyOUVWQlpwd1p1bVFCUlREdVdaZ2EybjdyaEZ3MzZIWG12dVBSSDQ1b0ktWnNmNnh6YXZGVkozOGN4X0t3MXE4RzJlSk5SbFk0SmlmUW5keUpMdnp1N2NDX2lJLWlVX0VIeVh6bEhCRTc1RS01b1p1SThmRE5iQ0V2bHJDYUdMVE9OUzhFWEpjaU1LMk05SjgxY2pnMUlRTDBYVWlzODA1bWVfbUFTdWU?oc=5",
+      "publicado_em": "2027-01-01T13:09:07Z"
+    },
+    {
+      "titulo": "Agentes de IA negociam carros usados em sites especializados",
+      "resumo": "",
+      "fonte": "Jornal de Brasília",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUkRVMWtHQXNUQzNzdUVsY18tT1NNVExCc0xQazFoc1lVQWZwLUU4M3plUTFkbThiZHhFM0t5RjMtZjRvd3pDODAwdDcwRXhWckRFcWNkbHFyS3gxSlFaeTR3c2k4eVhGTURoanN0b1ZpOUd0TVpIelJfRFlKN2dsYmlZSjdwZzhxaE9lZ3BGeHpTYV9qVU55NmU1X3VrbVJDVjZVZmVwenV4TWt5WEdSZXZka2dYemZaSExLbF9lWGpwdw?oc=5",
+      "publicado_em": "2027-01-01T13:07:38Z"
+    },
+    {
+      "titulo": "Small caps: por que essas ações são mais sensíveis aos juros altos?",
+      "resumo": "",
+      "fonte": "BPMoney",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOEtvOEFtbExBYUw5ODg3N3QzV3JpbElYWHZGZmJkSjVzSGtDQzhtWUdDVWtpTUsyYzY1elJvTXhmT3FrTDV3STNzM1lUZGxwdllNUk96OW5wRjg3MVo4WFMzVUN5Q2RGZlk1cVl4Vjd1dXlRYThLcGNGaDJHSVd1c2NyWnZXN0E?oc=5",
+      "publicado_em": "2027-01-01T13:00:00Z"
+    },
+    {
+      "titulo": "IA grátis no WhatsApp tenta travar 'pandemia de golpes' no Brasil",
+      "resumo": "",
+      "fonte": "TV Sim Brasil",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSjktSlVCSXFwdWVEYjRjNUpMQzNSb3dRX1EzSUc1ZWZobkhrWHRSbWNDRWF1ZmVZMDFaM2tYZWloTzVEX0JtMFFBMnc3QWozRVVNaDd3NjZxc2ZYWDNWd1ZXMmg0ZVNNc09jVk1NUHlmaWRtVC1aOTRSRlZWdHgwRlpYWG1KdkZDc0p3dEFLVGdCSm9NQ1d6Z2RNM2NGMm1jX1JfVTVlTlk?oc=5",
+      "publicado_em": "2027-01-01T12:34:17Z"
+    },
+    {
+      "titulo": "ABRIA define 3 prioridades para o Brasil ter IA própria em 2027",
+      "resumo": "",
+      "fonte": "TV Sim Brasil",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSHRfZmhnYnE3X1JVNGQ1TFZsWUFUcTJtRURzVF9nc3h3YUh5d0V1VkZQQmpEZEZwRGpxWXV4d01DVU94ajBtdUNLTlJRdkYtWkZGMngwWDEtV2JZVnpPc2pZQUNKQ3BzRkNVZWVCaEFuaHo3R2k5QmpxVWtSVEpKT1U1YW9LWjFmY0hGc3dqZDB6M2N0b0J2cGczc0Nfc3VXZDZHUzBEcw?oc=5",
+      "publicado_em": "2027-01-01T12:28:49Z"
+    },
+    {
+      "titulo": "Tecnologia na Prática: como a IA pode ajudar um pequeno delivery a prosperar em 2027",
+      "resumo": "",
+      "fonte": "www.guairanews.com",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUnB1bTVpdDI3VzdGdmVqaS1MT0lUZWxTbzBIRFM2VVJ0VzB4LUtfaDFjdzA5UUN0Y0hCRF8tQ3dpMC1TcVVKSE1xNHVuSjdPLUVfRU9HcjhwSklOclU2cmJ0dnhicDUxQ0ViclcyVWJiVG1BRTdzeVNlRUcwbExSbmcxbk1lbXRmamtMbXZR?oc=5",
+      "publicado_em": "2027-01-01T12:06:11Z"
+    },
+    {
+      "titulo": "China propõe controles rígidos para IA diante de “riscos extremos”",
+      "resumo": "",
+      "fonte": "Tribuna do Sertão",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbHZRcjNaWkZEUE8xWGkzZjlPejZ4YndWQ190UG1ORUZkcHNYTWFFQ2NkdG9neXhsekdtRC1WZ3NpSklnRDRRcENKMGFmekdYRkctczJjN0pBUW13MUFNRUF4eHVTZFQwNllwRWU0alVWbXk0VG44OFFrZ1BNQTF0X3BSQXBjajA2Wm5xOFVVM2l3ZGJlcUVTREQxUWxNNXlCZGNvYlJqSlRMdlNvR3NfSk1vZl9iaWpkVFJESmRPWWVrZw?oc=5",
+      "publicado_em": "2027-01-01T11:42:00Z"
+    },
+    {
+      "titulo": "À frente da ciência e tecnologia, PCdoB atua para Brasil avançar na soberania digital",
+      "resumo": "",
+      "fonte": "PCdoB",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLWIwUjFQZjVTUUVQbmNWQV91QTZ3a01jRmxpc3ZqLTNRQ1Y4TFJvV1g3LXpTcUhJVHczd3RiWDhJUXFsZFhWWkNFMG8ycmI5X3I0c2FlSWRTMTZNU3QxTHZJaXNSNERLY0ZvazRZYkhPYS10U09QOEdicmpQLWxtWjljbENJdGZJTC1tbHdxY3VoLXdyTzZYc2xJeXhKVWdqeEhaZEZNbG9fVGlaUUVYb0s3RlNJQQ?oc=5",
+      "publicado_em": "2027-01-01T11:30:56Z"
+    },
     {
       "titulo": "IA para pequenas empresas: três tarefas para testar sem abrir mão da revisão",
       "resumo": "",
@@ -20,6 +110,16 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5ZMjY0cnRBOHg4R2ViMFJ3ODh1Tm5OV0ZKTlRBeXlaTmR1V084TWJkRnZtb3Zvb0JUQlE4?oc=5",
       "publicado_em": "2027-01-01T11:02:28Z"
+    },
+    {
+      "titulo": "Com plano para IA, Brasil avança para alcançar soberania tecnológica e digital",
+      "resumo": "",
+      "fonte": "Vermelho",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORGtpdFFSN2Y4S21VTHlpMDlZWUY3YlJsNEZuaHpoN1dSTlVJSVZFUERWNVhVOVI2QTlORVdPTmJtWXlSd204RnFLQ2JjQ3lpMVVjQ1MxLW1wNFJHeWV2TFBZa29lRF9ORWZiSGlRYkxIc1UtT21qR3l0TEl2ZmZEZ010QXhqdy00WXpwY2hfQ3RZR1A5OVU2TWRDZzlKNWQ2b2lfUDRnN0tUS1k0QUl5NTBUbw?oc=5",
+      "publicado_em": "2027-01-01T11:00:00Z"
     },
     {
       "titulo": "Muse da Meta pode roubar seus dados? Veja como se proteger",
@@ -50,6 +150,26 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQM2kweExQRmhXV2Fpci1FRm83RGdocDVhaUE4UjVzeUlHeUk5S1lGNlBjQjJjcktJN0lUUjNkWnQ1YUpRYlBLZFNjOWV0akxBNVdjRTBwUUtMeGx1Q3Vxckpodl9nQ0hDVzR1QjRDY3JNMWY3R2xJNDRWbVQxXzNmbk1LNi1NUjV6MWpQajI1TkpfUnI2V2l5OXVLQnFkcVkxX0VmZTZyNXNUQlVBWURtS0Q0bw?oc=5",
       "publicado_em": "2027-01-01T10:47:00Z"
+    },
+    {
+      "titulo": "Notícias sobre mercado-financeiro",
+      "resumo": "",
+      "fonte": "Contadores.cnt.br",
+      "tags": [
+        "MERCADO"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wSUZnZlpkSE53V2dlc1J4Y2dFTU9Uel94R3A0YnR5VXJ5aklINmcyWVEybXNVVVN3aThuUE1lYnY2eTdWbEtqOU5DaHpNZ3c5dGp0engySE5QazhlaGtyTzdzZHlZMkI0UUZ0Q3VHWQ?oc=5",
+      "publicado_em": "2027-01-01T10:41:50Z"
+    },
+    {
+      "titulo": "Focus: mercado financeiro volta a elevar projeção para fechamento da inflação deste ano",
+      "resumo": "",
+      "fonte": "Estadão",
+      "tags": [
+        "MERCADO"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWl9jTmphMjcwSllpU1p6NVRhUDlCVVlCRWtFWWJ0dll1Q25yWW9zaVZWWGtSdHlqT1VnTDR6U1FpRGZ0STk2bldrSXZ2b2VRRHY3YVNBODhzU1ZidVh0NzJMS3A5OUJyYTVOd09iSFhBZGlBQnItMXctdnVGLVlFTi01MVptZDFjbzd4b3BKU1pXWEpoVFVqSzZ6T0R6aWVGckVpbGR3?oc=5",
+      "publicado_em": "2027-01-01T10:41:46Z"
     },
     {
       "titulo": "Boletim Focus projeta alta de 0,60% do PIB em 2027, com Selic a 12,75%",
@@ -90,6 +210,16 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdFNGeDFOZ2ZIM0ZWb0g4Q3FRYWJoRG5jUGlKU25lQXExYnEtSWNKR3VfaVU3Z292VWM0NWFjRm5RaGZlTkg3UzZfVjl1VkVYRURldVVHV0FxTmU2a29JWWpTMlFhOE4xTlZ0VFhjOHhvVXcwQk1GQ21nUDk0a08yODNBRFJkTUlIb1lN?oc=5",
       "publicado_em": "2027-01-01T10:00:00Z"
+    },
+    {
+      "titulo": "Os multimilionários da tecnologia estão divididos sobre o futuro da IA: estamos condenados ou não?",
+      "resumo": "",
+      "fonte": "sapo.pt",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdU42aUlIOU1DMG1oVE02ZVctUUVmRl9BT1FoclJTZnFHa2dIeGRqSzF1M3Q2R2xDdzMtQUFmZ1MtcG82UDJTYkJKemd6alhaMTBSeXR5a2ZIMVMycU5vd0ZkVmhmcDUzWWNKWkxpSjRYNm1ITkpXWkNaaVl1TkRfTG5xRldUcXg4Tk9Sc0NYak1SLW90T0xFZlZhSEpUaXFCMG5Ld21JVG00cnR0cmkwWWRvcThSZ2NkZjhWOE5QZXBzdnoyY3lWYWZtOUgzZVoyZERsN3BuaW90YVZ6?oc=5",
+      "publicado_em": "2027-01-01T09:43:00Z"
     },
     {
       "titulo": "O ANO DA OBSOLESCÊNCIA SILENCIOSA",
@@ -371,137 +501,6 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93eXZBOVNEV21INzQzT0ZuYkVKb1FsYkRhajFnZ3hBaEZqVW1xWnJ3Um0taW5hOGI0MGs4ZnFXRWNadU9HV1J5T2syS3VpV2lMdmFfNEoyREk3QjdFTEg5QVI5ako4eS12?oc=5",
       "publicado_em": "2026-12-31T22:57:28Z"
-    },
-    {
-      "titulo": "PureLink Control leva IA à automação audiovisual",
-      "resumo": "",
-      "fonte": "Live Marketing News",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRWNWRkNNZ24yZHVYUGYwQkFreTRjNmxuaXhoUEFaRThxN05iTWtDblFGRXNpc04wcjFldXRPTS1qbnI0T1ZNcDNfcHhvVU9vNlMwMHJKV2RvQkpBdlMwR04zZjEyQTlOYlk5MTZIa0NDRHVDM1BIUTU4NkRGOGs2ay1NazBSZw?oc=5",
-      "publicado_em": "2026-12-31T21:38:00Z"
-    },
-    {
-      "titulo": "Melhores investimentos para 2027: o que o mercado espera",
-      "resumo": "",
-      "fonte": "EBC Financial Group",
-      "tags": [
-        "MERCADO",
-        "SELIC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNckFRd05QeWtBVm9rRHJVOW1JbUVsSHRKVFU1VkwtTW0tYXZ4REJ2RUh4VDd4cFJoRlNOa3dNSGNPdkk1X08xQTRtcDQ4T0UxWTA5MEdaSXJNdGNCc1BuUDlDV1JNUmd3U2RJX1UzMjBXanFxdk1FeC1fTkJNS3U1YTBzeDdIajlZZjA2Mw?oc=5",
-      "publicado_em": "2026-12-31T21:36:00Z"
-    },
-    {
-      "titulo": "DeepSeek expõe o dilema bilionário da corrida de IA nos EUA",
-      "resumo": "",
-      "fonte": "BlockTrends",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRFBJaFZkVHhQeEVPMGtTbmU1bjVNc1VKWkc4aUpSczh5RHFNRzIxMUF2SG9fV3FkMHdjR2prQ19tSFU0dEEwVUcycDJqR1E1UVd2N1dhNzhjX3J5cllpcmZ1SEswSU5Ed0FtY2JhbmFrbmFQZjhEQ0xMZUwzRmJHR2wzcktORVc0VWU1Qm9NNlZVUQ?oc=5",
-      "publicado_em": "2026-12-31T21:35:44Z"
-    },
-    {
-      "titulo": "Mega da Virada: veja quanto tempo levaria para gastar R$ 1 bilhão",
-      "resumo": "",
-      "fonte": "Oeste Mais",
-      "tags": [
-        "SELIC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUzRRYzVYYngzV3hkdEY1R1NuMlhrLWdSdWdGSEQ4cDlTbUVDNFVLRjB2SDV1ZXhSOTF0OWpKaW5vX1l0eFY5emg4TnJxbklnWnFPVXRaWlJZbFRMTmNnd2pVNmZDOGRFVzdiT3dOMjljdXNuazN3MzNkRXdXSUhoUWw2YVJaRzBVMU14OHAwWXVqQkxOMnRsTnh4TkQ1eUlYTk5DbWNVbm9ocnlES25fSg?oc=5",
-      "publicado_em": "2026-12-31T21:27:46Z"
-    },
-    {
-      "titulo": "O que dá para fazer em Mogi com o prêmio de R$ 1 bilhão da Mega da Virada?",
-      "resumo": "",
-      "fonte": "avozdocampo.com",
-      "tags": [
-        "SELIC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWlJrNXJhUE82NmpCbm53XzBNX21ESzlkb241bzRVNUtnX3BFZ0g3UUM1ak9BSzFZMUhfc2ZhMnN1aXBjemRXdWNBZUVYazNFUHRPeU9fVTRXUVZKSkFERDVvTWVhSGxaRktOZU1zSmVIQVA4RktmdWhpTjh0STJNNmVmQnBlaG5KNDVGT2lKN3VNYjhQaFpMQzh1bmktd1lCaXJuc1BtWQ?oc=5",
-      "publicado_em": "2026-12-31T21:00:48Z"
-    },
-    {
-      "titulo": "Aplicativo usa IA para simular ‘dates’ antes de os usuários se conhecerem pessoalmente",
-      "resumo": "",
-      "fonte": "O GLOBO",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNODA5eGMzOGJqNF9Kbl9wcFl0YlFfQXlBcFN2bnRET2ZPUDNLRm1Zdm5iSHVEeWlTdXFLVWI3dnZkZ2diM3RVdUk5T3RtVXRNX09GdVU3aUFjb1NxNjMzUWtsVEtiVlp2UmhlNVlrZnZIbWlweHNMdlVLb2V1bkc0V3FVeDZTT3FhMDhXNEdFVHQzMmdNczgtN016NWF6N2w4djRYVEJjdHdGNUVTRDgwTXVyOWlYUFA1cVU2Zm1GNlRGU2UyNzdpQXV3VGVjTml0MDBmenpjSlREUVdyQlJpcDlSYTZfNHphTmVUOVRIVHhNLUdKXzI3a0dabzTSAYsCQVVfeXFMUGR5SjlYejNrTW9TMHBidDZmOXdGRUoxbXJXMUNGUk5WSjFtbE11aWpHcVdDUFpsMk5tZzlhRjRsRVpXVkQtb0NiVmRzeHgtVXlTSi1Ga1FBazhEYWtENFhJZFBJNkVGeUVBYWptTm5rTFd3bDNfbEhiam9LdTd0UWRnUnFkbU5qWG1JN1BDcnBuRTRva3BnRVdVWkpMR3k5emFPWkR6Wl9KMzZuWXVBQVdiVEg2QkdjYVc3OWcxeHMtRy1wdW9oeDNYMHpmTWR4T3k0LU80OHRCd014YXRYYk1ZNHNGTnBoSTU3WmF2Z1I4M2ZTeVM4TVQ2UV9MbTZBTU5xcmh5YlRlRmU4?oc=5",
-      "publicado_em": "2026-12-31T21:00:00Z"
-    },
-    {
-      "titulo": "Brasil entra em 2027 com juros altos e perspectiva de crescimento menor",
-      "resumo": "",
-      "fonte": "Tribuna do Sertão",
-      "tags": [
-        "SELIC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOWNFZWVESi1TNEd5R3VNYXlkZW9ZbHBJZXdwWndSLUhOVUtWU3d1ek1iM3F6OE4wNlRrTXBRY1dRYy1qWGUtZEJxazF6bU9KWHN4TkVEYnNCbEZzdUc3b2lvd21MdUNZdHEwRzQ5R09zdlNELUtpcTdxMklLWTJTMWJBcVEydDBvcXM1SGZPX1BTYkVEMUhKenM0cTY4Zk96bHlRU1A0Z0x1WVlHOEpZVHBEaloySzh2WEYwUWtCTGVqUGtCbHNBTXcyR0ozWTQ?oc=5",
-      "publicado_em": "2026-12-31T20:55:00Z"
-    },
-    {
-      "titulo": "Corredor de Piracicaba produz R$ 12.203/ha — 32% acima da média brasileira (IBGE PAM 2025)",
-      "resumo": "",
-      "fonte": "PIRANOT",
-      "tags": [
-        "SELIC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUmhySWhJX3MzMnkwd2JfSmRrZFdieWR2SmdBM1ZTNHQzNElCM0FBMlk2UXFaUHhDeVpkVmIzeHh5VFRXUVJBODVYV0FBN3lrVjhWdllEc1o2NWVOTGgzZ3V5WnFIM01oR0xiVmJtU1c5Tk1MUXhlbWN6X2Y1SUYwSTlVd29KdmpJalVtVzREeTF5bFNLcGVpbmx3?oc=5",
-      "publicado_em": "2026-12-31T20:50:00Z"
-    },
-    {
-      "titulo": "CEO de IA da Microsoft pede proibição de agentes autossustentáveis",
-      "resumo": "",
-      "fonte": "TV Sim Brasil",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWlZCeV9jUGVnb3lULUhKVDZ2aVU5Um1OTzVPYmk4NDhCR3VPSC13OVB3MVc0cTVrYlFGdkNTYzdYQ0gwaC0wYVNjTjFKV2RwY0xtMWN5dU55LW9TbVhUZzdMOHBuMi1QSnNKVW43TGFycUg0SS1SeEE2czVsdTFBVjY0OFQ1LWFBNVVmM005RndPVld4WkVHZW1OSC1KUGZqSTFxdGxYR0w0dXFHUWVZcC1PaW42Rk9kaDVUX2xB?oc=5",
-      "publicado_em": "2026-12-31T20:19:10Z"
-    },
-    {
-      "titulo": "O que saber antes de dar a agentes pessoais de IA acesso aos seus dados ou dinheiro",
-      "resumo": "",
-      "fonte": "Times Brasil | CNBC",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZVVfZm5ibUhadUlRa1BJSDlUUmxNUWZKY0RoMFdTZF9xRElvZnFSLVNEYldSSWUyVl80VVVLSDF4VFJ3aFlaUjhReUZmbmVLM3A2OGc2dU56M0Z4MXBodS00M3FSY0kwcFdva3BIVzJBN3BpZS1RaGNYdzdyaDJVXzBYOTlkQzVqUjFkQWtJYV9jdFZ1cXltYklUaVk4czdnRHB6cm5La2hnY1lES2Q2b0ZybDdVM0pGS1BVbFNzUHR3Zw?oc=5",
-      "publicado_em": "2026-12-31T19:47:00Z"
-    },
-    {
-      "titulo": "Entrevista: CEO da Nuntius Games critica IA como atalho criativo — \"Tecnologia não pode substituir o que torna um jogo único\"",
-      "resumo": "",
-      "fonte": "NintendoBoy",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRDdQckFPWm5MVm5ZOFhwaTRES19FME4yeU1xYTVpTEpLdVpzNGhEYVVwamtXeU5Wd1FGVDZjVlpYeTQ0aXljVWliVm9MQXkybnJsWTRGMmVKYUZOeVYyUEJmVzdwdHN0ODk1WHRJOTJ3ZTh3ZWdTUjBLZnN4ZFJhZGZNYU1EbXpjTGlmek9jTWlKOG1mTW9MNVJwTDVZRExnX213dDkyZkowRzJtSlhOQWpwVEZjRlZtc1lwV25tMHJtUDc4VVhrdHdEOEQ3dlFEamlxZVozQU1vVXlIT1diOXNhbWpPX0NYcVhNWQ?oc=5",
-      "publicado_em": "2026-12-31T19:40:53Z"
-    },
-    {
-      "titulo": "Mega da Virada 2026: saiba quanto renderia o prêmio de R$ 1 bilhão",
-      "resumo": "",
-      "fonte": "Rádio Pampa",
-      "tags": [
-        "SELIC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZlpFM052eDVGM3hhT2ZsN1d4ZFpCdkRaZUd1TmZETm9RLUQ0ODd5T0hJaXlwTkt3dWZXVlFmYk5nMzB2ZldHUTZBZ1MySDVjT09GcGNXZU9TV0xNVWNFSlEwMzBCaUdPQy1YSWZSdVhDRlRkd0p6bEhnNmlaRTB4RWNfOEh2Vm5LdHlpajVwbmprRExfdUtrejRaMA?oc=5",
-      "publicado_em": "2026-12-31T19:31:52Z"
-    },
-    {
-      "titulo": "Vagas de entrada serão as primeiras a sentir impacto da IA, avalia especialista em tecnologia",
-      "resumo": "",
-      "fonte": "Times Brasil | CNBC",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX1B2NGxJM0JMcFdEMVFfX1lNejVtSjBBRlVpb2hHWE1teDMyWFE4ZC1ybjYxMnk4SjJzOVBVeTJDRnhxZkVyNmlRSTZKOXJqVXMxR1ktYTV6amkyemxsM0ZKcjJFdjZOLWFiTWp3bnZDcU4ydU96dUg4T2t2VThCZ1NRNWNsQ09EVGZkcDZyT25xNkJaUEdMMw?oc=5",
-      "publicado_em": "2026-12-31T19:07:00Z"
     }
   ]
 }
