@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2027-01-01T11:09:12Z",
+  "atualizado_em": "2027-01-01T12:00:30Z",
   "noticias": [
     {
       "titulo": "IA para pequenas empresas: três tarefas para testar sem abrir mão da revisão",
@@ -10,6 +10,16 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVVYzSTBpOXE2Q2RjSHJBWEkwSG1yOWpyaHVoeFhNVXFmaHNhTXU4XzkwOVJLZWZLcGZDTDE2MGltNGtjOVhqWi1BZXU1SkNLcGg1eE8wQ25BanhnN2FxQ29Ud24wd0E3bTUwNGFXV0ZYeEx0R0lGczlDcnB6clc0VS1KMGs1c0JLNHJQX1o5WDd3LVB5VmhFTWQwWUxhRngtRVdHRFNXVVpQRzAweGJNZWJkNGk?oc=5",
       "publicado_em": "2027-01-01T11:03:36Z"
+    },
+    {
+      "titulo": "Intranet brasileira reúne rotina da empresa em um só sistema e coloca a IA sob controle de quem usa",
+      "resumo": "",
+      "fonte": "Howl.Link",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5ZMjY0cnRBOHg4R2ViMFJ3ODh1Tm5OV0ZKTlRBeXlaTmR1V084TWJkRnZtb3Zvb0JUQlE4?oc=5",
+      "publicado_em": "2027-01-01T11:02:28Z"
     },
     {
       "titulo": "Muse da Meta pode roubar seus dados? Veja como se proteger",
@@ -122,6 +132,16 @@
       "publicado_em": "2027-01-01T08:45:36Z"
     },
     {
+      "titulo": "Juros do crédito livre sobem e superam promessa de Lula",
+      "resumo": "",
+      "fonte": "BNT - Boca no Trombone",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQT0V2WmZOa2otQnYyanhjakEzM2xNWWtxUWVIeW93b0puM3VXVTVSR2J3Y1I2QUdhU0RDM0JpX1NpNTBhYjdKOUFvUlphUzBvMXRELW5Fdm1rX09zX2J1RXBuMTBWRFFONC1hQWRRcGllZC1rUnREVmJVY0w5eFNCSXg3SzFIUQ?oc=5",
+      "publicado_em": "2027-01-01T08:38:00Z"
+    },
+    {
       "titulo": "O mercado de carbono entre a política climática e a reforma tributária",
       "resumo": "",
       "fonte": "JOTA Info",
@@ -210,6 +230,16 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNaVNtUmtEQ2JKcWpiWlZ2TXB2MzZ5VXhSbnJZZmlHLXVEc05hSWFtQXBEXzJTb1hCWHpTS1FwWDdKeHZiMDlhVVE1RUcteThpV3E4Q3RqMU9heS0wWWhFWHBmcHp0MFZEaGFvY3dTQi1jMTF5ZjNUT2lLZElWVzZYUnR2UFl5aW1rOXB2S1F3UnkzVDY0TFl1NnRQdXVhM015OG91V0RzSzFGd0ZNdDJWbjZDQjd5SjRjaTdnOV9IMEdnTUpUVVVDTmFZdWd1c05pdVpwUjBCN3ppNHVsWGoxTEFRUlpub3dDbVN3RnJmdw?oc=5",
       "publicado_em": "2027-01-01T05:58:49Z"
+    },
+    {
+      "titulo": "Com juro alto, renda fixa tem melhor desempenho em 2026, enquanto bitcoin e ouro têm maiores baixas",
+      "resumo": "",
+      "fonte": "O Otimista",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdGJrc3o0eWhOR0Q4MXhKdmp3NFN3b3lCRXBZTmx0ampWNXhjZjJZSlRnMm5DZjR6N0NUUFpKTXpOQ011LTROcHQ4ZHVYYllRci1hNS15bG1INlloUXo5aVlMb3JhY0tnMTJRQ2ZodVNuaENVQnZlcTdSd1ZPcVpvekpoMFMzR2lLMllYME9pYU5sdHdVYnIwekctSUp4SkdGeTVWbkdmY2ZWd3hLazVfWnctb2QwOVFxYTBacEp1YzBRYU5ucVdBVzFyaw?oc=5",
+      "publicado_em": "2027-01-01T04:42:05Z"
     },
     {
       "titulo": "TPBank Global: Participando do fluxo financeiro global",
@@ -472,36 +502,6 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX1B2NGxJM0JMcFdEMVFfX1lNejVtSjBBRlVpb2hHWE1teDMyWFE4ZC1ybjYxMnk4SjJzOVBVeTJDRnhxZkVyNmlRSTZKOXJqVXMxR1ktYTV6amkyemxsM0ZKcjJFdjZOLWFiTWp3bnZDcU4ydU96dUg4T2t2VThCZ1NRNWNsQ09EVGZkcDZyT25xNkJaUEdMMw?oc=5",
       "publicado_em": "2026-12-31T19:07:00Z"
-    },
-    {
-      "titulo": "Lula prometeu crédito barato, mas juros do crédito livre sobem",
-      "resumo": "",
-      "fonte": "40graus.com.br",
-      "tags": [
-        "SELIC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNk1Lc3RNcXJVNTM1cHliY2VsVFZBNnR0NzlxRE5iOXd2U0FKTXdMVGN1M0MtenczWXNRQ3JYWW5HaVVIemFPcjZmMkhaQ3ptZm50Y2hVSWxaTzgtWm52bHhZdkthNmtjeTdpSjh4NVhTMXhLanhLRUJoQ1dWZzZjcEEtMzhDZw?oc=5",
-      "publicado_em": "2026-12-31T19:05:01Z"
-    },
-    {
-      "titulo": "Veja como a inteligência artificial deve mudar a forma como as empresas atendem seus clientes em 2027",
-      "resumo": "",
-      "fonte": "TNH1",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTUVLeTJyQmhtdVB2bFpLWFpWQ180c3VwcFdFWmdCZEtRYmtDQW83TFo0aFZxLWdkb1kxUWNBYlMyeUJZUnM5Zk5Xb05tSktveEc5MExLM2NsZHZyU2pPbHFOTFc3VFlxd3BCSEZlMUptSGo0ZEJDZEw3RHV2MjUzVzJHdDJOcFBYSGZGZ2Rxa2YwenNwQVNuX0EtRXBGRHdNSTR4M0hJYm1qNDZaNzROME9mdEVfR3o0S3ZvaHdyN2pxdXlNMEJHcFppbWIxVjh4RG1wanFnRzhQNzNQ0gHXAUFVX3lxTE84TnpGT3VPd1JmbWRsUVJfVFhhX0RkZ1BOT3c2dmt4ZEI3U19XSHBJQlFPUXVQcXdLRlg3OHlxRTlYYXFwV1RrM3BJTnRPSG9pTk5Rc2JFMk5aNFJTWVlZbjhEYy1SaEVBNU1FU21ORlhCbDc0TU5laFJGalpPdEpFSlZGX1RSSkRkOGdWMTFvTFRaODFmN2RhYkE4LURGOFA2YUdFU1JfQzI4eTB3SXF5LVRpcTlDY0MyMHNwMFpwUDN5Nzd0TUxpYlUwWFVQLWRZcXNEVW13?oc=5",
-      "publicado_em": "2026-12-31T19:00:00Z"
-    },
-    {
-      "titulo": "Dívida pública federal sobe 1,82% e chega a R$ 9,67 trilhões em novembro; veja o efeito no Tesouro Selic",
-      "resumo": "",
-      "fonte": "melhorinvestimento.net",
-      "tags": [
-        "SELIC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUmd3X3BqTGd0aWJ3V0lyU1dRdjlTZllvZ2h1N19mWUFyN1FFUGpock9nSDl4UXRHWlhNWFpfOXZFYW5XSEVHcVRTelFZOHJjM0FPUTM0QVRFVGFGYjBTRXNvZ3FMMjU0Ulh6SVpmS09rbnNSb29GVmc5d19RTURCajhn?oc=5",
-      "publicado_em": "2026-12-31T18:49:12Z"
     }
   ]
 }
