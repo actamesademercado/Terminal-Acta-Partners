@@ -1,6 +1,16 @@
 {
-  "atualizado_em": "2027-01-01T17:56:09Z",
+  "atualizado_em": "2027-01-01T18:30:18Z",
   "noticias": [
+    {
+      "titulo": "Economia global e El Niño desafiam o mercado de grãos em 2027",
+      "resumo": "",
+      "fonte": "Jornal O Celeiro",
+      "tags": [
+        "MERCADO"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVk1nQ2llaGdYT1M3N0JsZV9EWlJoQVVjN1UzQ3g5b0hORi10dF9DdzZUckRtcHVwbjZQRGZwWTJiVTJQTUZRYTRIdFBJM2Q5MDItYllodjZRTFJhMEthaGc2UlNhME92aFZwY2UyaEJSeVM3TEk4OXpESUJYLUhZZmQ1MXZFbVhqT3ZPZXcxdmVrMERCRWJ5cFhUVjR2eUJZ?oc=5",
+      "publicado_em": "2027-01-01T18:14:33Z"
+    },
     {
       "titulo": "Alemanha explora computação fotónica para acelerar a IA e reduzir consumo de energia",
       "resumo": "",
@@ -201,6 +211,16 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMU1qZVJXYjh4dTdxWVQxRE8xRGtpcFRrbkFaQXMyTk5kVURlaHRvSHVSRXFpNGVXdjFzbnBLQ0hPUjYzWTctZExRUXVqZkxDLTFtb09RT0NTYV9WWXlDTzdmTkxjMWtoekNfdXZuY1RpQWlOX0tsWGtLd1hVMnE0U29DV1ZUNGxUMk9iODNBY3FUN0F4dTlIYmlVTjlxNFp2blZ6WWI5MnJ6dFlvcFhRV2lZTkVtZw?oc=5",
       "publicado_em": "2027-01-01T14:28:48Z"
+    },
+    {
+      "titulo": "Da IA autônoma à inferência distribuída: seis tendências tecnológicas para 2027",
+      "resumo": "",
+      "fonte": "IT Forum",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9KU2pTMWxxOWE2YThiSFJhX2F1ZlBmOWhHd1hoV2RsTGdCd1JMamE1WklLV05GUjl2OXBaRER3X0hjYWxyaHo2NzNGX0dTWV9TQzJ1dlhPN2NIQTZqYjFEcm1PeDVCTUxvNnZ5V1R2T0d4N0NCZHlHT3JHONIBgAFBVV95cUxPdGlXcy1vOU9QaXpoOGVoQldJVDlDMGxBeUZFajRUZHRLRkpJZmp3Wk93Y01zbmphWmdmbWd2c3JsdnJlZHh1VHRETFVvZWl4YnRNUHY2TGxPamx4R3J5eE11YjVMZTMtajJYVGh5cG9nSXMzbk1UZXM2czFZZm1CNw?oc=5",
+      "publicado_em": "2027-01-01T14:08:13Z"
     },
     {
       "titulo": "5 tendências de IA para 2027 em que agentes assumem tarefas nas empresas",
@@ -481,26 +501,6 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wSUZnZlpkSE53V2dlc1J4Y2dFTU9Uel94R3A0YnR5VXJ5aklINmcyWVEybXNVVVN3aThuUE1lYnY2eTdWbEtqOU5DaHpNZ3c5dGp0engySE5QazhlaGtyTzdzZHlZMkI0UUZ0Q3VHWQ?oc=5",
       "publicado_em": "2027-01-01T10:41:50Z"
-    },
-    {
-      "titulo": "Focus: mercado financeiro volta a elevar projeção para fechamento da inflação deste ano",
-      "resumo": "",
-      "fonte": "Estadão",
-      "tags": [
-        "MERCADO"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWl9jTmphMjcwSllpU1p6NVRhUDlCVVlCRWtFWWJ0dll1Q25yWW9zaVZWWGtSdHlqT1VnTDR6U1FpRGZ0STk2bldrSXZ2b2VRRHY3YVNBODhzU1ZidVh0NzJMS3A5OUJyYTVOd09iSFhBZGlBQnItMXctdnVGLVlFTi01MVptZDFjbzd4b3BKU1pXWEpoVFVqSzZ6T0R6aWVGckVpbGR3?oc=5",
-      "publicado_em": "2027-01-01T10:41:46Z"
-    },
-    {
-      "titulo": "Boletim Focus projeta alta de 0,60% do PIB em 2027, com Selic a 12,75%",
-      "resumo": "",
-      "fonte": "Acia Araçatuba",
-      "tags": [
-        "SELIC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWE9VdDZVd0pyenVDaklxUnZpZnFRRHRxU0wtNDBoQWktdXR4WmhobnNEd2IyUzN5N21DbTlrZkNLVXZrVlptSzF3RWQ1elNPV1R5SmNqSkNnOHp3NmV5SVp4TzVKSGNZcmcxYXQ0eEpsc3V3MXdqYTdidlFUVHFlUERhTXBibHBnOUdtQ242V0phQQ?oc=5",
-      "publicado_em": "2027-01-01T10:18:33Z"
     }
   ]
 }
