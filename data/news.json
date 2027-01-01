@@ -1,6 +1,16 @@
 {
-  "atualizado_em": "2027-01-01T19:34:42Z",
+  "atualizado_em": "2027-01-01T20:26:28Z",
   "noticias": [
+    {
+      "titulo": "Falência pode zerar o capital de quem investe em ações",
+      "resumo": "",
+      "fonte": "SpaceMoney",
+      "tags": [
+        "MERCADO"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUTUxZWtpMWwyY0ZUT2VPRmQ1NGRmMElFY3I2VlpDSlNBSEZ1WHNPZFYyT0s3UHRxVWNVdTBEemljeDM3VE1FeEUtWl9EQ2poZm8xYlNiZDk0Z1NwUDc4d3NUMzFwamt2OHBVSWVRNU4yMUk3UGJBaDN6cElacTY4dkVZMkdRdmc?oc=5",
+      "publicado_em": "2027-01-01T19:42:00Z"
+    },
     {
       "titulo": "Profissões mais afetadas pela IA em 2027 no Paraná",
       "resumo": "",
@@ -10,6 +20,16 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOckNmd194c3VxcWtVVTFfd0UxWU5teWVnRlFGcUtXMmcwM1NEbDNSQnZoTVRfRXdoQU8wbm41dUd3TWVsZTVjdnhUbFRfSndza1BxaVNhbm9MSzNyaFA2c05HMmxScUFYbjhFX053VDhvcEMtcXktVVVpT0xCaElGcXlPYXhoTUJhdHJIeXI3WG8takNldmc4MEpWXzBiakpfR1BnT0pLdFZRQQ?oc=5",
       "publicado_em": "2027-01-01T19:30:00Z"
+    },
+    {
+      "titulo": "MadeiraMadeira estrutura infraestrutura de tecnologia para escalar IA e acelerar experimentação",
+      "resumo": "",
+      "fonte": "TI INSIDE Online",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSURlejN6ejdKZUMzMXV3Um9CdFNmTGpkcjJwMkJ1S3gzeFUyaHNxN3ZyRXg5NGNlQkZWMkJqOGpmVF9kSlB6b0NOQmFNWHRtYnhxMFJsUEZ2eEFDSVFTQXNJOGotY2ZOYlNIc3RjM1lZbENSaEZ1RlR2UngyZXFjZy1qaUVGei16NHRtMnRtZDNxbVQ0eE93dzRVWTVFOW5kYWo2U1puLXlVUnViazFUSHAwZjdnOUdrMm1VRHFoZDB0ZDNxY2ozMnZEcw?oc=5",
+      "publicado_em": "2027-01-01T19:20:29Z"
     },
     {
       "titulo": "Exoesqueletos usam IA para ampliar a força do corpo humano",
@@ -30,6 +50,16 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVzVQejlyV18wS2RPaG1sNTEwenR0RVdGSWlKNGVNWk9GbkZFei01SHY0T0NoY3hYMmFDMnRFdGU3ZHNodzZhekZTcExjeWlveWhHWmFROU1yNkJzOVVqZUpXWDRCQWdCMy1Ed2hRVXJ5QTdHakQyeWc1Y1pIb2I5RE1jaTJxSDZoX01fRlhmdmkwNXhSVHY3Tmh4VGYwQ1hNODZOTWEwRVN1ZmF1WFQ0c3M2a3RrekJBak5WME5RdngwZkRtTmQzcNIBzgFBVV95cUxOVzVoQnlMMWJRdkU2Z2FOdFNlN2NLNkY2c0FCWGVDQlZDUFZtLS1qS2pNc0xDei1uRjlLVVlEMWZMRjl5Qm1IWThYYTNiODhQVVd4NC1xQUFMc2hXeHNMMFE4dTJ5ckNubG11dFJkeE5JN3lwaDltSEUzc2Jtc2lkaExEczdZUkd6WHNWZGZiWDR2SG04M1VUUVVsUy02QldHSXRRallpYUtxOVRTdzQ3b3dyMVFsVmFuTFBmZmlWUEh0RmNDUy02Q0pUVGN4dw?oc=5",
       "publicado_em": "2027-01-01T19:00:00Z"
+    },
+    {
+      "titulo": "Papa Leão XIV pede limites para IA e proibição de armas autônomas",
+      "resumo": "",
+      "fonte": "Olhar Digital",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOb1VOYldycl9zOVVlOVhPQW5fSWY1b0tXZzhSTkpDLUJoVFUyWEw5akhZcXBVSGpyNmcwc3dCdXcyejlVQmliMVVNdmVLV01YVE02WHphR25EMUVFUFBlUGMxNkQ5QXRBT05aQVhEVi16a0NtZnBncy1kNTVxcW04bEk1bkIwbVBVOERrdWJJeGI0Rm9CU2VmRVA1ZWEwNG9NYzhoRlducmhjWDBVS3R6ajJyeno0NmxPUGFaaWZlZlk2ZVpKUXZ2dA?oc=5",
+      "publicado_em": "2027-01-01T18:58:00Z"
     },
     {
       "titulo": "B3 reabre com Focus após abertura; IPCA sai em 12 de janeiro",
@@ -471,36 +501,6 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAxQkNzX3BRYjQtRjY3c3JRYmhFZ1k2XzhIeHdNVHJKdjlyTnJyUWdLOTIwLTVTUlRFT0dTRW5YVWprbkw0N0RLdDlVemtuRm5xU3JURlByemxqZHdFUnlGTDI0cTZGc0V1UXVzOVV2TWpabVlWOXV3bNIBfkFVX3lxTE5yNWsyVzBqR0xpUTBmdU1rNUhaZjFveXhqTXNGbHNlQW42MEJEbmN5ZnpDNlNoZ3BNck01RFFaZTVCWWwzbDFSMEhId2x3VlVycWRUakczQlp3SnBuMDMyaHJMcWNuUWMxem9sbzNnLWp5SFJodnlmdzlsM3ltZw?oc=5",
       "publicado_em": "2027-01-01T11:08:37Z"
-    },
-    {
-      "titulo": "ROI de IA em 2027: como o CIO deve priorizar projetos",
-      "resumo": "",
-      "fonte": "iMasters",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNXgtMzNZV0REOUE1ZkJxaWlhYlRVRjQycmZsNkM0R21ZTmsya0xJcE9jckRMSHI1Q0ZuWVlGQXBERXYzN015YVRZaHNDRlZ2bVZwNWt3OEhrSjJkVGo2WWszR3VIRldxQW1DNjhaRDgyRU00eU1VUTBVNjFCWGpwS0diNUM1a0Y0QTBGekIxYU9fNm8?oc=5",
-      "publicado_em": "2027-01-01T11:04:12Z"
-    },
-    {
-      "titulo": "IA para pequenas empresas: três tarefas para testar sem abrir mão da revisão",
-      "resumo": "",
-      "fonte": "Exame",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVVYzSTBpOXE2Q2RjSHJBWEkwSG1yOWpyaHVoeFhNVXFmaHNhTXU4XzkwOVJLZWZLcGZDTDE2MGltNGtjOVhqWi1BZXU1SkNLcGg1eE8wQ25BanhnN2FxQ29Ud24wd0E3bTUwNGFXV0ZYeEx0R0lGczlDcnB6clc0VS1KMGs1c0JLNHJQX1o5WDd3LVB5VmhFTWQwWUxhRngtRVdHRFNXVVpQRzAweGJNZWJkNGk?oc=5",
-      "publicado_em": "2027-01-01T11:03:36Z"
-    },
-    {
-      "titulo": "Intranet brasileira reúne rotina da empresa em um só sistema e coloca a IA sob controle de quem usa",
-      "resumo": "",
-      "fonte": "Howl.Link",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5ZMjY0cnRBOHg4R2ViMFJ3ODh1Tm5OV0ZKTlRBeXlaTmR1V084TWJkRnZtb3Zvb0JUQlE4?oc=5",
-      "publicado_em": "2027-01-01T11:02:28Z"
     }
   ]
 }
