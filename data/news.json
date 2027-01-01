@@ -1,6 +1,16 @@
 {
-  "atualizado_em": "2027-01-01T00:35:53Z",
+  "atualizado_em": "2027-01-01T01:55:28Z",
   "noticias": [
+    {
+      "titulo": "Poupança ficou para trás em 2026: quanto renderam R$ 10 mil",
+      "resumo": "",
+      "fonte": "Guia do Investidor",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMUdNeDJYRTlDX3JMaE4xTkgxU0tOckc5RlV2VFRmdW5DWkVJa3hjbFM3YkxERm9iQjB6MjhoUWt1cGZRelYxbkhIV0prNU54V1dLOUxsWWFIeDRBV0xNajZFQnh6djNDdlQ4Vk1qaDBXcW94Sm5jUlAwYjJyMmtvR2pfM0dFVl95dlBhUU4wUU9oQQ?oc=5",
+      "publicado_em": "2026-12-31T23:59:27Z"
+    },
     {
       "titulo": "Poupança perde de novo para o CDI em 2026; veja quanto rendeu",
       "resumo": "",
@@ -30,6 +40,16 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOckdvZW9GNFFFV3NIN2xROUw5SXlpdUwyeHcwSVJEVHFnRTl1clVUbDV4eFdvejdLaDlPVGN6a0R6SE96elNYS3ItM0dNY3hpMmo0M01JRUVhZXBXTmotRF9NekRad0NhSXRmX3h3ZEZPWkdzRkVIU1dzb3lXYVdhaFJJaWw1YnY4QUJIT2YzR1Z1R2s5S3ZCTnhHblZueGRpb1JSd0MzWmxaTGVQUnMtdjktRC1rRk1aUDFUbS1zMlVIeFE?oc=5",
       "publicado_em": "2026-12-31T22:54:49Z"
+    },
+    {
+      "titulo": "Renda fixa lidera investimentos em 2026 e bitcoin fica em último",
+      "resumo": "",
+      "fonte": "Poder360",
+      "tags": [
+        "MERCADO"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaHV1NEo4OXl1cTN3VE50UlpUa0kxbG4xQkttak1CQWpWVDZUVXAtNnk4RTlaWG5pVFJ1c1RwRC0yZVZ4RU1VNWlTeVdiRnJ4TnFldVdscTN3d25BaEc2NTU4U2I0dXdPcktTQWZCS1p6X0Q1RU1ZUU5WSXlyMF85M0hlY0dueUZMblVXaTFZQlJpZElhelg4aEd2VUxjQ0pqNF9aXy1HdlJRdmpF?oc=5",
+      "publicado_em": "2026-12-31T22:12:06Z"
     },
     {
       "titulo": "PureLink Control leva IA à automação audiovisual",
@@ -101,6 +121,26 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOWNFZWVESi1TNEd5R3VNYXlkZW9ZbHBJZXdwWndSLUhOVUtWU3d1ek1iM3F6OE4wNlRrTXBRY1dRYy1qWGUtZEJxazF6bU9KWHN4TkVEYnNCbEZzdUc3b2lvd21MdUNZdHEwRzQ5R09zdlNELUtpcTdxMklLWTJTMWJBcVEydDBvcXM1SGZPX1BTYkVEMUhKenM0cTY4Zk96bHlRU1A0Z0x1WVlHOEpZVHBEaloySzh2WEYwUWtCTGVqUGtCbHNBTXcyR0ozWTQ?oc=5",
       "publicado_em": "2026-12-31T20:55:00Z"
+    },
+    {
+      "titulo": "Corredor de Piracicaba produz R$ 12.203/ha — 32% acima da média brasileira (IBGE PAM 2025)",
+      "resumo": "",
+      "fonte": "PIRANOT",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUmhySWhJX3MzMnkwd2JfSmRrZFdieWR2SmdBM1ZTNHQzNElCM0FBMlk2UXFaUHhDeVpkVmIzeHh5VFRXUVJBODVYV0FBN3lrVjhWdllEc1o2NWVOTGgzZ3V5WnFIM01oR0xiVmJtU1c5Tk1MUXhlbWN6X2Y1SUYwSTlVd29KdmpJalVtVzREeTF5bFNLcGVpbmx3?oc=5",
+      "publicado_em": "2026-12-31T20:50:00Z"
+    },
+    {
+      "titulo": "CEO de IA da Microsoft pede proibição de agentes autossustentáveis",
+      "resumo": "",
+      "fonte": "TV Sim Brasil",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWlZCeV9jUGVnb3lULUhKVDZ2aVU5Um1OTzVPYmk4NDhCR3VPSC13OVB3MVc0cTVrYlFGdkNTYzdYQ0gwaC0wYVNjTjFKV2RwY0xtMWN5dU55LW9TbVhUZzdMOHBuMi1QSnNKVW43TGFycUg0SS1SeEE2czVsdTFBVjY0OFQ1LWFBNVVmM005RndPVld4WkVHZW1OSC1KUGZqSTFxdGxYR0w0dXFHUWVZcC1PaW42Rk9kaDVUX2xB?oc=5",
+      "publicado_em": "2026-12-31T20:19:10Z"
     },
     {
       "titulo": "O que saber antes de dar a agentes pessoais de IA acesso aos seus dados ou dinheiro",
@@ -403,6 +443,16 @@
       "publicado_em": "2026-12-31T15:35:46Z"
     },
     {
+      "titulo": "Transportadoras poupam R$ 52.313/ano no LP Carga e creditam R$ 328.812 em diesel e pneus na LC 214",
+      "resumo": "",
+      "fonte": "PIRANOT",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ1dqcTdUTG1VRjBzNm0zT2lvYmk2U0JhSEtRMWZVODdnMHltX0JITmw3Q2JKdmI1UDR1NVIydmpPekJQdUJHOHM1akxYWTFZSXgwR19aUVYzX3NPY0gwRl9SZE9SZEp2NWwxSlRjazZYM0NtWjFyalJib1Y1SW1IYm9iTWE5MXBpSHpUNUYza0FsVEw0VlRzT0c2ZDJpV2JrQlE?oc=5",
+      "publicado_em": "2026-12-31T15:20:00Z"
+    },
+    {
       "titulo": "Mega da Virada 2026: veja quanto renderia o prêmio de R$ 1 bilhão nos principais tipos de investimento",
       "resumo": "",
       "fonte": "CNN Brasil",
@@ -451,56 +501,6 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQR1FsMzF0emVlQk9UcGszMXkyMGF2VzNRNUdMVWUxczNUYnNIOTBDb3djZG9nTHYzRWlKWV9HbUtKWmVydkszSnlxR3pUVV9oSG9xWGRPWUNXUzdBUDNSZ3FBQ0NROEVrOWhEcGlBbG1fMW5wSXIyVUQycVVrbERUdll0cWhJSnZuVnBFUjd3WHpBXy02QVRZdHU4aFBrUy11a1NMeXlfQ3VhTVVVS2I0UXN5ejdWV0RzTzgtanhrMW1RXzM1UHZPRzNWY3E2NlF4QzlRSTR1OVRoN1JTN3pSZUdfQ1pYUkFMZURLTVk1WVI4TlZhdHprUXhYRW94NVQ5bkNVbnBvRUJzbFBvM2M5NE9MaGs2T1gtbkN2NnFTSUY4ZkxmWHJuN0F2c05yR2_SAbQCQVVfeXFMTU1MaFVMVHdjMmlkS0o2ZE9KOFNaRE1PMDRCZEhBNGh5Z0lXTVd1azMza2tGR2NldmxwS0RtMlVHZzRpTFlRWF9xcVZiUExjUFlOenpKdUdwYURQeElwQmdXOWg0NVFhNXZxNWpUQVh6TnpybEE4Szk0UURZd3FUUkdlNVBZa09IX0JMcTZQdnZSMFdlcm0xMzR4X0tOT0NWVzJJSlZrRUgwejVzSFJ3enExMkJ2NU9fdkNZbFhmc3BSdlZNR1BCSF9TeFozOGZQd3h1Y2wyVFFCY0ZWODQ2ZG5Ya1JRUW1kUWNyQXVoZVpUTjJWVkw3bWUzMU1TZ3EzVTRxQlRkdllXSVJJdmh1c0tUUVcycUF6a1pqYlNoRmdJT3JpaFlDd1pIWWxVR18wUjZWUC0?oc=5",
       "publicado_em": "2026-12-31T14:09:00Z"
-    },
-    {
-      "titulo": "Números do BC sobre dívida pública desmentem o próprio BC",
-      "resumo": "",
-      "fonte": "Hora do Povo",
-      "tags": [
-        "SELIC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ29nY25YcDZFMTdHN3ZESlh1SGp6WjZPVjVsOW1ybzVnUXBPLW5ma19qZEhyaHRqNmtUNXBhQUFVc3VEcXlDNEdiVlRfLWx3azZ6ekhUdHgzS1NxN0paWERuY2FNenRTWkd4MUZMOXI0dUczVjlJN0NNNzFPZkZ0cVIzUUNHdXpEeFd3aQ?oc=5",
-      "publicado_em": "2026-12-31T14:07:35Z"
-    },
-    {
-      "titulo": "Santander (SANB11) paga R$ 1,25 bilhão em JCP; limite 11/01",
-      "resumo": "",
-      "fonte": "SpaceMoney",
-      "tags": [
-        "MERCADO"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSUhUR2E0dlg2dTVxTC0wNld0TVlyczRwcW01eHNreTBEazRzY3pEVl9wZUY1cmxaTGFHa19FN2lJQjJ0dlBzQ3BTUzVnSUczSVJ5NHZDVFJNS0oydlp6eXRKcEtSYXFmM2hGVmx5UjBmdEttV0tmSkZ1bXdfWHlGelFCYjhTUldt?oc=5",
-      "publicado_em": "2026-12-31T14:07:00Z"
-    },
-    {
-      "titulo": "7 motivos para usar o agente de IA Muse",
-      "resumo": "",
-      "fonte": "Canaltech",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZU2MtaWdvM3NJOGdIbWxQODVPaXVsWm00N29kak1tV3BaUktxZkIzOEc2TXl1cHdkVVVPODlLeVdfY0N2R1hIbEh5SVBEcm00aVFVSnJ4Q1c2UURiVDBBelJRaUlJbktPVVVNTWVvVkl2R3Yxd2tJdE5VaEs?oc=5",
-      "publicado_em": "2026-12-31T14:00:05Z"
-    },
-    {
-      "titulo": "Poupança ficou para trás em 2026: veja quanto renderam R$ 10 mil na renda fixa",
-      "resumo": "",
-      "fonte": "InfoMoney",
-      "tags": [
-        "SELIC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTUYxOThhakR3MGdoNGZGcDMtUkIzVndZOGoyVHREaFFESlZaZC1iRVB6THNTdVRKRFNIWFZmakRFZFRpMnc5TUZDUVl4ejREOHVyZk91ZFZkTnU2ajhmOW5sZFNjcVMyUnpjQWlWUzg3MS1CWURwY2lXcjRUR3lHV19yazRkaVJkeDlKRlFEcERJcGVicG44QzF6QkE1dnJQVENEa241dEJBYk4zY3BuZHpNR3VTYXpKRm9wZtIBwgFBVV95cUxNNEdJdEpObjY2bG1DOXczVjcxQVZ5aVh6enhqSEdsRzdMaXphcG9iZktHN1FYWXhyVVBnX0dFSDJkbDY0V05JMmJqUWU5MHV2d1VHQW1tNG1PajgwOFU1ajlIMnBfNDdPZzNJUnVjMmtONmNzb0lNQThOWHlpU2JFaXVnek9RRWFUX2VLUHpJVnA2Y1Jwa0VyRURpV0VmZ1F5czNxRVloRkFhTVBtWUYyWWZqVVg1clVQMGp6WF91bVAxdw?oc=5",
-      "publicado_em": "2026-12-31T14:00:00Z"
-    },
-    {
-      "titulo": "Polo de inteligência artificial em Goiás mira formação profissional e atração de investimentos",
-      "resumo": "",
-      "fonte": "Jornal Opção",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYzBxeVNuSWNvNjVNT0pFX3RleG1yRWhvd19CeXJaSmF6RDgyTDJkcmJpNFFsQ3RtUU5sQ2VHSVpkZVNYanZnWnZDd2Q5SjlqUFg2Y0RyZ1VPRnBlZnRES3l3X1oySW1RUmQxSGQxbU5aOEdTdXdvWTlUR0lIRTY1TnhpWFZCZHBEVm1GcUV2VWktNmdYVnpvalBqcVZRWFpWS0tIeUU1LTJCNno2T0trMFlDdHVrNVVqdGs3N0RSTlhtdk5GMDh6eGRtLXpDRVF0TWhvNGIyZlVNYms0?oc=5",
-      "publicado_em": "2026-12-31T13:52:00Z"
     }
   ]
 }
