@@ -1,6 +1,46 @@
 {
-  "atualizado_em": "2027-01-01T21:58:19Z",
+  "atualizado_em": "2027-01-01T22:28:49Z",
   "noticias": [
+    {
+      "titulo": "Hakeem Jeffries, futuro chefe da Câmara dos EUA, pede pausa na IA",
+      "resumo": "",
+      "fonte": "TV Sim Brasil",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdllXRENYNmtra09LWTZLb3Q4RXRFbnlZaUczS0Q0ZXFlX2lwclFPTTJzLUx1UGtCZngtcmhCMFFzc2taNDBsN1p6ajRFLVFJLUp2QUw2emV6cUE1b2JRc3NhNndsZEt2MUh0NjFEc3ZzZHlMcGwxaW9GMl81eWcwcG52NmJtWlBtMUxiT0wybVRIeldXMTZlcGVGUFlmaHBsejAzQm50eFhYMzI5cjNmTk9UOWJ3UlNO?oc=5",
+      "publicado_em": "2027-01-01T22:17:35Z"
+    },
+    {
+      "titulo": "Google cria barreiras para impedir que Gemini seja usado para quebrar sistemas de criptografia",
+      "resumo": "",
+      "fonte": "Times Brasil | CNBC",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQQlhXZktveE5ZNmVOdlhXVkp6Q1dGWXZlUWtRZTNJemxVOGVoTmpDRWpqd2ZSVVZwLV9hUExuaHdNbDJoa0ZEamZLYUpOaUVmazhRTTdUYk1ZN1U0M2R6Tm5NR2ZXNlFPS0VnNG1qTXlIUU14N3Y4bXRQV19TTlpfLUFUY3FXVGRtblBfc3YxSUZoODVsSDdCTXJHcFljbW9rZElmREFJSGctY0tTNUt4WDBmZmdEb3NoOEJRd2JkM1E0TzMtQU03dmJIdzBOUV9LYklLT3d6aU5FMVFjUEREdGVKYU8xODlmTnNvWmdlejhVTGJKd2tn?oc=5",
+      "publicado_em": "2027-01-01T22:00:00Z"
+    },
+    {
+      "titulo": "EDITORIAL | Ministérios a granel – “A escolha de mais de 40 ministérios na Esplanada mostra que o PT segue fiel à sua fórmula mágica de resolver os problemas do País por meio da criação de repartições públicas, expediente que tem a inegável virtude de",
+      "resumo": "",
+      "fonte": "Instagram",
+      "tags": [
+        "MERCADO"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRRUJ5ZmdNaE1fT1hPbGY2TU9VLWw3dUZFSTRiSGZKLUZ1VGtVcTNpN0VJeXdBR01oTmhSLXFla2dnMEY4a05yNjZFekhiNk53Wnc?oc=5",
+      "publicado_em": "2027-01-01T21:59:43Z"
+    },
+    {
+      "titulo": "Anthropic se desculpa por compartilhar dados de conversas e de localização do Claude",
+      "resumo": "",
+      "fonte": "Bloomberg Línea Brasil",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRDY0WkREYnY5UXotaHViT1V3LTlJOGJycWRUZ3Bic1lsYkRNTHZmVW5Rd2NLUVd4OHFLSnRUajF0Y2poVnlnQ0hvLUxibGdfckdjMzFGNTdaVmxiVlBXS3hSSzhUbWFiblcxM0I2bGxaVUtSTTlEUXQta2RGdHE4QVFkMGxDT1o0dFFFMzNHZTFtenVpMzFsQnBfaURVRFpkLTBFT1NsMHBVbzA5NklJcDZkSi03NUNoSGU0c1k2a3lUd9IB1gFBVV95cUxQU0VmcE9XODRpQS0tUUxTcUtoMGlOS0pBaldXQlkwQTg0X3FBSVJsdjZraDZ1THNsMHFYcklZTXJvZlZVVlZ4Z0xqRWpNYVlDbC1fMW5hamxJUlJyRzA0bUFENjlUeHVJRUk2SEh5eTF1bmNGNjdWT3V2eno2YXZJS3hpRENjS0xrMEdLbklQaG8teXB1bF9vdGhIazhQNjhJNkgxRzhfVXFIMkpmckFHNzdpNE9HenFGZGwtaUo1NTgySi0zV2M4TDZySjlUOEgtSnJOYTFn?oc=5",
+      "publicado_em": "2027-01-01T21:57:29Z"
+    },
     {
       "titulo": "Inteligência artificial transforma as vendas",
       "resumo": "",
@@ -172,6 +212,27 @@
       "publicado_em": "2027-01-01T17:00:56Z"
     },
     {
+      "titulo": "Ações europeias superam EUA em 2026, mas dólar limita ganhos",
+      "resumo": "",
+      "fonte": "SpaceMoney",
+      "tags": [
+        "MERCADO"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZTFsMFV3dW16YmN4YzlqX2xJb2FQUDNfMGt4UUZ2YzZHbW9CdDJlVExrRXVva0RBdnhaeVFjRklBdDNWOS13dkxlUWFNQnNaNFhjUGhybTgtNHp2RVNVUkFNY3p5dkZoZVpMNFROZWZyNXE5NXFLblRvbWNlN1k2MmdwamhIclVMVWRB?oc=5",
+      "publicado_em": "2027-01-01T16:37:00Z"
+    },
+    {
+      "titulo": "Mercado: B3 reabre segunda com Focus e IPCA no radar Bolsa ficou fechada no dia 31 e no feriado desta sexta (1º) e volta na segunda (4), às 10h; janeiro tem IPCA no dia 12 e reuniões do Copom e do Fed nos dias 26 e 27",
+      "resumo": "",
+      "fonte": "Portal Terra da Luz",
+      "tags": [
+        "MERCADO",
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUEF6YnEzbFFEeGpzWlBCbEVLOWhuQS1zTENPYWtPeEs3LTMyNXZ5cWpiRkZWTG5pTVIwYjhPdGp4el9yUDdnXzdNaEdvcGQwWW56ZGM3MlFXNGk5NE5WcDk0cE9ZZ25fN1lvUDVXTkc4ZmZOSlFucnNGTUJrVnV4cFFmQWhtQl82aEJodjJydGk0eDl5bC16Q0dMdk5nVGN6V1VGeg?oc=5",
+      "publicado_em": "2027-01-01T16:35:40Z"
+    },
+    {
       "titulo": "Venturus destaca 75 tecnologias para 2027 em novo radar",
       "resumo": "",
       "fonte": "Jornal Trindade",
@@ -202,27 +263,6 @@
       "publicado_em": "2027-01-01T16:23:00Z"
     },
     {
-      "titulo": "Mercado: B3 reabre segunda com Focus e IPCA no radar Bolsa ficou fechada no dia 31 e no feriado desta sexta (1º) e volta na segunda (4), às 10h; janeiro tem IPCA no dia 12 e reuniões do Copom e do Fed nos dias 26 e 27",
-      "resumo": "",
-      "fonte": "Portal Terra da Luz",
-      "tags": [
-        "MERCADO",
-        "SELIC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPU0lQdTVTaVEwU3czZlpTaFRhNTJGZlJyaHlxUW5vUThIc3kyaVIweF90VU9TcVhwem5fVUVCeDI0TDJpalRNWGNpLTBqdnI5dWhyMDdCaEVhN0x1YXcxVlNncUE1M1RxM1l6TlFBTHZuQjVHSnRKMnZyYmx1NXZPR251cEtNbXdST2Jub0JhZTJNT3Rad1VZQW93?oc=5",
-      "publicado_em": "2027-01-01T16:15:45Z"
-    },
-    {
-      "titulo": "EDITORIAL | Ministérios a granel – “A escolha de mais de 40 ministérios na Esplanada mostra que o PT segue fiel à sua fórmula mágica de resolver os problemas do País por meio da criação de repartições públicas, expediente que tem a inegável virtude de",
-      "resumo": "",
-      "fonte": "Instagram",
-      "tags": [
-        "MERCADO"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRRUJ5ZmdNaE1fT1hPbGY2TU9VLWw3dUZFSTRiSGZKLUZ1VGtVcTNpN0VJeXdBR01oTmhSLXFla2dnMEY4a05yNjZFekhiNk53Wnc?oc=5",
-      "publicado_em": "2027-01-01T16:15:02Z"
-    },
-    {
       "titulo": "Nova IA do Detran-MG supera metas e facilita busca por serviços",
       "resumo": "",
       "fonte": "MRNews",
@@ -250,6 +290,16 @@
         "SELIC"
       ],
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdGdySm5sZDdmN0NDSUVXY2FVeWo0RlFCeWN0dGVzUm1YZ3lPOWp5X2ZtN0w3REo2TUhtR1FCSWdqRHVuMFZHeHpCdmR4czVfejZGa0pnVVpMTWZuVC1rSExuZXFJbTc3ZDJPakk5RC00M1VDVHFFdHpGR3hYSGtqRUdUTkFmaTJFNkh5VFplcEkxRlJhajlYQVdpMjVKVTJ3UTFTYnR6OA?oc=5",
+      "publicado_em": "2027-01-01T16:00:00Z"
+    },
+    {
+      "titulo": "Novo assistente de IA para portal do Detran-MG supera metas em fase de testes",
+      "resumo": "",
+      "fonte": "Agência Minas",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObGRQVnRJMmdpQ25uN1N6VEpNa0Z4c3M5a21fZ0xNaERBWGFHb2lnRWkwbE5rbjhJb1RMNkFGZDBiaUV0QzF1dmthNUlWZmp1TEJzMl9qeTFPdlVOSnRYTU02NUU1bTdZX1Mtdk9XOXp3ZG9mX1lsY3lHdDZUUU9Bb3pxY1NmRElBN2g1Z1ZVU1RyY1lxTUc1YWF3UzRBWlo1Wk4zZXJMdl9ILWdYNF9OT0tQNUNqUDhOc25sXw?oc=5",
       "publicado_em": "2027-01-01T16:00:00Z"
     },
     {
@@ -451,56 +501,6 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOEtvOEFtbExBYUw5ODg3N3QzV3JpbElYWHZGZmJkSjVzSGtDQzhtWUdDVWtpTUsyYzY1elJvTXhmT3FrTDV3STNzM1lUZGxwdllNUk96OW5wRjg3MVo4WFMzVUN5Q2RGZlk1cVl4Vjd1dXlRYThLcGNGaDJHSVd1c2NyWnZXN0E?oc=5",
       "publicado_em": "2027-01-01T13:00:00Z"
-    },
-    {
-      "titulo": "OPINIÃO: 2026 mostrou que Bolsa em alta não significa dinheiro no bolso do investidor",
-      "resumo": "",
-      "fonte": "Monitor do Mercado",
-      "tags": [
-        "MERCADO"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOend3SnBuVGEzbzZVX0ZVZFFBRkVyT2tQdzlNb3A5Y05HeFBTcUdCZ0QxZm1yLUNNZWxFUDBUM3pwdDNSMXJLV2RIY212Yk9xS2RMZUgwMklLc2RXVzBQYTR6bHhSOHFISExaQmVuRnhBc2NsNTZvX2dvY1NfbUIxdzdvenNVSjNQaVQ0SERVSEdvYm9oc0Y0dkh0TVU0ejd4MTlqY29UTlBnRllxLXlDOXlwaFV5NTRjaE5OdHFhX1N4NGRoTU9GLTlraEU5NkpPcU9TenRFSVZZaHBKTnVHeXpwcnB0Zw?oc=5",
-      "publicado_em": "2027-01-01T13:00:00Z"
-    },
-    {
-      "titulo": "EUA: 5 estados em emergência por ataques de IA-Incidentes",
-      "resumo": "",
-      "fonte": "CISO Advisor",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVzVWNEJPOGRCaG5OYVo5bUNpYWtGVmRlbmJ4MVRnVFltSEJFSDhaNE81S3E5ZHYzT09aaWd2UWl2X0xuNlFQcXJKWnFoaTgxczRjcEloNTFjUmdhQ0pMZHc3UlZtX0tsNXV3bGo1ZVVNQm1SakxuM20wSVh0T3o3QzFoOEl6aXZ0MVNRVQ?oc=5",
-      "publicado_em": "2027-01-01T12:54:00Z"
-    },
-    {
-      "titulo": "Selic pode cair a 12% em 2027, mas governo precisa fazer ‘dever de casa’ no fiscal, vê Asset 1",
-      "resumo": "",
-      "fonte": "Estadão",
-      "tags": [
-        "SELIC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNaVNtUmtEQ2JKcWpiWlZ2TXB2MzZ5VXhSbnJZZmlHLXVEc05hSWFtQXBEXzJTb1hCWHpTS1FwWDdKeHZiMDlhVVE1RUcteThpV3E4Q3RqMU9heS0wWWhFWHBmcHp0MFZEaGFvY3dTQi1jMTF5ZjNUT2lLZElWVzZYUnR2UFl5aW1rOXB2S1F3UnkzVDY0TFl1NnRQdXVhM015OG91V0RzSzFGd0ZNdDJWbjZDQjd5SjRjaTdnOV9IMEdnTUpUVVVDTmFZdWd1c05pdVpwUjBCN3ppNHVsWGoxTEFRUlpub3dDbVN3RnJmdw?oc=5",
-      "publicado_em": "2027-01-01T12:37:50Z"
-    },
-    {
-      "titulo": "IA grátis no WhatsApp tenta travar 'pandemia de golpes' no Brasil",
-      "resumo": "",
-      "fonte": "TV Sim Brasil",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSjktSlVCSXFwdWVEYjRjNUpMQzNSb3dRX1EzSUc1ZWZobkhrWHRSbWNDRWF1ZmVZMDFaM2tYZWloTzVEX0JtMFFBMnc3QWozRVVNaDd3NjZxc2ZYWDNWd1ZXMmg0ZVNNc09jVk1NUHlmaWRtVC1aOTRSRlZWdHgwRlpYWG1KdkZDc0p3dEFLVGdCSm9NQ1d6Z2RNM2NGMm1jX1JfVTVlTlk?oc=5",
-      "publicado_em": "2027-01-01T12:34:17Z"
-    },
-    {
-      "titulo": "Como as escolas e universidades terão que se adaptar às novas regras de IA em 2027",
-      "resumo": "",
-      "fonte": "Rádio Acústica FM",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcDJBbEVLWERoOUwteVZCVFZuVHBTRHIwYjdOUVRWcTQxR2VKbDlkVDR3alZHcGs3QThidWRDendJUS1xOGV4VWlSV3d6OXhpWC1aSWVQeVBCNFZ2RFRaSnlJU0lIY0JpOWR3NGNGMC1GSk8zcUtrSzhoWXVSUWE0TDczQUhnUHZGVXJZaTQzUE9hUFZKWFRWUllrZjZPcWJnX0d1MVQxRzEzdkFFUVE?oc=5",
-      "publicado_em": "2027-01-01T12:30:28Z"
     }
   ]
 }
