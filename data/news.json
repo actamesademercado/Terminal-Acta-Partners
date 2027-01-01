@@ -1,6 +1,27 @@
 {
-  "atualizado_em": "2027-01-01T02:43:00Z",
+  "atualizado_em": "2027-01-01T03:44:45Z",
   "noticias": [
+    {
+      "titulo": "Renda fixa lidera investimentos em 2026 e bitcoin fica em último",
+      "resumo": "",
+      "fonte": "Prensa Mercosur",
+      "tags": [
+        "MERCADO",
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeGs0eEV6TXc0b0ozZEpIOHRyemlHeFNzZG5DTjZJNFNnTm95WUUySnpBYjVlMVRyTEpQWnN6MUtoY0hyc1lvNEs3aU55VHVKTldLXzFHckFOOXhPZmtNRUJsSnhIZ0JMVjdQZ1NROXRqX2RNcVlzVDBwSlNnUjJHYS1ESnZKZmxzTEJPbVpXam92cHZWVy1hemlxdk1ZalliVnlkU0Rn?oc=5",
+      "publicado_em": "2027-01-01T03:24:31Z"
+    },
+    {
+      "titulo": "Tendências para 2027: Tecnologia, autonomia e design",
+      "resumo": "",
+      "fonte": "comlimao.com",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2SG5Da3lGdVZJODVSTmtublhxdXAtaFBjUk93dG02TUJZTUQ5aHVRM0hJZVB4d01SVTlBT2ZGR0ZDLVVXSmdoUUw4RjRZc2tBcGw0Z3d5V2xMTmVCN0twTXA2Y1FYSklLRFE?oc=5",
+      "publicado_em": "2027-01-01T03:01:00Z"
+    },
     {
       "titulo": "20 acontecimentos que transformaram o mercado de inteligência artificial em 2026",
       "resumo": "",
@@ -62,16 +83,6 @@
       "publicado_em": "2026-12-31T22:54:49Z"
     },
     {
-      "titulo": "Renda fixa lidera investimentos em 2026 e bitcoin fica em último",
-      "resumo": "",
-      "fonte": "Poder360",
-      "tags": [
-        "MERCADO"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaHV1NEo4OXl1cTN3VE50UlpUa0kxbG4xQkttak1CQWpWVDZUVXAtNnk4RTlaWG5pVFJ1c1RwRC0yZVZ4RU1VNWlTeVdiRnJ4TnFldVdscTN3d25BaEc2NTU4U2I0dXdPcktTQWZCS1p6X0Q1RU1ZUU5WSXlyMF85M0hlY0dueUZMblVXaTFZQlJpZElhelg4aEd2VUxjQ0pqNF9aXy1HdlJRdmpF?oc=5",
-      "publicado_em": "2026-12-31T22:12:06Z"
-    },
-    {
       "titulo": "PureLink Control leva IA à automação audiovisual",
       "resumo": "",
       "fonte": "Live Marketing News",
@@ -110,7 +121,17 @@
         "SELIC"
       ],
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUzRRYzVYYngzV3hkdEY1R1NuMlhrLWdSdWdGSEQ4cDlTbUVDNFVLRjB2SDV1ZXhSOTF0OWpKaW5vX1l0eFY5emg4TnJxbklnWnFPVXRaWlJZbFRMTmNnd2pVNmZDOGRFVzdiT3dOMjljdXNuazN3MzNkRXdXSUhoUWw2YVJaRzBVMU14OHAwWXVqQkxOMnRsTnh4TkQ1eUlYTk5DbWNVbm9ocnlES25fSg?oc=5",
-      "publicado_em": "2026-12-31T21:10:26Z"
+      "publicado_em": "2026-12-31T21:27:46Z"
+    },
+    {
+      "titulo": "Conta de luz no verão 2027 e Lei 14.300: estudo compara tarifas CPFL e Elektro em 30 cidades e prova retorno solar de 32,3% a.a. contra o CDI",
+      "resumo": "",
+      "fonte": "PIRANOT",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeloxN19LNGNCNnR1c3E3bnJqdFNCcmZTanRPZXBVZDc4NVhyOEpMd0FpeHZ6MjZGTVhONS1yeFFyaFotSk1lWFEyZmhIc2hkSlFuVEpkSUFIeEg2SmFZcFFnMnhRNUFiT2NBQzZENEVtaUctWnB3WHBwbVhVX0xCZlFtNHJUN2xx?oc=5",
+      "publicado_em": "2026-12-31T21:01:32Z"
     },
     {
       "titulo": "O que dá para fazer em Mogi com o prêmio de R$ 1 bilhão da Mega da Virada?",
@@ -481,26 +502,6 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPbFYwdHlGc3N3aklQSzRieVpwQlVyX0NCQ04tNmc4M2N5bDJpb2EyUllhSGRCQm5RNXFVV01sanZVVEtFTk1PQmJsZlBES0lLMU9GaGhNWXhtUWd4QnZVLUcxeXk5NkpaMnRvWjNaaUpSeHJ4ZjRkU25oQm8yYUp3MlBvN0xOUmtsakRaV1lsVVZfS0VxM1JLc2JJdmJEMU1IMXUySkhxSmNWVkJnYmZoZDJpSDZJMmU5eVlRX0FlbGg3cEtwT3laME4zam5OSkFSN19SMDNtWGxSWU9mNWFoVHdLejhTVXNLUmc4QnlmRkRheS1n?oc=5",
       "publicado_em": "2026-12-31T15:19:54Z"
-    },
-    {
-      "titulo": "Conta de luz no verão 2027 e Lei 14.300: estudo compara tarifas CPFL e Elektro em 30 cidades e prova retorno solar de 32,3% a.a. contra o CDI",
-      "resumo": "",
-      "fonte": "PIRANOT",
-      "tags": [
-        "SELIC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeloxN19LNGNCNnR1c3E3bnJqdFNCcmZTanRPZXBVZDc4NVhyOEpMd0FpeHZ6MjZGTVhONS1yeFFyaFotSk1lWFEyZmhIc2hkSlFuVEpkSUFIeEg2SmFZcFFnMnhRNUFiT2NBQzZENEVtaUctWnB3WHBwbVhVX0xCZlFtNHJUN2xx?oc=5",
-      "publicado_em": "2026-12-31T15:04:03Z"
-    },
-    {
-      "titulo": "Dívida pública: por que preocupa o mercado financeiro?",
-      "resumo": "",
-      "fonte": "BPMoney",
-      "tags": [
-        "MERCADO"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMEV5NDBhbVJVRlpoRVN6M19wSTBNNmJ1bks0eWVqZGJwZ3lnRUVGZmdpRGdNNHZiYVp5dUR6WHFmMGZVb2l4OFdvSHF4YVRuTGRKY3BwaHFIWnZKX1VMdG1qYTVzYnZaZHlwWV9rZFY4WTlUQkVfVko1M1RUMmh5MFV1NFRtQmVlaUZzdA?oc=5",
-      "publicado_em": "2026-12-31T15:00:00Z"
     }
   ]
 }
