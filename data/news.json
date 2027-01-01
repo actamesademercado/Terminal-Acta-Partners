@@ -1,15 +1,55 @@
 {
-  "atualizado_em": "2027-01-01T16:10:26Z",
+  "atualizado_em": "2027-01-01T17:07:19Z",
   "noticias": [
+    {
+      "titulo": "Venturus destaca 75 tecnologias para 2027 em novo radar",
+      "resumo": "",
+      "fonte": "Jornal Trindade",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZzlXWmJrdTJFcDkyRzVfQUtVV2lONTJvT3p5RW83UVpGM21Vb0VXUzVYRWJ5clVXaEFPNnY5UWJBdUlQSXlfSDFTQU1WSlN6OF96VF9xZExwamh1ZjZRaUdNenUwd2loY1lxOUdFbGhXN0hUckZNMkMwTmJwVzA2R281YkwyVnUzbXc?oc=5",
+      "publicado_em": "2027-01-01T16:33:19Z"
+    },
+    {
+      "titulo": "Salário de chefe de cibersegurança sobe 50% com ameaça de IA",
+      "resumo": "",
+      "fonte": "TV Sim Brasil",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQkNDdUV5UzFJZUdCRjQwQTVXMGxack1Nc200cjFhVUdLNWpzczQ2VVplX2JuQklUX21RZFUtdElsSG5ibjBSVmhZODhJMHo0ZzBodmMxblZ0R0M0ckFJVXZlYl9BUVRtRWFhT1lKLUJGRTNEVndDc0ZGUXFIbFBiUTdYNDlZNFhaSy1fSVpuTWZrSklITTV4cUFGazFQbmE0VkxLLUYtc1hXZ0dza29Ka2g4dw?oc=5",
+      "publicado_em": "2027-01-01T16:26:52Z"
+    },
+    {
+      "titulo": "Mercado: B3 reabre segunda com Focus e IPCA no radar Bolsa ficou fechada no dia 31 e no feriado desta sexta (1º) e volta na segunda (4), às 10h; janeiro tem IPCA no dia 12 e reuniões do Copom e do Fed nos dias 26 e 27",
+      "resumo": "",
+      "fonte": "Portal Terra da Luz",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPU0lQdTVTaVEwU3czZlpTaFRhNTJGZlJyaHlxUW5vUThIc3kyaVIweF90VU9TcVhwem5fVUVCeDI0TDJpalRNWGNpLTBqdnI5dWhyMDdCaEVhN0x1YXcxVlNncUE1M1RxM1l6TlFBTHZuQjVHSnRKMnZyYmx1NXZPR251cEtNbXdST2Jub0JhZTJNT3Rad1VZQW93?oc=5",
+      "publicado_em": "2027-01-01T16:15:45Z"
+    },
+    {
+      "titulo": "EDITORIAL | Ministérios a granel – “A escolha de mais de 40 ministérios na Esplanada mostra que o PT segue fiel à sua fórmula mágica de resolver os problemas do País por meio da criação de repartições públicas, expediente que tem a inegável virtude de",
+      "resumo": "",
+      "fonte": "Instagram",
+      "tags": [
+        "MERCADO"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRRUJ5ZmdNaE1fT1hPbGY2TU9VLWw3dUZFSTRiSGZKLUZ1VGtVcTNpN0VJeXdBR01oTmhSLXFla2dnMEY4a05yNjZFekhiNk53Wnc?oc=5",
+      "publicado_em": "2027-01-01T16:15:02Z"
+    },
     {
       "titulo": "Nova IA do Detran-MG supera metas e facilita busca por serviços",
       "resumo": "",
-      "fonte": "mrnews.com.br",
+      "fonte": "MRNews",
       "tags": [
         "IA"
       ],
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZTB2dXhYVW16cnJuSzhuUXY0N3VPdk1CRTJvamJTbTBuMUVWMkI4TzhxdU8tSm5GbEdvNXFiXzdhR3lmMURZN3UwcDc0aHpoSXZ3VHE1aExNM2h3bDh3ZnA3SlVsQkg3dnhTeE9ZWWpQTXhXeXd5bDVNUVdIZ25odXUyX3FzZU9KdzE3MlY4b05nSzI1N1cwbGdYSVZHTjZIdDdKNHVGdF8xTXc?oc=5",
-      "publicado_em": "2027-01-01T16:07:08Z"
+      "publicado_em": "2027-01-01T16:07:30Z"
     },
     {
       "titulo": "Ataques cibernéticos devem ficar mais sofisticados com avanço da IA",
@@ -20,6 +60,16 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQY3JZSVI1aXd1U0wteThhbGQyN2VZSUpUemhKcDR6cFJWbS1FQTk0T1ZrMDkyTk5fbGhjT1dpdGRyRTVoR0FiNDNkX1BpQkVqSTZPRE96QWRiTVBCbVVmWVdlT2RWU2VkdVltWWFFd0JvdjJZdF9jVnNzeFY3N2U4RGswUjlyZ0tlVU5sYmRncVhzcml0WUhLa2Q4eTNubmdqR19Idkpn?oc=5",
       "publicado_em": "2027-01-01T16:03:19Z"
+    },
+    {
+      "titulo": "Não ganhou na Mega da Virada? Veja formas de investir em 2027",
+      "resumo": "",
+      "fonte": "SBT News",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdGdySm5sZDdmN0NDSUVXY2FVeWo0RlFCeWN0dGVzUm1YZ3lPOWp5X2ZtN0w3REo2TUhtR1FCSWdqRHVuMFZHeHpCdmR4czVfejZGa0pnVVpMTWZuVC1rSExuZXFJbTc3ZDJPakk5RC00M1VDVHFFdHpGR3hYSGtqRUdUTkFmaTJFNkh5VFplcEkxRlJhajlYQVdpMjVKVTJ3UTFTYnR6OA?oc=5",
+      "publicado_em": "2027-01-01T16:00:00Z"
     },
     {
       "titulo": "Mark Cuban revela qual negócio abriria com apenas US$ 1 mil em 2027",
@@ -200,6 +250,16 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOend3SnBuVGEzbzZVX0ZVZFFBRkVyT2tQdzlNb3A5Y05HeFBTcUdCZ0QxZm1yLUNNZWxFUDBUM3pwdDNSMXJLV2RIY212Yk9xS2RMZUgwMklLc2RXVzBQYTR6bHhSOHFISExaQmVuRnhBc2NsNTZvX2dvY1NfbUIxdzdvenNVSjNQaVQ0SERVSEdvYm9oc0Y0dkh0TVU0ejd4MTlqY29UTlBnRllxLXlDOXlwaFV5NTRjaE5OdHFhX1N4NGRoTU9GLTlraEU5NkpPcU9TenRFSVZZaHBKTnVHeXpwcnB0Zw?oc=5",
       "publicado_em": "2027-01-01T13:00:00Z"
+    },
+    {
+      "titulo": "EUA: 5 estados em emergência por ataques de IA-Incidentes",
+      "resumo": "",
+      "fonte": "CISO Advisor",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVzVWNEJPOGRCaG5OYVo5bUNpYWtGVmRlbmJ4MVRnVFltSEJFSDhaNE81S3E5ZHYzT09aaWd2UWl2X0xuNlFQcXJKWnFoaTgxczRjcEloNTFjUmdhQ0pMZHc3UlZtX0tsNXV3bGo1ZVVNQm1SakxuM20wSVh0T3o3QzFoOEl6aXZ0MVNRVQ?oc=5",
+      "publicado_em": "2027-01-01T12:54:00Z"
     },
     {
       "titulo": "Selic pode cair a 12% em 2027, mas governo precisa fazer ‘dever de casa’ no fiscal, vê Asset 1",
@@ -440,66 +500,6 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdFNGeDFOZ2ZIM0ZWb0g4Q3FRYWJoRG5jUGlKU25lQXExYnEtSWNKR3VfaVU3Z292VWM0NWFjRm5RaGZlTkg3UzZfVjl1VkVYRURldVVHV0FxTmU2a29JWWpTMlFhOE4xTlZ0VFhjOHhvVXcwQk1GQ21nUDk0a08yODNBRFJkTUlIb1lN?oc=5",
       "publicado_em": "2027-01-01T10:00:00Z"
-    },
-    {
-      "titulo": "Taiwan deverá crescer 13,6% em 2026. Procura de tecnologia de IA é o motor de crescimento",
-      "resumo": "",
-      "fonte": "Forbes Portugal",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOY0Z5VDgtRjE2X3BqdkFVLTlJQjZpSE1iQkZXajFSbDhCSzdaSnctOTYwdVI4b0czR1B2X0M4NFVaYXVaRVU4UFl2NFVaRGU1WnVWZXFxVHFkbmVMYm5jSXpVazVsNlJ3ckVpOE8zQXdyNGlsa1EyQTM5cGt4clpvWHVRLWM5ZExEQUM1QVJTYV8xSXJJQ19VV2c2OVRKWWltem90eXhkQ1gyaHY1SHVIT21R?oc=5",
-      "publicado_em": "2027-01-01T09:47:14Z"
-    },
-    {
-      "titulo": "Os multimilionários da tecnologia estão divididos sobre o futuro da IA: estamos condenados ou não?",
-      "resumo": "",
-      "fonte": "SAPO 24",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdU42aUlIOU1DMG1oVE02ZVctUUVmRl9BT1FoclJTZnFHa2dIeGRqSzF1M3Q2R2xDdzMtQUFmZ1MtcG82UDJTYkJKemd6alhaMTBSeXR5a2ZIMVMycU5vd0ZkVmhmcDUzWWNKWkxpSjRYNm1ITkpXWkNaaVl1TkRfTG5xRldUcXg4Tk9Sc0NYak1SLW90T0xFZlZhSEpUaXFCMG5Ld21JVG00cnR0cmkwWWRvcThSZ2NkZjhWOE5QZXBzdnoyY3lWYWZtOUgzZVoyZERsN3BuaW90YVZ6?oc=5",
-      "publicado_em": "2027-01-01T09:43:00Z"
-    },
-    {
-      "titulo": "O ANO DA OBSOLESCÊNCIA SILENCIOSA",
-      "resumo": "",
-      "fonte": "revista piauí",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96bmQ1QUk1LUt4d241d2VGemNabjRuTnV2MlpYa0NWNmN1MnlxcFBVN3FEOEZ6ZTQwTDRiX1dsSVhMaDh5bDJDMnVITFdXdnBlbnMyNHViSFVQVHdwdmF5c1U4MmRfY0N4ZDZ5bjNBclh2QUxw?oc=5",
-      "publicado_em": "2027-01-01T09:40:46Z"
-    },
-    {
-      "titulo": "Veja o que dá para comprar com R$ 1 bilhão da Mega da Virada, quanto o prêmio rende por mês na poup…",
-      "resumo": "",
-      "fonte": "CenárioMT",
-      "tags": [
-        "SELIC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPTDJldEtxNTlqUVlGQmNwVkhUMDM2UGlvZ3NRb1diaW5uNGdpeTVfZUF0MFJYSmhjWW9JN0VVdUVDSGNvOW5qUUZHUlNMZWlfQktwd2lKRFkxUEt0d3pCempoUG1CT2dmOXNYLVBuTTFzTjFZWk5wdGhfQmNCdGQ5RjZSLUoxdHc3b1R1Zy1VX3YtOUoyUzV4ZGVYRE1lOXJuekpvQkdlV1VMeGx1WTEzcTBCdGl1VzVWeFZybW5hS0Vvb216T2hpNVhFWVpSRUlRSWN1aHBYbUtpUC1YV0Y1akxmTEg0TFRWaC1LSXlXdURZbXEwVGVtdjVpNTQ4UmtLTnUyWjZwSE95TkZFbHlIYQ?oc=5",
-      "publicado_em": "2027-01-01T09:18:18Z"
-    },
-    {
-      "titulo": "Não basta usar IA: é preciso aprender a questionar suas respostas",
-      "resumo": "",
-      "fonte": "Pequenas Empresas & Grandes Negócios",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNc2hhYmV4UEFIQ3N4alBPUHNYQkFaMVhLeUFmQXlzTEF3NXM5QmhBa1BqUENQYlFQdWNMWmpha2JhV1dPemRqNExjM051Nzk3TjNtYXAzM3hLbDZVX0FxTWlqUDlTTUIwSzhuenZPazJELUw2TS14bTlwUmhYSnVNcmExNkt1dkRxUGd4djVXTFFsYjl0b2RXLTBJSnRibXFfeTBBUGg5RWNrUHpPaXM2Z2FUbm4za2hFUDN4c3loY2t2Szdmd0c1VGVmeEk4S2ZXcWdyQ9IB4wFBVV95cUxQWlZGTTNpSTYyQmFwY3pNT0RIZ0psZHJVbjllTjBwM0c4cFlia19XYnk3SzhoVG42RThMZ0tUUWlSTUdyaTFCYTZjUUcxVGxqWWlKUVBHOHdJaTIyUlNUc1Bpb0p3OHFITTZ2b3hHTE5nUFJ1YVVXTG5Jbk95OUs2S0RoYlJrSXlVeHpiNFExUDU0eklqLUs1OTUtQ21ueFpoLXJSQTBkcVdHWXk4S0puM3R3SnR6NVh3WjJGc1JValpHZ3o4QkpLUWJXUzQyN0VsUHNKQzJMUDhMYUlOYW52VUpIdw?oc=5",
-      "publicado_em": "2027-01-01T09:00:00Z"
-    },
-    {
-      "titulo": "Elon Musk aponta duas coisas \"pretensiosas\" em empresas de IA",
-      "resumo": "",
-      "fonte": "Notícias ao Minuto Brasil",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPV3IxOGFYVkljZFhxQUVVZlJDMWJfS1ZNNUVETXhvXzk4RXB2MHdIYnFtMHZKWnFjZXo4c2NLSllzLVJvNGo0VXZidl81Z0dQNVRYbmJrMlhxMHR0aTNUV2ZNb19VbXNHOG1VSW5qVHdTTXVQUktldnl0dFZvazZIUVlCR2pmakc2R1lBN2ROVnloS0lpczh1a0w4ajY1cWJWTWJPUXRCX3ctN2V2?oc=5",
-      "publicado_em": "2027-01-01T08:45:36Z"
     }
   ]
 }
