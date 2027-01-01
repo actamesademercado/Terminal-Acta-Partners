@@ -1,6 +1,36 @@
 {
-  "atualizado_em": "2027-01-01T20:26:28Z",
+  "atualizado_em": "2027-01-01T21:04:53Z",
   "noticias": [
+    {
+      "titulo": "Inteligência artificial transforma as vendas",
+      "resumo": "",
+      "fonte": "www.band.com.br",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHVDamhtWmduMEd6b0x0d2hFWHg2d1dIeW5tdWEyWEFlb3JuVVpadENKczh5MDMwSi1EYjRoU1M4TUhDWm1YX0dmM2hucDNFMUFkS0ZUd1NhckZFTi1lZEd6MjRoWUd6OGI2RlRPUHJ2cFJMOXUxMmdYODh2WjdCM2hZTjc2d2xLNHdjM1lyOXdWckk?oc=5",
+      "publicado_em": "2027-01-01T20:55:29Z"
+    },
+    {
+      "titulo": "IA e tecnologia impulsionam mercado de trabalho e devem criar 217 milhões de novas vagas até 2032",
+      "resumo": "",
+      "fonte": "Portal Lago Sul",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPX2prSVpFb0tGZEpVdXVNZ3UtTjNPTml2NnpLd0RUUU43WFpsVG03ZTg5WkJ1NFJhUTlZdkFBeGFPa0szM0IzYlVhNVRrNGVIM2lRaVJ4dnJnVlU3U1ZIajhGN2FDZjJ0VEpiMFNlNjJhOUIwRFdpdVA3RUo5ZVRFSy1nU09Pc01xTDRtSnNLRkVXNGpjMW9Gc082Q0htbjdnS1RzMm9tMFB4QlVjNy1jc25HZUNnSjUwRU0tSGhR?oc=5",
+      "publicado_em": "2027-01-01T20:47:53Z"
+    },
+    {
+      "titulo": "Jovens de 18 a 24 anos são principais vítimas de golpes com IA",
+      "resumo": "",
+      "fonte": "Portal do Marcos Santos",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQc2pYN09XeVZxTHlmSUQtWllJYVdMNmlDcTdZVkY3U0xvNTRzT0pPMVBLYk5zSVQyRWRXWGVEbFdOWEE5dzRaZFYxN2hOV2NndmR2QnRhTV9IbmtUcGRSZW1RNXJ3cE1RRG9Ja1VVOFRUQmlMZlhyQjl5WU9qQVg5NE1ISnk2VDkzM3ZfMVBKMmxpRjR0eUdDamx2OGh4dDVDYnhrcDREVQ?oc=5",
+      "publicado_em": "2027-01-01T20:36:25Z"
+    },
     {
       "titulo": "Falência pode zerar o capital de quem investe em ações",
       "resumo": "",
@@ -102,6 +132,16 @@
       "publicado_em": "2027-01-01T17:06:09Z"
     },
     {
+      "titulo": "O que vai orientar a tecnologia corporativa em 2027? Veja cinco tendências - IT Forum",
+      "resumo": "",
+      "fonte": "IT Forum",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBuMHVOa0oxU2dBVDFoX0dmcTRzS0hlNkVEcWM1YzdBU2R2YkpRNVRmMC1ZUnFlRmhGTW00Qk9KUWFJYkRLREJXY3VFQXk0MkE5UWVQeWFJQm1xUlpGajdHS0pxb9IBaEFVX3lxTFBUYXZORmFmVGZqdnNzM2dpSU9xRkNSdGRwYmVCTXlyWDZTVV9ZakhsRkQ3RWloNHpzYTFrMlI3MVFubjU2UTlSMTJEbG4zcXNjaHVFSUIzdjNNV2F2aTBoRFgydlo2REVX?oc=5",
+      "publicado_em": "2027-01-01T17:00:56Z"
+    },
+    {
       "titulo": "Venturus destaca 75 tecnologias para 2027 em novo radar",
       "resumo": "",
       "fonte": "Jornal Trindade",
@@ -160,7 +200,7 @@
         "IA"
       ],
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZTB2dXhYVW16cnJuSzhuUXY0N3VPdk1CRTJvamJTbTBuMUVWMkI4TzhxdU8tSm5GbEdvNXFiXzdhR3lmMURZN3UwcDc0aHpoSXZ3VHE1aExNM2h3bDh3ZnA3SlVsQkg3dnhTeE9ZWWpQTXhXeXd5bDVNUVdIZ25odXUyX3FzZU9KdzE3MlY4b05nSzI1N1cwbGdYSVZHTjZIdDdKNHVGdF8xTXc?oc=5",
-      "publicado_em": "2027-01-01T16:07:30Z"
+      "publicado_em": "2027-01-01T16:09:09Z"
     },
     {
       "titulo": "Ataques cibernéticos devem ficar mais sofisticados com avanço da IA",
@@ -333,6 +373,16 @@
       "publicado_em": "2027-01-01T13:36:00Z"
     },
     {
+      "titulo": "Tecnologia: Coreia tem melhor ano exportador em 53 anos",
+      "resumo": "",
+      "fonte": "Portal Terra da Luz",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZnFIcUZQbmJRcjVOUmJydkFpd2w5dGFRMmNDSzNaSERSWXRIUXhaQVJIT1ZxN1VOS0NVdWRFNFFQdkJndXd2Zmx4YVBVUlVMc3NVd1h4QXpsUGY0cXRheDVLRmZ0NERNbHowVmxUNUVnUWU2LWZhMGhZSEo1dS1TWnFYMDRfQkJoRDE3bWQtbEdEenZzeUFUN05ITmtPcVdVX0l2T0o0Qm8?oc=5",
+      "publicado_em": "2027-01-01T13:34:57Z"
+    },
+    {
       "titulo": "Especialistas antecipam impacto da IA no emprego e nos robots humanoides em 2027",
       "resumo": "",
       "fonte": "Euronews.com",
@@ -451,56 +501,6 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUnB1bTVpdDI3VzdGdmVqaS1MT0lUZWxTbzBIRFM2VVJ0VzB4LUtfaDFjdzA5UUN0Y0hCRF8tQ3dpMC1TcVVKSE1xNHVuSjdPLUVfRU9HcjhwSklOclU2cmJ0dnhicDUxQ0ViclcyVWJiVG1BRTdzeVNlRUcwbExSbmcxbk1lbXRmamtMbXZR?oc=5",
       "publicado_em": "2027-01-01T12:06:11Z"
-    },
-    {
-      "titulo": "Gigantes chinesas devem superar as americanas no ritmo de investimento em IA",
-      "resumo": "",
-      "fonte": "O Cafezinho",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNXzBqMmE5bnNPckVXaXE2aGxRS3BqN1ZSRkdYclM4aURoalQ1X3ZRNGExSmtuMzhjSlFNeXU1d25Hc285STBCRndvS0ZnMU11NGFmVFVFcFVQcGpPam9aSEpBS2V6WGlGdUtBZU14MVRHMmpESm1Zd0NsbnNYbDB3V0EzbmtUNGY3QVgxRWVGakV2dVFIcFRLR1JIejBJcXdoYWNmR1lVRjVtTk85LW1wU0x5d2Y4QdIBuwFBVV95cUxORjdwc0JyaTZ6Z3hRRE51M21nUEFpdVUzc004LVB6T0JLaWVsdUxJcWExSUV4UTVfOHBQNTVJLUtnWGhYZGdJQUxfZ3hOaDM1Q2pHMks3NTlRS2UyOF9tSFdIbWpRODhBZHlrTGpEM1psa3FiSUotVTQxVXFFQzlJVWViRWMxdVl1UWt1NWw1Vk10eHhOckM3eVFBRi1kX2RBbjk4cDZoeWlVbHlGbS1mNTRLcmtVUFRMRXdn?oc=5",
-      "publicado_em": "2027-01-01T11:55:00Z"
-    },
-    {
-      "titulo": "China propõe controles rígidos para IA diante de “riscos extremos”",
-      "resumo": "",
-      "fonte": "Tribuna do Sertão",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbHZRcjNaWkZEUE8xWGkzZjlPejZ4YndWQ190UG1ORUZkcHNYTWFFQ2NkdG9neXhsekdtRC1WZ3NpSklnRDRRcENKMGFmekdYRkctczJjN0pBUW13MUFNRUF4eHVTZFQwNllwRWU0alVWbXk0VG44OFFrZ1BNQTF0X3BSQXBjajA2Wm5xOFVVM2l3ZGJlcUVTREQxUWxNNXlCZGNvYlJqSlRMdlNvR3NfSk1vZl9iaWpkVFJESmRPWWVrZw?oc=5",
-      "publicado_em": "2027-01-01T11:42:00Z"
-    },
-    {
-      "titulo": "À frente da ciência e tecnologia, PCdoB atua para Brasil avançar na soberania digital",
-      "resumo": "",
-      "fonte": "PCdoB",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLWIwUjFQZjVTUUVQbmNWQV91QTZ3a01jRmxpc3ZqLTNRQ1Y4TFJvV1g3LXpTcUhJVHczd3RiWDhJUXFsZFhWWkNFMG8ycmI5X3I0c2FlSWRTMTZNU3QxTHZJaXNSNERLY0ZvazRZYkhPYS10U09QOEdicmpQLWxtWjljbENJdGZJTC1tbHdxY3VoLXdyTzZYc2xJeXhKVWdqeEhaZEZNbG9fVGlaUUVYb0s3RlNJQQ?oc=5",
-      "publicado_em": "2027-01-01T11:30:56Z"
-    },
-    {
-      "titulo": "Carro de R$ 100 mil pode custar R$ 172 mil financiado em 2027; veja por que pagar à vista ganha força",
-      "resumo": "",
-      "fonte": "O Petróleo",
-      "tags": [
-        "MERCADO"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYnhsbkNvZHB5TXhLSllQWVNYeFBBaW8xVW1TaWVRb3c5cW1RRUtSMlBBdmpPUmVvUGNNR2k2YVRkWnpRbHhoQ3ZzSjJnYVNIN2lQdnpHaXBZSTRNNDRFalFzU1hLa0E4dEtMT09RZF9scHdidUo0b0pqMlVyTlJ1Y0FxU093alhXdEo2a2hDSHVpRHpCTEJJcGthUFQ2VGRmeHA2YVFjNWgwdGlKOTk0YTV6YXdmMFkxa0xPTFluRkJIdw?oc=5",
-      "publicado_em": "2027-01-01T11:24:06Z"
-    },
-    {
-      "titulo": "Empresas estão produzindo mais com IA. Mas estão crescendo mais?",
-      "resumo": "",
-      "fonte": "IT Forum",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAxQkNzX3BRYjQtRjY3c3JRYmhFZ1k2XzhIeHdNVHJKdjlyTnJyUWdLOTIwLTVTUlRFT0dTRW5YVWprbkw0N0RLdDlVemtuRm5xU3JURlByemxqZHdFUnlGTDI0cTZGc0V1UXVzOVV2TWpabVlWOXV3bNIBfkFVX3lxTE5yNWsyVzBqR0xpUTBmdU1rNUhaZjFveXhqTXNGbHNlQW42MEJEbmN5ZnpDNlNoZ3BNck01RFFaZTVCWWwzbDFSMEhId2x3VlVycWRUakczQlp3SnBuMDMyaHJMcWNuUWMxem9sbzNnLWp5SFJodnlmdzlsM3ltZw?oc=5",
-      "publicado_em": "2027-01-01T11:08:37Z"
     }
   ]
 }
