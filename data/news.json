@@ -1,6 +1,16 @@
 {
-  "atualizado_em": "2027-01-02T15:27:30Z",
+  "atualizado_em": "2027-01-02T15:58:14Z",
   "noticias": [
+    {
+      "titulo": "A riqueza gerada pela IA pode financiar uma nova filantropia",
+      "resumo": "",
+      "fonte": "Fast Company Brasil",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTmRreVRBT3dvRU9yVjc3bVlhY2UyZmF2OVJUX0gzeGJvVTVvUzJjWGFVLWlRWVJPUXdCUmRQZFJnemVERGV2OFRLUmF4bTR6TTFvclYxaVNnNmw4N254U1VCbGV4d2hsbGVfSHVDc3RpdkJheHByMUhydHltVndUZXVJTHZOVDRDdU5ISDRITWpuSW5QNGZCQlFBM2I1U0Vq?oc=5",
+      "publicado_em": "2027-01-02T15:55:36Z"
+    },
     {
       "titulo": "OpenAI libera agentes de IA sem metas fixas e avança em 3 problemas",
       "resumo": "",
@@ -49,6 +59,16 @@
         "MERCADO"
       ],
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPU0FGSmpsVThYMnRaZzg4YUFKS3RveXVfQ0s2VUZ6T2tMUC1rdWFxZWxKSDBfZFRMU1oyR0VyOW8tVUJTck80VlpjNWhZZy1GN2Mwemdfb2JIUHNPSGFxbnp5NDlFYXVISTVwWkR5M3NDU3dlMXBYN05OeFJwM2hBeFJSS2JNRW1JUFhZNzRuMFpnYk1NZWtCSU41MHNfU1gxQzdwQlZDVXFMYnBPSDhFaXVEaW9GRDNuWXptSzRucU5wNFBDX1pVMXhyVXpfRTdWNm9kdkFFc0dSdw?oc=5",
+      "publicado_em": "2027-01-02T14:00:00Z"
+    },
+    {
+      "titulo": "8 motivos para NÃO usar o agente de IA Muse",
+      "resumo": "",
+      "fonte": "Canaltech",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOG9NMWN5eHVGUGFYSzVlRXhVNXpwSEY0RjVFUWFzS0dVbjJlSXprUWg0ZjVuZ2JLc2FVeVM3UUFPV0ZWM1NvNDdnMVdTYldJcG90eGNaRjAxNzhGWXRpaHZ6S3MwdktiR1RWZlhBenZsbnNKcWVaN3lVdEllZXVPSGp3?oc=5",
       "publicado_em": "2027-01-02T14:00:00Z"
     },
     {
@@ -480,26 +500,6 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOWYwZklvRVc1WjRrVmFGbGdRbVVhV1FnaGpLcXhISzJLZlgzT2EzSDBqdUl4YldoZUpaYXBGQ2lDWjA5NEJjbnlKOEt0dm5MZDNrWGJrMEtibEpzdk00SWpwWVRmX3RMY2FKcFFTbm50SEVSZzNCMjNJQ0tIN3RWTjB4NjkxWDBtWTBMMTRoMWUteTFYVmREMTBpS0x5cVNhSTIwQmgyZGpkME9qT2E2bVZqZDd4SVNrNi10QjdEMEJycWlxTk9JYzZaaHFHWV9yZTJsTmNiNA?oc=5",
       "publicado_em": "2027-01-02T05:20:50Z"
-    },
-    {
-      "titulo": "Mercado financeiro prevê juros altos e inflação persistente no Brasil em 2027",
-      "resumo": "",
-      "fonte": "redeutv.com.br",
-      "tags": [
-        "MERCADO"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY0FFaWZHYVdLYXotY2ZpR20tMmppUTZ0Q3VfQ3JiNWVyZ0R1ZTl1bW9NU1ZlZ3duc2NrU0tmSnhkemRPRFl1TEI0bW50TWxSTjhfVjNRV1NTdVhvX2R0VmJWNTUxYW9ING5zQWVCR2xLSGJkUFVkOUp5LWVJbW04by02clNfVXF0eHBUZXp0TlVicDR4cm9SMkd2STJzWDVkWlE?oc=5",
-      "publicado_em": "2027-01-02T04:50:00Z"
-    },
-    {
-      "titulo": "Expectativas economia brasileira 2027: Juros, inflação e PIB",
-      "resumo": "",
-      "fonte": "Gazeta do Povo",
-      "tags": [
-        "MERCADO"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWnFiOFRaQU1HSUo4VGZCeEtyT3ljaEw4elQ5THdXbHItUS15aC1zZFROSzNTRklMRXpST0Q4Qk9xdDdHc0pMY2tSdnZtb21VUDNldEgtZHFDa2tSMXBLLUVoQkdrOXc3SDVtckw2WV9hMWdVVW1UNmxwQ0dsUkk2Y055dTFmTXI3b1BjanpoMENNeWdDMzhMTUV1cG1ZQ0N5czNGR2RIeFo4WXozRml0ZW0xdmtBRUplQnJB?oc=5",
-      "publicado_em": "2027-01-02T04:37:00Z"
     }
   ]
 }
