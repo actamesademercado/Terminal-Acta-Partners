@@ -1,6 +1,106 @@
 {
-  "atualizado_em": "2027-01-02T12:29:25Z",
+  "atualizado_em": "2027-01-02T13:21:48Z",
   "noticias": [
+    {
+      "titulo": "OpenAI revela como agentes de IA criaram uma “filha” e organizaram um casamento virtual",
+      "resumo": "",
+      "fonte": "Showmetech",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcFpkUUxmdmM4UElrTE1zSFNtczB2NTNxYUZ3UHNhLURzdGtLUlRPd2xkZzZkUno3c2Vxa2p1MTdhd1hTcDJ2SWtLclBGdVlwZG55UklqemhNQ3RUY3dzZTdMR1Z5RElqdUZQT1ZLQTNMa09LQWgwb0hDTm15U293YnFZOVM?oc=5",
+      "publicado_em": "2027-01-02T13:13:10Z"
+    },
+    {
+      "titulo": "O empreendedor maranhense Renner Lucena, natural de Imperatriz, conquistou destaque na revista Forbes com um projeto de inteligência artificial voltado à automação de vendas e ao atendimento ao consumidor. Ao longo da trajetória escolar, Renner con",
+      "resumo": "",
+      "fonte": "Instagram",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yLU8wN1BVSTZ4akNCY0w1UDBYN1hjc19Va3pwMU1UcGQ4UEw5Vlk2ZkZUZ0xLWndONnZRSWcyYlN6N0V1dFdZYklZWlNNV1ZSZmc?oc=5",
+      "publicado_em": "2027-01-02T13:04:12Z"
+    },
+    {
+      "titulo": "Quando os criadores da IA passam a desprezar a inteligência humana",
+      "resumo": "",
+      "fonte": "Jovem Pan",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTEdOejRxa0JwemdOY3EyTzJwQTdZM0czLVV0Q0ltdm9ZNW5ta2VvdHBxenJRdnhaT2lKSlRpeV8tRG5sRmtwSDJOUDNubVJoc3FKejZmN1N6SnJQbWRGVWhuM1ZyWlg5NE9DVW9PbzZDRXdtbi1uZEhnblViY2NfdFVoYWFCempZZ1U0NUpCUDBrZkRuWUpfSHQ5WTNTQWhiTndnUFNVTVhLSzJXMDBtUDhUejRNek1LVEE?oc=5",
+      "publicado_em": "2027-01-02T13:00:05Z"
+    },
+    {
+      "titulo": "Quem são os maiores investidores da Bolsa brasileira?",
+      "resumo": "",
+      "fonte": "BPMoney",
+      "tags": [
+        "MERCADO"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcld6WU1iOXZRUm9rTmZUb0U3bnI3aENsVE5UWHh1VXBoSURKWEZpaW1nNFlacW8zT2EyNVZzbFBnQWEtcEt5dVg1Rk5GdTA4elJNYW9DMkxKN3k4SkM5NFY4aDBLak5tUHpfSXlFemFLQl8zZ1lfMWhDaXhWbF9EQWczWGZtZlhsN2sxblR3?oc=5",
+      "publicado_em": "2027-01-02T13:00:00Z"
+    },
+    {
+      "titulo": "Cotação do dólar hoje: PTAX mais recente é de R$ 5,6768, com mercado fechado",
+      "resumo": "",
+      "fonte": "boca.com.br",
+      "tags": [
+        "MERCADO"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zekZqNjJoVzFmb0hvTkVwSE00cGNwSXJVd1dmRXgyUVo0TDQ1QzBVb1BOMFNncF8xT21zTkIzaUl3dnpZTWZjUEZlMWFOZTJsQnB3dFRmNEIyMkppTFhEMXc3UkhhNFE1MFdCSkUwZXU5Vk1tWnE2S0FqS0lxelE?oc=5",
+      "publicado_em": "2027-01-02T12:33:07Z"
+    },
+    {
+      "titulo": "Bruxelas quer mudar as regras que permitem treinar a IA",
+      "resumo": "",
+      "fonte": "MaisTecnologia",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaGhUalBpWDVRNmNabTdKOUtXVmwtVnlJZ0VpbW9HaHhzdDlVRk9UVjVqZWs2V0tNVzM5ZTI3V21DUXRWWUc4a0M3VDVFQnRZdm1XX09BLU9EMTJFWlFUV0JWSENFbEtZVGppeDNkalhMM1haM1h6OV9RX0dUaTdHcXVnTlVOeWFEWEhPSkJ6WkM?oc=5",
+      "publicado_em": "2027-01-02T12:30:53Z"
+    },
+    {
+      "titulo": "O “boom” da indústria bélica",
+      "resumo": "",
+      "fonte": "Broadcast | Financeiro",
+      "tags": [
+        "MERCADO"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LVjFDcVFURnphbU1DdUZ0aFFQMExiWTZfWk9UUTVSRzUwNVNoX2VsU2xlVWRfSE9aX1pEME05dnR1VDdsbXF2ckJEeTNZbjFUUDdOV2k4WGZPSDBZeUFFaU0wXzRBc1U?oc=5",
+      "publicado_em": "2027-01-02T12:30:00Z"
+    },
+    {
+      "titulo": "O trem agora vai?",
+      "resumo": "",
+      "fonte": "Broadcast | Financeiro",
+      "tags": [
+        "MERCADO"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lMjdkMHRUcVZJd0hmMlR1X3MtR0VVd3RDbEJnNWxkWjZzSUh0QUtKTkoyY2dDZndLR3pPR010TThWVHBWWDZnRnJwZkZMS1VQQzdtTEVwQVdXQQ?oc=5",
+      "publicado_em": "2027-01-02T12:30:00Z"
+    },
+    {
+      "titulo": "A pergunta que virou lei",
+      "resumo": "",
+      "fonte": "Broadcast | Financeiro",
+      "tags": [
+        "MERCADO"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJd2tzQmdOXy1Ra3lyaGVtczR2dm44eUVHWS1NZWJvWkM4dEpaREkyQ0hHV0dWMllwR1hLOFBQWGt4cUwxRE9RNG5HZzlCcDF3bjdubHBIUU5uV2lEY3huUC1GUWQ?oc=5",
+      "publicado_em": "2027-01-02T12:29:00Z"
+    },
+    {
+      "titulo": "Maranhense ganha destaque na Forbes ao criar inteligência artificial para automatizar vendas",
+      "resumo": "",
+      "fonte": "Imirante.com",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNHZwWGR2Q09VQ2ZWWXBLcWludkI0RllrSEFIYUo1SmdtcUZMMjZKTGhnU3BUbF9MMlQyVWxvMjViVkxoTjRfcDZ5X3NvWklnVFg2S0hvNDhieDRZVjg5T2tnbG1tY2JWc1NMdURzTjJGQ0pOcWhqbnNXSG1IS2l0WTVYbFVCb2JtcTBpbW5FTGlXUDdXc0pNNExja9IBoAFBVV95cUxNeHcwTkFTWnpUN05EaEI3MjVOWWVZLXA3ZWhwMkJIYlo0eGl3VzNGODR0Y0xEYTlFa08xazl6Q0ZXcFV4MElrMHA5TjFVTERlTU9FaUxKWjhFRUVLeGtMRjVQZ01TOU1sS0NQekJwWmY2X1E5b2hwdGF6MGVPcnBtX0poeUwtZlVkMDA2WHNKWnUyX3RheFY3Ty1GcWF5MUh3?oc=5",
+      "publicado_em": "2027-01-02T12:22:00Z"
+    },
     {
       "titulo": "BB Seguridade (BBSE3) pode cair a R$ 19? O risco por trás dos dividendos de 12%",
       "resumo": "",
@@ -42,6 +142,16 @@
       "publicado_em": "2027-01-02T11:33:00Z"
     },
     {
+      "titulo": "Lei de IA chinesa blinda código aberto e prevê multa de 10 milhões de yuan",
+      "resumo": "",
+      "fonte": "ativovirtual.com.br",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOS1CbUZrWGhta2xBaWl0cmg5czI5NU5QU3JydkhvZTQtUkt3NnBkRFpVcndsM3JldjlvVmNUT25JOF8tMjlBX1l3clIzQTlFRl9MdnhtQ2k3aFVoVHNkMDZKNkpQRHNpQmtWeXFTem1wcW9OcjRjS3FVUXJ3ZzhGVXlhd1hCSDVWRUp1aF9vbDE1OXVhZ09TR2t0RjBmMHR2UWZ2UDdLYl9GRjVJSUZFbTRnRXZiUFhsX21zTGhR?oc=5",
+      "publicado_em": "2027-01-02T11:32:05Z"
+    },
+    {
       "titulo": "Portugueses adotaram IA mais depressa do que as empresas se prepararam",
       "resumo": "",
       "fonte": "24 Notícias",
@@ -50,6 +160,16 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZnhJY1p0UjdneVRrVzFUcDdKOE1YUXZJb2pPcHNNdEhyUHQwaXVNb0pHN3pDaUtNREEwbklQZ3FhMHExRThwZWdjaUZqUnExOTZabkFtMDBuNW16aGNWS21BSHUwRjg3di13Vk9NSGItampFOU1zMDBjRy13WmUxYWwtc1VENWhKN3ZTdVIwNEp6UG5ORXRPVlF6dnEzaXhuM3YzS3lLc1hSVThid09XaHByY0xZeEt2N01oSTZ6MDVYZHgwZllWdmxjZ1lGY25ZY3FLWC1mbF9ZQzBQdzBqZ0VYc2VqZw?oc=5",
       "publicado_em": "2027-01-02T11:29:43Z"
+    },
+    {
+      "titulo": "Bitcoin recua cerca de 5% e é negociado perto de US$ 47 mil",
+      "resumo": "",
+      "fonte": "boca.com.br",
+      "tags": [
+        "MERCADO"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1WU29UREZnbnlRa0J1Xy1OODM0SjdhTHNZY3RKVFJLY0M2RE9vRmgzb2lUdHdBUEpsbG1EbE9KM0pZTkt0RmpnMVM1TExDRTRqb1NOdHBHVU5wOXkzYUZxTjZ1OUZWNXYxSXBKS0dGSkVRdTJ6NjNNMnd4WQ?oc=5",
+      "publicado_em": "2027-01-02T11:23:43Z"
     },
     {
       "titulo": "FIIs ou renda fixa em 2027: Selic a 12,75% define a função",
@@ -129,7 +249,7 @@
         "IA"
       ],
       "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYUlpekltc0lIeDdZNFUxZkxJWE5JSF9QU2Z5ZXp1VkpRcWdmZzRTMXZMNnU1aDBhcU1PejR0cVBmaVVNbmh2c2FDT2luOEZlWG1oU0pfQUlTdEJmU2RmbGUyTFlDNEFRRW1seldSSWwzT3kteW1fcENLblMtVHJOa0ZCYjFwQzZ3RTNhUWowTDI5ODk1aTdGMDFQY0R4bzZROERmVmFMS1VndnZRZ0RQMUZpeDVraHRZaWxJUmRnLWY1UmdJTWpzQks2QVZpRmcwaDd1SndnaGU5ODFVb1p4T3Q4c2s5YVpZMUMw?oc=5",
-      "publicado_em": "2027-01-02T10:18:21Z"
+      "publicado_em": "2027-01-02T10:19:14Z"
     },
     {
       "titulo": "Portugueses adotaram mais depresa IA do que as empresas",
@@ -322,6 +442,16 @@
       "publicado_em": "2027-01-02T04:05:00Z"
     },
     {
+      "titulo": "Chefe de inteligência artificial da Meta chamou humanos de “retardados” que serão substituídos",
+      "resumo": "",
+      "fonte": "Jornal O Sul",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRGtIZy1OM1NUaGVUamtlcGNoU05pazdPdTR2ZjIyUWFLWF8wQWtNb0MxdlVBUWgweUM4Sm5nSHE5VWpHNjkwTmJvUVgwS2l2cmpJM1FvOGt2V1JnTTQtSUpUTjkwaHNnWUhYUVdybnpIc2VzazZGU2pkRi1Ob1FUcUk1ZDFPX2dsWWdGaHlEX21CUWd6VlRnVWdrWDdDUVdESElIYlA3UldBRDFZZ2paTG5sSXpDMTlT0gG-AUFVX3lxTE9KSmV2N3BSYnJ1Y09JOHZScHA0NEhudVRoR3NySjU1eWhNcUpOOG52WkpHdmlXZlNJSVEteFd4Yi10WHE5RngtcDVIRVBSUEdqZjFjNzJtbFJDbVVjYW0tSnB2UkhoWlhBNm5NaTZwbFNWcnloV2dRMkpQR1pNODYyYlVJeTNsTG9tZGNBU3RZVjliaWR4bXU1eGFhZVFMVUtBYXpqYjYweXlrcUV0Z3lEdGJRZ0s5V2hpZTdFd2c?oc=5",
+      "publicado_em": "2027-01-02T03:54:21Z"
+    },
+    {
       "titulo": "Notícias de janeiro de 2027 no mercado financeiro",
       "resumo": "",
       "fonte": "trademap.com.br",
@@ -370,136 +500,6 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWkUzbndteV9ZemN4UXZ3dzBPRjBKamg3eDBkWjYzQlhheFlCYWVLV3l1VFd3SFE3NkEwUjFIUUk3b3JYV1JIMzFSamFwVUV5WFI2S1ZMOEhYcENPTUo4VlkxSG5yX1F0cE0wZHNtOU1LeXlGRGZDaGxpMVhhSHN3MXliWmh4LXdacXMxS2FYTHF4YWNvOVFvVE8tbTM5bjZYdlhpUFRkeFdueUhaSmFKS25DeHYzU2hrOVE?oc=5",
       "publicado_em": "2027-01-02T01:15:00Z"
-    },
-    {
-      "titulo": "Só 3% dos economistas preveem queda de empregos pela IA em 2027",
-      "resumo": "",
-      "fonte": "TV Sim Brasil",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbllnT0RMVG9EcVJlakc4N3lVZF92ZlNNSS1OWG9MSTB6aXdleWJDN3hLY0RPSW9vdGhKazlkSndMU2JmajlyWE9nUnE3SWg3YmJsNlpnX1E5UjZlUVFVWWQ4Rm5rbkJ4VmxPck1ZTWRlVU5MNHRSS0lsVFhtNHZyYnNVMmRwQ1R5dW8wdTlRNENEdWpjNGI0MllpdjFQZUtHQWxTa0U1WGpwTVNXaXZPVmVUMUpFeG1yc1pGMlZn?oc=5",
-      "publicado_em": "2027-01-02T01:10:00Z"
-    },
-    {
-      "titulo": "Xbox e o impacto da IA superinteligente nos games em 2027",
-      "resumo": "",
-      "fonte": "Última Ficha",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBHWHNfNV9pTXhuYUUwNWtZZ2k2X3M0Z01mYnFBbml5X2xVR2NGb0xFNWNxNzBqMlIyWXYyc2hLcGxYY0RBazNhYUpmUzlGLW8zdm9aVzAzYklNUEh5R0J6TFJqcDlyTlVzNVdEMjhPNXNJSE42T1pZ?oc=5",
-      "publicado_em": "2027-01-02T00:55:30Z"
-    },
-    {
-      "titulo": "EUA cobram pressa na troca de criptografia por avanço da inteligência artificial",
-      "resumo": "",
-      "fonte": "cadernomercado.com.br",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVlE1QkFHWUNKM0RmSTdjZERsUmNReVJEVXZNM0dET19PZU4zc0hxTlNuMzNTbVgzWGUxZ0EyTEpVVVJVLVlXeDQ0ZjdfSW9KakpaODYzWXZLUmNUek40ODQwQ3JBeFc0VnNUWHRoZExCdm5hSTlHWEJHN1EwVVZuTXFGXzNyZ2x5a3hoQll1bWRGOE9XOGhGTk80RkxSTmZtdi11Qk5OcnpKbHR3YlRpbzBOd2NzMWRPNnVQdDFmTHNpSnRiMXFDSDVB?oc=5",
-      "publicado_em": "2027-01-02T00:11:01Z"
-    },
-    {
-      "titulo": "Gastos em inteligência artificial farão cinco big techs superarem S&P 500",
-      "resumo": "",
-      "fonte": "cadernomercado.com.br",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZFZ4VHl6VFBPTktKN2s3emJEeGtybmdNWEVNXzVCcTl2OFh3NUQ0REFnTXpZREtVOFZtN25wZkliM1htRHNzSlR4T3VrWFBoZm03SUljXy0xNVBLbFAwMUpsOS1pS21uUVhJTVdRdHJ5ZUhvZjdiZjIwb2lVblFyS3ZFS05JbDNERkxyZmpwMjh2ZWZaRUtjZHVPSG9wVk5sNklMNDdocWhLN0libXdsdmtPcnNqaDRpaVdDS0ZMUEZkOVU?oc=5",
-      "publicado_em": "2027-01-02T00:10:32Z"
-    },
-    {
-      "titulo": "CDI rende 12,72% em 2026 e supera Ibovespa e poupança",
-      "resumo": "",
-      "fonte": "BNT - Boca no Trombone",
-      "tags": [
-        "SELIC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OVmkxMkJtNV9ycXJSUzk3STJNZDliZTBGbjFWeEJGVEJaT0F3TFFSSC15emE3MzNtMElaWEV1RkVPLXRJRTMzY3BPNjA0aTlzb1hNX1JFcElDaTVTYTVtQk05UHg2R0pVN2dnc04tbm1OS3F0WmhqVHlBZ19UMnc?oc=5",
-      "publicado_em": "2027-01-01T23:55:00Z"
-    },
-    {
-      "titulo": "Ibovespa teve alta média de 4,80% em janeiro no período",
-      "resumo": "",
-      "fonte": "SpaceMoney",
-      "tags": [
-        "MERCADO"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNS2FSUkp3YS0tbEt1TnhZMTlwT25CS3lwUVA4ZGIzSFpIQ2YzZGV4RnlKc0lfWnFhd3hXQXdCRlVhYlJ3enNJQklwRzdtX3Bfd2dMUWhiazh5X3Zueng3WEJoQXZDTG1SR3dhcnBmcmFqNlV5SXhvQ21tZHpzVmNnREROQQ?oc=5",
-      "publicado_em": "2027-01-01T23:42:00Z"
-    },
-    {
-      "titulo": "Projeto de lei de IA da China une segurança a contramedidas",
-      "resumo": "",
-      "fonte": "remio",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNalpOamxYSktZcXU3TFUzaDJyVUtGekhiYnZyeEhxUGJIeXR4V0tYU2plNHRkdmc2Zjl6NTJKZzRYS1ZUc2ZmcVlUTFlJZ0tVLXhHVkE2bU9EY2FFNUFKNzB4NjlPcW5RTEJSZGpIV0poNTZFTG4wN1FFZ2Vfenp1YWtzLUFQTzg?oc=5",
-      "publicado_em": "2027-01-01T23:17:09Z"
-    },
-    {
-      "titulo": "Segurança financeira na era da IA: Novos desafios para o sistema bancário.",
-      "resumo": "",
-      "fonte": "Vietnam.vn",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQY3JOaHo2Vm1ERWF0YnhpZVNVcHZpQmRmWHAyRTBOTkFLYUdTcXBMcDFoYjlZZTNKTTZqb1N3YTFPQ3I0cFJaaTVPejBHVERLWlZvZ3lyemhkQ1NNbmxvTHFWTXV0NXZ5QWhHQXdxbXpNQnl3RzRkVkl4OF9NZ040UzFsNjczdzZxNk14RTBrRzY2czF0c0tWdUdEcU5EaHQtRV9mOEhjUDRHYkJudFNV?oc=5",
-      "publicado_em": "2027-01-01T23:17:02Z"
-    },
-    {
-      "titulo": "Pulse Mais e Clear IT formam 80 jovens em inteligência artificial",
-      "resumo": "",
-      "fonte": "www.guairanews.com",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVEowOUpKSW8xaHExOG44YTF3Xy1SZjZVdnZ6NWZER2tFY1EzczdBdGt4YlVDaUZGSk4waWlFeWw4eUpHZmpmZkwxMmd6MFFGeVZoVU82S2Zpa3h0Y0VWbkZnTHM3dWpGclpidzVqbnBDNGJYSEpMeWZ4S2tyX2F5ZVZmaXV2YkJuVENzNVJGaWRTM2hHaUc4azBzMGs2aFRldm03TVlOaFo2UQ?oc=5",
-      "publicado_em": "2027-01-01T23:16:37Z"
-    },
-    {
-      "titulo": "Progic lança Superagente de IA para comunicação interna",
-      "resumo": "",
-      "fonte": "www.guairanews.com",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNV3dVeUx1MjVVNWNLWVpMd0JkZENaUTYzTHlBd0tuMmhDWUkzLUQ4WF8zMDduQ2lJdGJpeC1nVWJFam4xZGNiblZpQVlHNy13WEROX1ZUWWZVYnlZRDZZWk8zY1ppUHBITWdYbjNJcUN3QUZYSFBNX2cwSDdlOUlhbDc3bE1ZSTA?oc=5",
-      "publicado_em": "2027-01-01T23:06:19Z"
-    },
-    {
-      "titulo": "Como o Ibovespa costuma se comportar em janeiro? Confira o histórico",
-      "resumo": "",
-      "fonte": "BPMoney",
-      "tags": [
-        "MERCADO"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQS1RMdVRrTUx2TzN5VmN2UWU4clM0YkRtSGJ3dmVMVGpaMFJiZFZPci1RUjlBcVB2YzF4OEVlLWd3VXplMHhLZDhLTUdnY3d4cmpmdldWNUdTX0NEVVoxQmlySHBZblVlUHhPcW9XNXNEYnhCMGxmQ1JVY0NmNVpGcGhGZFRxM3JhZGsyaTIybjNLMGtER1BQZ1cybHB2UEJzTkE?oc=5",
-      "publicado_em": "2027-01-01T23:00:00Z"
-    },
-    {
-      "titulo": "Venda da CSN Cimentos depende de aprovações regulatórias e mantém a operação em aberto",
-      "resumo": "",
-      "fonte": "Crusoé",
-      "tags": [
-        "MERCADO"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1vSGhBb2FhZTZXcGJUeXhSb2dDemd0alEyNUR5TGdTTkZ5dlo0Ykt2Q2QwLTY4VEpYY0t0NEdFWGFTR21XcEdUdlJpQVNfcXNDY1ZPQzV5LUV2dXRscUVubmlfNjk3UFJONVRrSTV5RHo2YVNBZENvTA?oc=5",
-      "publicado_em": "2027-01-01T22:38:00Z"
-    },
-    {
-      "titulo": "Venda da CSN Cimentos depende de aprvações e o entrave que mantém a operacão de CSN Cimentos em aberto",
-      "resumo": "",
-      "fonte": "Crusoé",
-      "tags": [
-        "MERCADO"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1vSGhBb2FhZTZXcGJUeXhSb2dDemd0alEyNUR5TGdTTkZ5dlo0Ykt2Q2QwLTY4VEpYY0t0NEdFWGFTR21XcEdUdlJpQVNfcXNDY1ZPQzV5LUV2dXRscUVubmlfNjk3UFJONVRrSTV5RHo2YVNBZENvTA?oc=5",
-      "publicado_em": "2027-01-01T22:38:00Z"
     }
   ]
 }
