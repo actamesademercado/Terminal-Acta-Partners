@@ -1,6 +1,16 @@
 {
-  "atualizado_em": "2027-01-02T00:34:52Z",
+  "atualizado_em": "2027-01-02T01:45:41Z",
   "noticias": [
+    {
+      "titulo": "Só 3% dos economistas preveem queda de empregos pela IA em 2027",
+      "resumo": "",
+      "fonte": "TV Sim Brasil",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbllnT0RMVG9EcVJlakc4N3lVZF92ZlNNSS1OWG9MSTB6aXdleWJDN3hLY0RPSW9vdGhKazlkSndMU2JmajlyWE9nUnE3SWg3YmJsNlpnX1E5UjZlUVFVWWQ4Rm5rbkJ4VmxPck1ZTWRlVU5MNHRSS0lsVFhtNHZyYnNVMmRwQ1R5dW8wdTlRNENEdWpjNGI0MllpdjFQZUtHQWxTa0U1WGpwTVNXaXZPVmVUMUpFeG1yc1pGMlZn?oc=5",
+      "publicado_em": "2027-01-02T01:10:00Z"
+    },
     {
       "titulo": "EUA cobram pressa na troca de criptografia por avanço da inteligência artificial",
       "resumo": "",
@@ -30,6 +40,16 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNS2FSUkp3YS0tbEt1TnhZMTlwT25CS3lwUVA4ZGIzSFpIQ2YzZGV4RnlKc0lfWnFhd3hXQXdCRlVhYlJ3enNJQklwRzdtX3Bfd2dMUWhiazh5X3Zueng3WEJoQXZDTG1SR3dhcnBmcmFqNlV5SXhvQ21tZHpzVmNnREROQQ?oc=5",
       "publicado_em": "2027-01-01T23:42:00Z"
+    },
+    {
+      "titulo": "Segurança financeira na era da IA: Novos desafios para o sistema bancário.",
+      "resumo": "",
+      "fonte": "Vietnam.vn",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQY3JOaHo2Vm1ERWF0YnhpZVNVcHZpQmRmWHAyRTBOTkFLYUdTcXBMcDFoYjlZZTNKTTZqb1N3YTFPQ3I0cFJaaTVPejBHVERLWlZvZ3lyemhkQ1NNbmxvTHFWTXV0NXZ5QWhHQXdxbXpNQnl3RzRkVkl4OF9NZ040UzFsNjczdzZxNk14RTBrRzY2czF0c0tWdUdEcU5EaHQtRV9mOEhjUDRHYkJudFNV?oc=5",
+      "publicado_em": "2027-01-01T23:17:02Z"
     },
     {
       "titulo": "Pulse Mais e Clear IT formam 80 jovens em inteligência artificial",
@@ -393,6 +413,16 @@
       "publicado_em": "2027-01-01T16:26:52Z"
     },
     {
+      "titulo": "Novo assistente de IA para portal do Detran-MG supera metas em fase de testes",
+      "resumo": "",
+      "fonte": "Grupo Portal de Notícias",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNzFkc3Q2TVBsb0hPZEU3bXMwZnN6WGpwemZjeDBVWEZrUVpsQThoZDUwX2tYYkJ5NndFS0hIdHhmTDRFWjRON2k2SXVmbk5ZY0ZSOXRGUUQ0a0RldjdoaWNJd0Z1TmpUaVFlMVFmNDB4YVdHUHc3X0otU2pNN2w4Rzk4VVZsejJDOUZIUzdiUWRfSXJzdzRNUTVBdENpUGRpNG1VbmNWNmhaOUw3VHdZcjNJLWRrQQ?oc=5",
+      "publicado_em": "2027-01-01T16:25:46Z"
+    },
+    {
       "titulo": "China propõe lei para controlar riscos extremos da IA",
       "resumo": "",
       "fonte": "Olhar Digital",
@@ -430,16 +460,6 @@
         "SELIC"
       ],
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdGdySm5sZDdmN0NDSUVXY2FVeWo0RlFCeWN0dGVzUm1YZ3lPOWp5X2ZtN0w3REo2TUhtR1FCSWdqRHVuMFZHeHpCdmR4czVfejZGa0pnVVpMTWZuVC1rSExuZXFJbTc3ZDJPakk5RC00M1VDVHFFdHpGR3hYSGtqRUdUTkFmaTJFNkh5VFplcEkxRlJhajlYQVdpMjVKVTJ3UTFTYnR6OA?oc=5",
-      "publicado_em": "2027-01-01T16:00:00Z"
-    },
-    {
-      "titulo": "Novo assistente de IA para portal do Detran-MG supera metas em fase de testes",
-      "resumo": "",
-      "fonte": "Agência Minas",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObGRQVnRJMmdpQ25uN1N6VEpNa0Z4c3M5a21fZ0xNaERBWGFHb2lnRWkwbE5rbjhJb1RMNkFGZDBiaUV0QzF1dmthNUlWZmp1TEJzMl9qeTFPdlVOSnRYTU02NUU1bTdZX1Mtdk9XOXp3ZG9mX1lsY3lHdDZUUU9Bb3pxY1NmRElBN2g1Z1ZVU1RyY1lxTUc1YWF3UzRBWlo1Wk4zZXJMdl9ILWdYNF9OT0tQNUNqUDhOc25sXw?oc=5",
       "publicado_em": "2027-01-01T16:00:00Z"
     },
     {
@@ -481,26 +501,6 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWGhidTgtY1hQb1NLTDFidFBGM0RkekJOTjRxdjJqQjFuNHJnUUxYM0pQTXZ6MkdqRHpvcTUwZkNER0EyRHVraTNTUHVIYjhXOHVkaTNFSUttd245amVYNXlZTWZjWlB5UU9aQXJrcVBSeUhVU2NERUY3YVFnRjFkcTdEYS1vUzBwZFFOODVuWUVndzgybzE0N1ItajJQQWM?oc=5",
       "publicado_em": "2027-01-01T15:35:37Z"
-    },
-    {
-      "titulo": "Mude a perspectiva: vieses e decisões financeiras para 2027",
-      "resumo": "",
-      "fonte": "A Gazeta",
-      "tags": [
-        "SELIC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUWlUUUVpNWhIY04wOFp0OGMyRXhtY3hwWXg1bDBYVWhWV2dUZHlHX2IwQjd3YVB5SDY3VjJ1VGRWYUxIdzlJT2VKdTN1bW53aEJXSkpBT0o3bGZ3VG9iaXYwTUV2Sy1LaW9WVThJVUQzamFqaVNDVHFuV1ZFQnNwaHEyOWxtb25SV2x1RndoNnZTRGVzM0M1RVFrZGlZd2txd0tjS1E1THpvTDQ?oc=5",
-      "publicado_em": "2027-01-01T15:16:00Z"
-    },
-    {
-      "titulo": "Renda fixa, ações ou imóveis? Como investir o prêmio de R$ 1 bilhão da Mega da Virada",
-      "resumo": "",
-      "fonte": "Exame",
-      "tags": [
-        "SELIC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdHJpd3F3R3ZLRUhJZDhWcmJiTnlXUFhmbXhQYVNVaEFPdTdIVTdDOXhTbGVaSUhzOUFOU0VTZmhOMVZ4SFBUYVBUa2ZCLXY3QUluV3hyTGxnZXNjR1c2OGxwUHlFZUs4TGtScTFhaG1EWXYzQzc2VXAtNXZqOURUQzFreXdkUDVJbnEybTV5V1pPZlg3b2RxSEZVbFA2LTNVQmd5WUhIV1NlV2NGcjdJT1hyWUo1bTNRM2JuZERGbk9sQQ?oc=5",
-      "publicado_em": "2027-01-01T15:02:23Z"
     }
   ]
 }
