@@ -1,6 +1,56 @@
 {
-  "atualizado_em": "2027-01-02T18:25:25Z",
+  "atualizado_em": "2027-01-02T19:13:26Z",
   "noticias": [
+    {
+      "titulo": "Williamson estima avanço de 1.000 a 1 milhão de vezes na matemática da IA",
+      "resumo": "",
+      "fonte": "ativovirtual.com.br",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaGpvNnA2dllGYUdTb2daMlRmTU1MRXg5VXFzeDZsWWM2WXF0WGZOUXZ5UWhIbXdGaUx1bktib0RqWl9EOFFOOV9fYWJJY05XQ2lsTUszZGxUbTVRVTdvS3U3Snctd0x3S3p2TmlkOHBPMVRxWG9CYlNvak00VzhsMmxpeTl5X3hOaTBFYzF5cFNqdG5KTHMyUzFDZW1NWldfOGc1OE9BWE1USUZCeFd5YjNkUEx4SXRwTVJV?oc=5",
+      "publicado_em": "2027-01-02T19:02:29Z"
+    },
+    {
+      "titulo": "46% das empresas já usam IA, mas poucas incorporam tecnologia à rotina",
+      "resumo": "",
+      "fonte": "Confederação Nacional de Dirigentes Lojistas",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbTg0b1lsV0xUVU5POHhDbFdDcEZ6TUo4VlE5M1dtWnZCd2JERXU5UXYzN3lfRHk3UllYaGttMml6Rm5ENDdjdXhzT3UyREd2T19sVWVjVWJHZ2w2TmQ0V2ZRLWpVZmNqd0VxSmdGT0NNT0RpSGJVWEZJelZhWlVlMmNuX0NyMWE0ZlE1cV9HU1NvQ2ZtT1MwamllODljUVE?oc=5",
+      "publicado_em": "2027-01-02T18:49:42Z"
+    },
+    {
+      "titulo": "O ano de 2026 segundo os futuristas",
+      "resumo": "",
+      "fonte": "Fast Company Brasil",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrb19uR2ZDcVBnYlZ4bDczRjZnSDBYbWticGVSanZBeERDMzl3MHRHdjhXcDg3SnNWODJjSTZ2MkdJWkFqLVJiTVhTeWFGTmg4NnBwRjN1eUxVX3RQRVhQTGdYQXoyRTBza0EtTmhSQ1EtbXV3X21TOU82NElobU0?oc=5",
+      "publicado_em": "2027-01-02T18:41:41Z"
+    },
+    {
+      "titulo": "Brasil deve captar R$ 2 tri em tecnologia até 2029, diz Brasscom",
+      "resumo": "",
+      "fonte": "TV Sim Brasil",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNd0NTSVRWNXYzcjlkX0V2eTZQaDZXeTRNOXVHSXZxd0FETFhCaTl5U09VTHUtaUVLbkpUZVV3a2ZvUG1JT1JCVEd2VGJQMEhUbVhOeU1EYmg4cGxaWUhYMnZpTWJwaXFRQ3hmckRzNXMyekNqUEhrRU0wUlhiQ3l6OVduWTNvamFtZnByZlF0czIzYVNvTXZnU255SGNsMEVZZVZPbVZMVE81b0FxOGVtZWNqeVVhbk5Tb3c?oc=5",
+      "publicado_em": "2027-01-02T18:38:15Z"
+    },
+    {
+      "titulo": "Dívida federal chega a R$ 9,67 trilhões, com 95% da alta do ano vinda de juros",
+      "resumo": "",
+      "fonte": "O Cafezinho",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaXRoVEY1a3pVeDJTSVRLUXdlY2stVmI3UEc4VVN4RHZRTlZub0RwYndoSnRSTnp5eGMwSzZ4SE92RzlaRW16MUVyODY2cnhVOVJxeVI5ZWpnNzVBb0F4VzhLbFQ1cVJDa21lY1N0RzJmbEVKSVBxUC12TmRKRWpPcmJwYS0ybWJacXI0QnA5VUFPOE5IMkl3QWs4UFZ0Yi1CSWczYzBkTS1TTHFiVkpCTFZ5NNIBuAFBVV95cUxNZkFLdERIOHlOSGp5X2xzeHRtRGhZSDFNQjB3U2wyNkUyNWZabXA1T1V3Q2w1dFlESzVwS2xnTDEwZjdXR1NNcl9rbzBjNXota0J4QU9NSUVvSUZyNmdGazREZWU5UUtGcGZ4amhKYXdweWM3LVN1Tnd5UVU5Q2Jqc2Z3S3JFdzBvRjFvSEsxWDhETUZoakpEdzV6b2pCU3NlQXNLMi1IMWpYX1BnbXkxQ3E0c2ZWOVlk?oc=5",
+      "publicado_em": "2027-01-02T18:32:00Z"
+    },
     {
       "titulo": "Petróleo supera US$ 100 em mercado paralelo após ataques ao Irã",
       "resumo": "",
@@ -451,56 +501,6 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYXhCam5jVzJYa3ZYVTBqNjAwX2JPNEFwZERkbFczRTFFdWJUVjVoYlExbGdwc21LMmRneGN4Rk05ZTIzNEptaG1XZTZWYmpyMU5pZ1U2UG1DSGsyajBMdkdfTjdyY1YwaFE2SVdlcTZZa213VVlGbXhRSm1ab281Ui1TX05Td0tMQUJ4cHVKR3o0YjZHVUVv?oc=5",
       "publicado_em": "2027-01-02T11:19:00Z"
-    },
-    {
-      "titulo": "A inteligência artificial aperfeiçoa o discurso, mas não é capaz de sustentar a reputação",
-      "resumo": "",
-      "fonte": "IT Forum",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5EMjlqM0hCVF84T0VsM1dZZVpJSTlrOFZjR2tmMEJ1NlFSZm5JaUg1X3ZKM3FVSmtGZk4yWlh2Ry03Wk9JRGhDT1JsdVp3YWhaOF84U0F2RTFlSGF6b2ZKZ2hySFBBSHhhd1pRSmZjRXNxQdIBd0FVX3lxTE9zdlF1QWZaSi00MTdQNEl5aVdtcWszWU1DNnRYQjYzWWpuY0VDYTJuamR1T293Z0pLVjI4YTUwT21aQkViUFNWamNTUHZPRFBlR2ZxMjcyZEhHU2hKLTNRRlViNVFQWjFlOHFoMWcxSmNDTHNUMmhF?oc=5",
-      "publicado_em": "2027-01-02T11:09:12Z"
-    },
-    {
-      "titulo": "IFB oferece cursos de Libras, música e mercado financeiro em Ceilândia; inscrições até 15 de janeiro",
-      "resumo": "",
-      "fonte": "Site GLP4",
-      "tags": [
-        "MERCADO"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQczNRSVdkclg1SHJHZG0zVXlMMU1RVWdoS0Nsb0lxOGx6RnZVc0lkcWhNYlNZZFVDWnFMZF9FZTMyWUVQZ2NmRkdmb2RWMmIzNGZWbXp1eU5tMVVRdWZPSllpdDFGOUtKbWktbDRlSGpnRVNleFhIcldmTlNVakhTQWRRWUZ1YVNmeFdheE9XRmY0OEtocEpXMnZacWp5RWtBbEJjcFVrQTl6Z1BhdnNOblFxM1BDM2dGRGh2T204S1Q?oc=5",
-      "publicado_em": "2027-01-02T11:08:36Z"
-    },
-    {
-      "titulo": "Satya Nadella, CEO da Microsoft, sobre a IA: \"Às vezes me pego perguntando se algo de tudo isso fará realmente com que as pessoas vivam melhor\"",
-      "resumo": "",
-      "fonte": "Terra",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOTHhIeGxMajBFNllKNjZWeHJYd2JHVDh1U2RpdEFBSUppLXVBZnNMUGdhT29OSEkxR1dGZFhIZjRNREM0elp1RGFVRV9raGxlV0dTc2U0OTVsYVZXNnp6V0xzM0IxX2czbzVHSkI1OWl2VFpiWmQ5eUpGM1BrdHFFNzdyQnBUdm9TR2ZJRU9TOGFsM1JmOUs2Uzdrb2NWeEpfUzJQMG5kWHZBaFRrXzEwWnBlTnQzREhnYVlfWXNjaWxqejFUNzctQkNwQmxfdXhvc215aFdqWjcyODA3ZWFzSVBFeEptYTF4MWk0NmFiVVZXMkV2Y2RHRmJrVFMyT0NCY3pwUjdJa1B1THNGdGVIN3l3S0xoWUw3ZTlSODJYemJld0JMSFlxdnNaZE1wM1hsM2wwRkhnR1JuZw?oc=5",
-      "publicado_em": "2027-01-02T11:07:00Z"
-    },
-    {
-      "titulo": "LLaDA3.0-Air-Preview: modelo aberto de 124B do Ant Group",
-      "resumo": "",
-      "fonte": "iMasters",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOejZpWklfUDBYLU4xRjN6OEJ1cXFKMkpPZ2RUQWw4Sm1LOVlpajRwbl91ZnFKZzZ6NUdhLWFMU2xkY1R6VXJOTm9pU1VzUmJvTkU2eEw4S1VEMFQxdkZjY2x4NVQ0RWd2aGlfVGwzbDRYak03Q285R3VudHRsdG8wSHhNMFZDUWJJMnB6OE1JM0kwMGNfc05DakExVFljVFVNamNPRmR0ZGxJaWx6dzByV2wzbmtpQQ?oc=5",
-      "publicado_em": "2027-01-02T11:03:59Z"
-    },
-    {
-      "titulo": "Do ônibus à BMW blindada: como o polonês Jaroslaw Piasecki construiu um um negócio de mobilidade de luxo no Brasil",
-      "resumo": "",
-      "fonte": "Seu Dinheiro",
-      "tags": [
-        "MERCADO"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQR0hLaTFEMklZMXpWdnU1UXd2NlZGOU5ibGZ6cllkMG51NWtqMW9jMFRmYmhtQUkwbUdTbmp3UzlHcnA2NlZSNUJWcE5uT1RkRDMycmp2SW9vVWhiWWd0ZXh6NFd4ekFzSmNMSGR2UnpHWnV1UHFnODJQTmRLSUxWeVMybV9nX3JRMmZYU1hwekgwbG50aVJjd3JrMVRYY1RmNDdyTXhjN3B2LVppN0dPR1JmQXQwNWw3SlJ2a0d5bkwwS2JOcFpyd3Q2dFc1MEh1WjFfWjN1YkRGYWYyTDczbXh5SElWQXZQSzFkVjlFYVprQUZ4?oc=5",
-      "publicado_em": "2027-01-02T11:00:00Z"
     }
   ]
 }
