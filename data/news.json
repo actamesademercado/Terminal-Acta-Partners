@@ -1,6 +1,66 @@
 {
-  "atualizado_em": "2027-01-02T10:57:19Z",
+  "atualizado_em": "2027-01-02T11:24:47Z",
   "noticias": [
+    {
+      "titulo": "IFB oferece cursos de Libras, música e mercado financeiro em Ceilândia; inscrições até 15 de janeiro",
+      "resumo": "",
+      "fonte": "Site GLP4",
+      "tags": [
+        "MERCADO"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQczNRSVdkclg1SHJHZG0zVXlMMU1RVWdoS0Nsb0lxOGx6RnZVc0lkcWhNYlNZZFVDWnFMZF9FZTMyWUVQZ2NmRkdmb2RWMmIzNGZWbXp1eU5tMVVRdWZPSllpdDFGOUtKbWktbDRlSGpnRVNleFhIcldmTlNVakhTQWRRWUZ1YVNmeFdheE9XRmY0OEtocEpXMnZacWp5RWtBbEJjcFVrQTl6Z1BhdnNOblFxM1BDM2dGRGh2T204S1Q?oc=5",
+      "publicado_em": "2027-01-02T11:08:36Z"
+    },
+    {
+      "titulo": "Satya Nadella, CEO da Microsoft, sobre a IA: \"Às vezes me pego perguntando se algo de tudo isso fará realmente com que as pessoas vivam melhor\"",
+      "resumo": "",
+      "fonte": "Terra",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOTHhIeGxMajBFNllKNjZWeHJYd2JHVDh1U2RpdEFBSUppLXVBZnNMUGdhT29OSEkxR1dGZFhIZjRNREM0elp1RGFVRV9raGxlV0dTc2U0OTVsYVZXNnp6V0xzM0IxX2czbzVHSkI1OWl2VFpiWmQ5eUpGM1BrdHFFNzdyQnBUdm9TR2ZJRU9TOGFsM1JmOUs2Uzdrb2NWeEpfUzJQMG5kWHZBaFRrXzEwWnBlTnQzREhnYVlfWXNjaWxqejFUNzctQkNwQmxfdXhvc215aFdqWjcyODA3ZWFzSVBFeEptYTF4MWk0NmFiVVZXMkV2Y2RHRmJrVFMyT0NCY3pwUjdJa1B1THNGdGVIN3l3S0xoWUw3ZTlSODJYemJld0JMSFlxdnNaZE1wM1hsM2wwRkhnR1JuZw?oc=5",
+      "publicado_em": "2027-01-02T11:07:00Z"
+    },
+    {
+      "titulo": "LLaDA3.0-Air-Preview: modelo aberto de 124B do Ant Group",
+      "resumo": "",
+      "fonte": "iMasters",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOejZpWklfUDBYLU4xRjN6OEJ1cXFKMkpPZ2RUQWw4Sm1LOVlpajRwbl91ZnFKZzZ6NUdhLWFMU2xkY1R6VXJOTm9pU1VzUmJvTkU2eEw4S1VEMFQxdkZjY2x4NVQ0RWd2aGlfVGwzbDRYak03Q285R3VudHRsdG8wSHhNMFZDUWJJMnB6OE1JM0kwMGNfc05DakExVFljVFVNamNPRmR0ZGxJaWx6dzByV2wzbmtpQQ?oc=5",
+      "publicado_em": "2027-01-02T11:03:59Z"
+    },
+    {
+      "titulo": "Do ônibus à BMW blindada: como o polonês Jaroslaw Piasecki construiu um um negócio de mobilidade de luxo no Brasil",
+      "resumo": "",
+      "fonte": "Seu Dinheiro",
+      "tags": [
+        "MERCADO"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQR0hLaTFEMklZMXpWdnU1UXd2NlZGOU5ibGZ6cllkMG51NWtqMW9jMFRmYmhtQUkwbUdTbmp3UzlHcnA2NlZSNUJWcE5uT1RkRDMycmp2SW9vVWhiWWd0ZXh6NFd4ekFzSmNMSGR2UnpHWnV1UHFnODJQTmRLSUxWeVMybV9nX3JRMmZYU1hwekgwbG50aVJjd3JrMVRYY1RmNDdyTXhjN3B2LVppN0dPR1JmQXQwNWw3SlJ2a0d5bkwwS2JOcFpyd3Q2dFc1MEh1WjFfWjN1YkRGYWYyTDczbXh5SElWQXZQSzFkVjlFYVprQUZ4?oc=5",
+      "publicado_em": "2027-01-02T11:00:00Z"
+    },
+    {
+      "titulo": "Lula 4: quais são os principais desafios econômicos?",
+      "resumo": "",
+      "fonte": "BPMoney",
+      "tags": [
+        "MERCADO"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPN2NicTNDOC0zNVZleGl4SEdYeEFhNnJiUHN5Tm9XV1YyWG0xX3NxTTZ6R3E0NlU1X0EzaFpMYnpwMmNwYl9oUXMzbFhhZUdVWWxIcFlpQTRkLThQa0JtZThEMUJjejV4S21MZVpiSEVzc2xXN2l1TEtZUGpBc21vYTNhVS1RSFlIa1R3SkVTNDBDLTQ?oc=5",
+      "publicado_em": "2027-01-02T11:00:00Z"
+    },
+    {
+      "titulo": "Portugueses adotaram mais depressa IA do que as empresas",
+      "resumo": "",
+      "fonte": "Observador",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNU0JRdWhFZHlXZ0NVbUlndm9qTTlVcnd3b1g4OFJxTUdYYk9sZU45MDNraVNYeWZfYlllbW5MS05mRTdLMktXUXkzU3NUR1lhOFJBSmpyRUlBZnNYNHVIbE5UbEt3NGhPM18tTnotWV9iRUdhMGc5WGJiRWNZTnFqT0FFRjB3M2t6Z2ppQjdDTUd3Znow?oc=5",
+      "publicado_em": "2027-01-02T10:11:00Z"
+    },
     {
       "titulo": "Portugueses adotaram mais depresa IA do que as empresas",
       "resumo": "",
@@ -102,6 +162,16 @@
       "publicado_em": "2027-01-02T08:00:00Z"
     },
     {
+      "titulo": "IA: «Não podemos deixar apenas aos algoritmos e aos sistemas autónomos a tomada de decisão sobre os conflitos internacionais» – José Fontes",
+      "resumo": "",
+      "fonte": "Agencia Ecclesia",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTjZ6SGV1R2JyNS1HZW1wVU5mTGUtYnJJZjdHa3VuNS0zdFhrNGhnWWhETTltQzFYc3pvWkV0a3Vwb21jVFQxTVB2bnRqZmZISTZ3U1dRNlJGT25hWWdEcVJhbW1WWG1TdWlEdG5kUFhacnpVZTRqSmdWS01qQXNiNHJJLXA0cElFZUQ1cU9BRUx2ekZLMUE4SXNwN2J5ZjZCQmlCZEF1SDJXc0liR2t0S25Kc0VDc0ZxTVVvdmJpTGF0bjlfalR2enRqZGIwZV9HT25admNNT2RwcEdrbkxnOVVFMndaWWZ4enc4Z1RqQ09CMkdfNzBnbGxTRGw2TjQ?oc=5",
+      "publicado_em": "2027-01-02T07:00:00Z"
+    },
+    {
       "titulo": "Selic pode cair a 12% em 2027, mas governo precisa fazer ‘dever de casa’ no fiscal, vê Asset 1",
       "resumo": "",
       "fonte": "Estadão",
@@ -160,6 +230,16 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSTk2bm9QSTJoazdfRGxReDR5aElBNFZWTWZvNW5JZ3RmR3VsZkpjUGZHTUtiR2ZmcUhsbzBhLVFfNzFUcDJKcTVrUU5rN202S1Q1dXU0MjJmbGZYVXlqOVVmSWR4NFdKazA2ZERGQzY0TGQ4WGNtZkZmZ2ZUTXZjSENrVlVDT3NsNTJ5UEhBbHNBZkJmd3RWZS00UzQ3M09kekRXQjJPazF4R2FCTmVhNE1Ya3lRTDFkX1E3UE9JN1JzTmRD?oc=5",
       "publicado_em": "2027-01-02T04:23:44Z"
+    },
+    {
+      "titulo": "Tecnologia e inovação em Rio Preto em 2027: IA, investimentos e desenvolvimento",
+      "resumo": "",
+      "fonte": "Diário da Região",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVmt5RVN5VUV0bm1zaXJhc1FVWWkzTVJCLWlNenlGR1hseEpabGF4UFNVeXJVY0dmVEM1QkEyVlhoSEJ2eTRwZGJDTUowLWxfOUxMV0NoUF9YQXZYc0l0LXdEcVRYWFZJQnp3SGdqTldzaFNGTDF0dmF1OU5qUTBLVktQa3EzcTljWDJsZ0tYb1Q5OXoyem1lOVQ1bVQ0bHhiR01zMC00YU5La095dnNxRkticlRhTDFwWVk3YmZQazQ?oc=5",
+      "publicado_em": "2027-01-02T04:05:00Z"
     },
     {
       "titulo": "O futuro não vai esperar a gente se atualizar: IA, confiança e os desafios de 2027",
@@ -420,86 +500,6 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQc2pYN09XeVZxTHlmSUQtWllJYVdMNmlDcTdZVkY3U0xvNTRzT0pPMVBLYk5zSVQyRWRXWGVEbFdOWEE5dzRaZFYxN2hOV2NndmR2QnRhTV9IbmtUcGRSZW1RNXJ3cE1RRG9Ja1VVOFRUQmlMZlhyQjl5WU9qQVg5NE1ISnk2VDkzM3ZfMVBKMmxpRjR0eUdDamx2OGh4dDVDYnhrcDREVQ?oc=5",
       "publicado_em": "2027-01-01T20:36:25Z"
-    },
-    {
-      "titulo": "Ranking dos investimentos em 2026: poupança bate o Ibovespa e CDI lidera; veja a conta",
-      "resumo": "",
-      "fonte": "melhorinvestimento.net",
-      "tags": [
-        "SELIC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9kR25MUEQ1dElwRUNYem03c25hZ29OVFBJQlcxQXc1SlVXc3BxSmpNMUhndVppYzZOMEVHT0Y1UXhJUzhVODJlV01BNmJ6eUF4T0s3ZEpKdjlaekU3OG1rRERWQWxkT2JqX29EdkZNZExkMFFjbHEzRHNR?oc=5",
-      "publicado_em": "2027-01-01T20:04:47Z"
-    },
-    {
-      "titulo": "Falência pode zerar o capital de quem investe em ações",
-      "resumo": "",
-      "fonte": "SpaceMoney",
-      "tags": [
-        "MERCADO"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUTUxZWtpMWwyY0ZUT2VPRmQ1NGRmMElFY3I2VlpDSlNBSEZ1WHNPZFYyT0s3UHRxVWNVdTBEemljeDM3VE1FeEUtWl9EQ2poZm8xYlNiZDk0Z1NwUDc4d3NUMzFwamt2OHBVSWVRNU4yMUk3UGJBaDN6cElacTY4dkVZMkdRdmc?oc=5",
-      "publicado_em": "2027-01-01T19:42:00Z"
-    },
-    {
-      "titulo": "Leão XIV quer proibir armas que escolhem alvos sozinhas",
-      "resumo": "",
-      "fonte": "SpaceMoney",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZDJwNzUyMlRFc1J0R2NkWFpSenVjRzZ6ckdLY2Q0dFJxVU16bTBOMC1FZU5PSFVNMXhtN1FMM2J6SllKNXJTOWk1OHYtcF9ZRVE0R1dmdVdBSGFDZExydXhlcnZOY2EtRTFETWpBSVpTVWdDbUN1QkhGNmNyaTM5YVVn?oc=5",
-      "publicado_em": "2027-01-01T19:42:00Z"
-    },
-    {
-      "titulo": "Inteligência artificial: quais profissões serão mais afetadas em 2027?",
-      "resumo": "",
-      "fonte": "Gazeta do Paraná",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOckNmd194c3VxcWtVVTFfd0UxWU5teWVnRlFGcUtXMmcwM1NEbDNSQnZoTVRfRXdoQU8wbm41dUd3TWVsZTVjdnhUbFRfSndza1BxaVNhbm9MSzNyaFA2c05HMmxScUFYbjhFX053VDhvcEMtcXktVVVpT0xCaElGcXlPYXhoTUJhdHJIeXI3WG8takNldmc4MEpWXzBiakpfR1BnT0pLdFZRQQ?oc=5",
-      "publicado_em": "2027-01-01T19:30:00Z"
-    },
-    {
-      "titulo": "Profissões mais afetadas pela IA em 2027 no Paraná",
-      "resumo": "",
-      "fonte": "Gazeta do Paraná",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOckNmd194c3VxcWtVVTFfd0UxWU5teWVnRlFGcUtXMmcwM1NEbDNSQnZoTVRfRXdoQU8wbm41dUd3TWVsZTVjdnhUbFRfSndza1BxaVNhbm9MSzNyaFA2c05HMmxScUFYbjhFX053VDhvcEMtcXktVVVpT0xCaElGcXlPYXhoTUJhdHJIeXI3WG8takNldmc4MEpWXzBiakpfR1BnT0pLdFZRQQ?oc=5",
-      "publicado_em": "2027-01-01T19:30:00Z"
-    },
-    {
-      "titulo": "MadeiraMadeira estrutura infraestrutura de tecnologia para escalar IA e acelerar experimentação",
-      "resumo": "",
-      "fonte": "TI INSIDE Online",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSURlejN6ejdKZUMzMXV3Um9CdFNmTGpkcjJwMkJ1S3gzeFUyaHNxN3ZyRXg5NGNlQkZWMkJqOGpmVF9kSlB6b0NOQmFNWHRtYnhxMFJsUEZ2eEFDSVFTQXNJOGotY2ZOYlNIc3RjM1lZbENSaEZ1RlR2UngyZXFjZy1qaUVGei16NHRtMnRtZDNxbVQ0eE93dzRVWTVFOW5kYWo2U1puLXlVUnViazFUSHAwZjdnOUdrMm1VRHFoZDB0ZDNxY2ozMnZEcw?oc=5",
-      "publicado_em": "2027-01-01T19:20:29Z"
-    },
-    {
-      "titulo": "Exoesqueletos usam IA para ampliar a força do corpo humano",
-      "resumo": "",
-      "fonte": "Fast Company Brasil",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQTF1Uk0yNUVyY0hPQjVkUE9idFNWWHIyQmMyb0E5UFZqbTRTWWZ1azJaenNDZlNmSjNTazIwMUcwRkRCaG5Kem5HdmhON25XcF96Y0dacVJvdEFyc2doYk5hZ1NockpQazkzYkY3azJaVlJGY2dUbzhLWDBzN3ZHaktXdnNxRDdfQnVOeENydDVvQmRVdFYxd2lR?oc=5",
-      "publicado_em": "2027-01-01T19:19:52Z"
-    },
-    {
-      "titulo": "Quais tecnologias foram melhoradas no ano passado e quais ainda precisam de conserto em 2027?",
-      "resumo": "",
-      "fonte": "Estadão",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVzVQejlyV18wS2RPaG1sNTEwenR0RVdGSWlKNGVNWk9GbkZFei01SHY0T0NoY3hYMmFDMnRFdGU3ZHNodzZhekZTcExjeWlveWhHWmFROU1yNkJzOVVqZUpXWDRCQWdCMy1Ed2hRVXJ5QTdHakQyeWc1Y1pIb2I5RE1jaTJxSDZoX01fRlhmdmkwNXhSVHY3Tmh4VGYwQ1hNODZOTWEwRVN1ZmF1WFQ0c3M2a3RrekJBak5WME5RdngwZkRtTmQzcNIBzgFBVV95cUxOVzVoQnlMMWJRdkU2Z2FOdFNlN2NLNkY2c0FCWGVDQlZDUFZtLS1qS2pNc0xDei1uRjlLVVlEMWZMRjl5Qm1IWThYYTNiODhQVVd4NC1xQUFMc2hXeHNMMFE4dTJ5ckNubG11dFJkeE5JN3lwaDltSEUzc2Jtc2lkaExEczdZUkd6WHNWZGZiWDR2SG04M1VUUVVsUy02QldHSXRRallpYUtxOVRTdzQ3b3dyMVFsVmFuTFBmZmlWUEh0RmNDUy02Q0pUVGN4dw?oc=5",
-      "publicado_em": "2027-01-01T19:00:00Z"
     }
   ]
 }
