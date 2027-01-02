@@ -1,6 +1,46 @@
 {
-  "atualizado_em": "2027-01-02T14:03:33Z",
+  "atualizado_em": "2027-01-02T14:59:03Z",
   "noticias": [
+    {
+      "titulo": "OpenAI libera agentes de IA sem metas fixas e avança em 3 problemas",
+      "resumo": "",
+      "fonte": "www.ativovirtual.com.br",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWTl6ZkxfRlJIb0FVTi13MmVwSG5wZ09TYXROQ2FIUk4walhKQV9FNVVhUUwwV3N0MmtkM2daTVliZHZpVXJEUEdIT2FDTFBVQ3Uzcm5TbHA0UVh4Q2hYX1AyQVhuMGRsOFQ4SFladlM4aUdwaTdLUUU0Mnd6WWVucWxtQzBBMDNkVUQwYUtSbDYtMG1MbVR2eHJmVHB1SkdyRlRYOHFkZThZNDBydHpVeFBTYmI?oc=5",
+      "publicado_em": "2027-01-02T14:32:47Z"
+    },
+    {
+      "titulo": "Escalada militar no Oriente Médio faz mercado prever petróleo a US$ 100",
+      "resumo": "",
+      "fonte": "Plantão Brasil",
+      "tags": [
+        "MERCADO"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQm1VbEJsX3NfakVTVENQaExPVGxFWUlwM2FpakNvOGRFQnZWVmJnUXpsOEJselpDZDUxV0pzQlhlWkdlMjJHTjFCNWZ0SWR1TDY3Zm1Jem8yNDVNUXc5SFVLY2U3X3dOYmd4dWhZdjlOZ0UyeWRMM3AxcXRlaHRYWTRqcHV6R3R1TVhFZVhBWVg4d1F0N0tQcVFlbTdjVXh2aDA1STBOVkxhR1doZXJmcWhnQlJFbGs?oc=5",
+      "publicado_em": "2027-01-02T14:14:55Z"
+    },
+    {
+      "titulo": "Saiba as 7 Medidas Necessárias para Adotar Agentes de IA com Mais Segurança",
+      "resumo": "",
+      "fonte": "Forbes Brasil",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdGowemdUdldULTBzaklFN0xlVFpia2ZPY0NHV0owakpVVVdETDEyNlAtS1p1SDN6RlRMd2hMR2FOZG5Xd24wSzZjQ0N1M24tWi02NTZscUNmSmhGVFF0a0g3a0hESlZMbEFIUjF4anRuMmhrM2NJaXVzMUxWeXhaWWMxdGdUV2dzMmZPRjd6MEk0Ykc4cEI4UE83ZTRXN3BsbTdGSVBZSGRwY1NyWHV0UFlJbDFlYVU5OHc?oc=5",
+      "publicado_em": "2027-01-02T14:08:27Z"
+    },
+    {
+      "titulo": "Minha Casa, Minha Vida reduz juros, Receita esclarece boato sobre Pix e bancos retomam atendimento na segunda (4)",
+      "resumo": "",
+      "fonte": "MundoBA",
+      "tags": [
+        "MERCADO"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPU0FGSmpsVThYMnRaZzg4YUFKS3RveXVfQ0s2VUZ6T2tMUC1rdWFxZWxKSDBfZFRMU1oyR0VyOW8tVUJTck80VlpjNWhZZy1GN2Mwemdfb2JIUHNPSGFxbnp5NDlFYXVISTVwWkR5M3NDU3dlMXBYN05OeFJwM2hBeFJSS2JNRW1JUFhZNzRuMFpnYk1NZWtCSU41MHNfU1gxQzdwQlZDVXFMYnBPSDhFaXVEaW9GRDNuWXptSzRucU5wNFBDX1pVMXhyVXpfRTdWNm9kdkFFc0dSdw?oc=5",
+      "publicado_em": "2027-01-02T14:00:00Z"
+    },
     {
       "titulo": "Lula 4 e as bets do cassino financeiro, por Luís Nassif",
       "resumo": "",
@@ -372,6 +412,16 @@
       "publicado_em": "2027-01-02T08:45:00Z"
     },
     {
+      "titulo": "Marco Legal da IA preocupa empresários mineiros pelo risco de aumento dos custos operacionais",
+      "resumo": "",
+      "fonte": "Diário do Comércio",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUkFFLW92LTBVRU5Wd2xsNnNjTFloUTN1czBzelhwckNaQ0NVZFEzMDM2M2NZZ2pDNzFMdDFpUmMzUW5OUzFiT1BVZ0xfZlJDa181V3ZlVU8wT08xN1ItWmJsLVlfM284MzFZbW5mWVVTaUt4Uk9IRk41aG9qT0VZeDN2WDgxalJLaG1R?oc=5",
+      "publicado_em": "2027-01-02T08:01:00Z"
+    },
+    {
       "titulo": "Por que o Brasil deixou o topo dos maiores juros reais do mundo sem cortar a Selic?",
       "resumo": "",
       "fonte": "Terra",
@@ -450,56 +500,6 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSTk2bm9QSTJoazdfRGxReDR5aElBNFZWTWZvNW5JZ3RmR3VsZkpjUGZHTUtiR2ZmcUhsbzBhLVFfNzFUcDJKcTVrUU5rN202S1Q1dXU0MjJmbGZYVXlqOVVmSWR4NFdKazA2ZERGQzY0TGQ4WGNtZkZmZ2ZUTXZjSENrVlVDT3NsNTJ5UEhBbHNBZkJmd3RWZS00UzQ3M09kekRXQjJPazF4R2FCTmVhNE1Ya3lRTDFkX1E3UE9JN1JzTmRD?oc=5",
       "publicado_em": "2027-01-02T04:23:44Z"
-    },
-    {
-      "titulo": "Tecnologia e inovação em Rio Preto em 2027: IA, investimentos e desenvolvimento",
-      "resumo": "",
-      "fonte": "Diário da Região",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVmt5RVN5VUV0bm1zaXJhc1FVWWkzTVJCLWlNenlGR1hseEpabGF4UFNVeXJVY0dmVEM1QkEyVlhoSEJ2eTRwZGJDTUowLWxfOUxMV0NoUF9YQXZYc0l0LXdEcVRYWFZJQnp3SGdqTldzaFNGTDF0dmF1OU5qUTBLVktQa3EzcTljWDJsZ0tYb1Q5OXoyem1lOVQ1bVQ0bHhiR01zMC00YU5La095dnNxRkticlRhTDFwWVk3YmZQazQ?oc=5",
-      "publicado_em": "2027-01-02T04:05:00Z"
-    },
-    {
-      "titulo": "O futuro não vai esperar a gente se atualizar: IA, confiança e os desafios de 2027",
-      "resumo": "",
-      "fonte": "Diário da Região",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUnV6cmhmTGtONTRoWTlhWkJXRVlOVm1BaFA4ZlB2VzBfQ2lfaTFEVU11ajRyWGlGMUxMT194Z3h3YUZEdXFsTUJVbUZGT0pFVEcxZ1RGZjlPYlc1NC11WWQxZHNQd2p2SHJPbVdna3o5SkJGeE9kSEVoVW0tZkN3bWtmWTBqUW5kcWs3MGp0YXAteFVhVjVLM0wwYw?oc=5",
-      "publicado_em": "2027-01-02T04:05:00Z"
-    },
-    {
-      "titulo": "Chefe de inteligência artificial da Meta chamou humanos de “retardados” que serão substituídos",
-      "resumo": "",
-      "fonte": "Jornal O Sul",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRGtIZy1OM1NUaGVUamtlcGNoU05pazdPdTR2ZjIyUWFLWF8wQWtNb0MxdlVBUWgweUM4Sm5nSHE5VWpHNjkwTmJvUVgwS2l2cmpJM1FvOGt2V1JnTTQtSUpUTjkwaHNnWUhYUVdybnpIc2VzazZGU2pkRi1Ob1FUcUk1ZDFPX2dsWWdGaHlEX21CUWd6VlRnVWdrWDdDUVdESElIYlA3UldBRDFZZ2paTG5sSXpDMTlT0gG-AUFVX3lxTE9KSmV2N3BSYnJ1Y09JOHZScHA0NEhudVRoR3NySjU1eWhNcUpOOG52WkpHdmlXZlNJSVEteFd4Yi10WHE5RngtcDVIRVBSUEdqZjFjNzJtbFJDbVVjYW0tSnB2UkhoWlhBNm5NaTZwbFNWcnloV2dRMkpQR1pNODYyYlVJeTNsTG9tZGNBU3RZVjliaWR4bXU1eGFhZVFMVUtBYXpqYjYweXlrcUV0Z3lEdGJRZ0s5V2hpZTdFd2c?oc=5",
-      "publicado_em": "2027-01-02T03:54:21Z"
-    },
-    {
-      "titulo": "Notícias de janeiro de 2027 no mercado financeiro",
-      "resumo": "",
-      "fonte": "trademap.com.br",
-      "tags": [
-        "MERCADO"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1YUFlYLW9zbi1yTnVfZGZLcUZJRE1xV1RKQU96TEJObjVrNlR2SWJVenZGWXUxbGZRUXhTYjRldENkaFF2TlNVUDRka3gzUmtLQ1ZvZE9VNU1TODg4?oc=5",
-      "publicado_em": "2027-01-02T03:00:00Z"
-    },
-    {
-      "titulo": "Promover a pesquisa e conectar recursos para o desenvolvimento de IA autônoma.",
-      "resumo": "",
-      "fonte": "Vietnam.vn",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYmx3RS1udk5MUUp0elUxRTdpbFhlSXlUbEwxeDlNNWhFa2RFZUhnUk5DZzc5em1vTEliWFhSVFp4Wi14V0sxWFAxUUMzdENScU1jZi1QNmhjelA0aXJTWllkZzJxQjFFR0J2Nm5QaExIYWJCb3ZXSVRHVk5sN1d3UlItRmdKLUJybGdkRg?oc=5",
-      "publicado_em": "2027-01-02T02:35:14Z"
     }
   ]
 }
