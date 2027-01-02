@@ -1,6 +1,16 @@
 {
-  "atualizado_em": "2027-01-02T16:28:30Z",
+  "atualizado_em": "2027-01-02T17:02:04Z",
   "noticias": [
+    {
+      "titulo": "China propõe nova lei de IA que permite retaliar contra restrições impostas por outros países",
+      "resumo": "",
+      "fonte": "Hardware.com.br",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMzdYbnBvdTBYSW9jS1A1Q0wwZGUybms3SU5yR2NmVElXVTBhbDUzTV9BQnlvbHEyQmJWUDl5UTlZVF9lazhHLXZjMXRXQjNJZTREbkZjV1VoVzVsWHBZbFdMa3RHVV8tQVlyNGE0d09YbXM3NmpfY2lYOW1NWUNKMWFhQXg5NDVFYU40YVh4dkxiSE1nU0oyYlJtOEVhMjhfNEdXWk8taGRoOGM?oc=5",
+      "publicado_em": "2027-01-02T16:26:35Z"
+    },
     {
       "titulo": "CEO do Xbox acredita que se usada corretamente, IA pode trazer grandes jogos e hardware mais barato",
       "resumo": "",
@@ -40,7 +50,7 @@
         "IA"
       ],
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTmRreVRBT3dvRU9yVjc3bVlhY2UyZmF2OVJUX0gzeGJvVTVvUzJjWGFVLWlRWVJPUXdCUmRQZFJnemVERGV2OFRLUmF4bTR6TTFvclYxaVNnNmw4N254U1VCbGV4d2hsbGVfSHVDc3RpdkJheHByMUhydHltVndUZXVJTHZOVDRDdU5ISDRITWpuSW5QNGZCQlFBM2I1U0Vq?oc=5",
-      "publicado_em": "2027-01-02T15:55:36Z"
+      "publicado_em": "2027-01-02T15:55:42Z"
     },
     {
       "titulo": "EUA restringem acesso da China a chips de IA após escândalo envolvendo Nvidia",
@@ -51,6 +61,16 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWm9NRnRtU3JTcHAybUZ5am1ZU01VMzJYTndnWV9HQ3E1YnRhUVFBNGQ4WkJvTWdzWFNGRzBLVGloc0hnRHhpNDB3RWZ1dVo4WFF5VDJ3b0N5RnRCeDVOQ3NmQ1JqWWNBWERPeGdVTTJDTVRsTmFqUF8tV0JCR1NFQTFJYXpub2kyT1ItVW1qaTNUU1BCY2VrdVRITmNiT3Z2SHJIX21YTFBVaW8wT1NneUd1OXBtV0RqNE9JNWtsRGtVM01DOHJxZFVYNTM?oc=5",
       "publicado_em": "2027-01-02T15:53:19Z"
+    },
+    {
+      "titulo": "IA obriga a repensar as redes dos data centers em 2027",
+      "resumo": "",
+      "fonte": "IT Insight",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYVlodEJaanNRbHh0cjNqcmxaSnlWQkxvZlI1ZURHd3ZNVjBsRThaRlJBMjBjOUpHaW04RS1zZ2NMaTEtYkV4MkdGdFlVanpmekdzOXJWeXBWemRJLWVfZDRoMGplU2dWOUNSWUEwUTRRQTZFSXl3ZEp4b091Y1BhX185Sk42cVY2QXh4SWVpMUJvOE5ETDNnZFNtUU1KcHVUQmRaWGgwT1FpcnhkejlKOGJjdXQ?oc=5",
+      "publicado_em": "2027-01-02T15:31:08Z"
     },
     {
       "titulo": "Dezembro tem US$ 1,54 bilhão em saídas de ETFs de Bitcoin",
@@ -263,6 +283,16 @@
       "publicado_em": "2027-01-02T12:00:40Z"
     },
     {
+      "titulo": "95% das empresas brasileiras planejam adotar IA Agêntica, mas enfrentam desafios de Governança",
+      "resumo": "",
+      "fonte": "Inforchannel",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOV09kV1dCZXgySXAtNVBTU1VkZ2FLU3dtcHpOYkhrcnNBVGt2RXpaZmV0ZDUzRUxVZkc0NUJjM2dPc3hkR3NoTW84T2M2YjktWXk0UGRYNnhZUElQa3p5WnZHcHhpSzhFaUpHUF9qaEpUeVNHOXlkQkw0dklaVWdINGd4aUloZzB0eDVQa3FoaWUzMFpoa3V4Vk8wck1HM0o5MTd5bE1BeWZzMnlzeFJ1ZFZVeU1Rdi1UYXJXSF94bmRSSHVGY2FvYnVlSTI?oc=5",
+      "publicado_em": "2027-01-02T12:00:24Z"
+    },
+    {
       "titulo": "As gerações perdidas da IA",
       "resumo": "",
       "fonte": "Valor Econômico",
@@ -363,16 +393,6 @@
       "publicado_em": "2027-01-02T11:03:59Z"
     },
     {
-      "titulo": "Lula 4: quais são os principais desafios econômicos?",
-      "resumo": "",
-      "fonte": "BPMoney",
-      "tags": [
-        "MERCADO"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPN2NicTNDOC0zNVZleGl4SEdYeEFhNnJiUHN5Tm9XV1YyWG0xX3NxTTZ6R3E0NlU1X0EzaFpMYnpwMmNwYl9oUXMzbFhhZUdVWWxIcFlpQTRkLThQa0JtZThEMUJjejV4S21MZVpiSEVzc2xXN2l1TEtZUGpBc21vYTNhVS1RSFlIa1R3SkVTNDBDLTQ?oc=5",
-      "publicado_em": "2027-01-02T11:00:00Z"
-    },
-    {
       "titulo": "Do ônibus à BMW blindada: como o polonês Jaroslaw Piasecki construiu um um negócio de mobilidade de luxo no Brasil",
       "resumo": "",
       "fonte": "Seu Dinheiro",
@@ -380,6 +400,16 @@
         "MERCADO"
       ],
       "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQR0hLaTFEMklZMXpWdnU1UXd2NlZGOU5ibGZ6cllkMG51NWtqMW9jMFRmYmhtQUkwbUdTbmp3UzlHcnA2NlZSNUJWcE5uT1RkRDMycmp2SW9vVWhiWWd0ZXh6NFd4ekFzSmNMSGR2UnpHWnV1UHFnODJQTmRLSUxWeVMybV9nX3JRMmZYU1hwekgwbG50aVJjd3JrMVRYY1RmNDdyTXhjN3B2LVppN0dPR1JmQXQwNWw3SlJ2a0d5bkwwS2JOcFpyd3Q2dFc1MEh1WjFfWjN1YkRGYWYyTDczbXh5SElWQXZQSzFkVjlFYVprQUZ4?oc=5",
+      "publicado_em": "2027-01-02T11:00:00Z"
+    },
+    {
+      "titulo": "Lula 4: quais são os principais desafios econômicos?",
+      "resumo": "",
+      "fonte": "BPMoney",
+      "tags": [
+        "MERCADO"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPN2NicTNDOC0zNVZleGl4SEdYeEFhNnJiUHN5Tm9XV1YyWG0xX3NxTTZ6R3E0NlU1X0EzaFpMYnpwMmNwYl9oUXMzbFhhZUdVWWxIcFlpQTRkLThQa0JtZThEMUJjejV4S21MZVpiSEVzc2xXN2l1TEtZUGpBc21vYTNhVS1RSFlIa1R3SkVTNDBDLTQ?oc=5",
       "publicado_em": "2027-01-02T11:00:00Z"
     },
     {
@@ -471,36 +501,6 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRTNoRU5CYkxBUXFjZ1VURDFCSnVSSjNyT2pOdHBqWElEWEVBVDZFQ3dSYnpMVzlidEttbGFhR3htVU9FT2Exa2FRcVpjS2hlc3JRQTRiS2E1Nk51cFh5UzNnTnhLWnB4NENlSDdJRnRscm9RQnVBY1BhTEpBOGlEa1JvYVdlS3pVUzRmT3UtckszTk9ZbkJiYktySmhpSjFxRS1wQmhQdDZYaFk?oc=5",
       "publicado_em": "2027-01-02T09:02:13Z"
-    },
-    {
-      "titulo": "Desenvolvedores de serviços digitais propõem mudanças no Marco da IA para não travar inovação",
-      "resumo": "",
-      "fonte": "DComercio",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOLUJCU1hxS0NoNmtiVGFKQTI0VGpwcy0xaHA3OVZvR2E2SEp4WS1uajdFV0d4LXFoNjNlMEtJeG5RcDBkeTlQZnhPbHMtLU1LZDJzR1BZTkNscFRKaE1LUktoMzBha3lJT080NzNWUEZYTDdKZVd1MDJ6cnIxdFdjZTR0b0NDNXlyU2hUVTNVWDhUZFFaRVNDbjk0cnBwZEVlSHl0VG1ieXVRSE44QUNtc3pUekh0dThFd0RUQ1U5OEVXUU9USmYwampKY2xtdnp6?oc=5",
-      "publicado_em": "2027-01-02T09:00:00Z"
-    },
-    {
-      "titulo": "ONU e Fórum Económico Mundial coloca riscos da IA e falta de emprego entre as maiores ameaças da próxima década",
-      "resumo": "",
-      "fonte": "LUSA",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeG5lY0R4X0g2eVRPS0pqYWtnZFNDYmFUU01oOHgwVmpuMHBXTzVRMzJ1YXFEQi1RNzBPVmFkNldBdXloRktoenZJM3M0Q0lHNk5rYjdhWEYzT3BuMDJCdmU0eFpyVlZ6R1ViSFpDTlZnZEF3QWJuVnRrUXZkV3FFTFdTTjlhazQyOWc0c2ZjTW5sb0VoVnc4LWdnSGRYc1FOYk13MGdCZkJWY3pOWGNabkIzbGwzRkZ0MlBFdktWSDY2ZHpnam01a3ZVM1djM2VTdVU5amxYd00xcVJCM2J1WHNFY0lHd3gyZjBtVFBudXo?oc=5",
-      "publicado_em": "2027-01-02T09:00:00Z"
-    },
-    {
-      "titulo": "Órbi ICT lança laboratório de IA para ecossistema de inovação de BH",
-      "resumo": "",
-      "fonte": "Diário do Comércio",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeU9zcmhtOTlRSU5nVGozdlNiUVVqOE92YnJ5Z2lxOXVfT2tCNzBDclRIQXYyTnJMSVRLMWk0ZWxZZHF1VXlvTGdRNzFZWFdYbl9YQTRiREZIRTRiS1JmQVRsX2s0NE4yU3BBelRqRFZKWXJYbUItM2hCLVpWY1ZEenVLNjBtMmlNRmdFa0U2UQ?oc=5",
-      "publicado_em": "2027-01-02T08:45:00Z"
     }
   ]
 }
