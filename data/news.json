@@ -1,6 +1,36 @@
 {
-  "atualizado_em": "2027-01-02T11:24:47Z",
+  "atualizado_em": "2027-01-02T11:56:05Z",
   "noticias": [
+    {
+      "titulo": "Mercado espera inflação de 2,30% de dezembro de 2026 a fevereiro de 2027",
+      "resumo": "",
+      "fonte": "A Tribuna",
+      "tags": [
+        "MERCADO"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWVdpYkxrMklVRHJhcDlieDR0bGhYaHAwTWhia0g1N0Ixdjg5WFRldWtMSlYwR2FoZ2JSUUZmeDZxZFNDbURfRVRWNGwwZjhjc2pfZWV0c0VKaFIyeFpKTUxUbGU2WVZYTmVZUlpYc2dvcWR1ZVdXZTRlZHdKS1ZVTkNiVkRST1BtaFZWU2RGd2pVZW42dlpKRURtNE1yN19vSnluMUxnd014MVpsOUtyVjM4eTBMdG84bWY3Q0NkNEJlTm9BMnpEYlRPc2dxZVVx?oc=5",
+      "publicado_em": "2027-01-02T11:33:00Z"
+    },
+    {
+      "titulo": "Portugueses adotaram IA mais depressa do que as empresas se prepararam",
+      "resumo": "",
+      "fonte": "24 Notícias",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZnhJY1p0UjdneVRrVzFUcDdKOE1YUXZJb2pPcHNNdEhyUHQwaXVNb0pHN3pDaUtNREEwbklQZ3FhMHExRThwZWdjaUZqUnExOTZabkFtMDBuNW16aGNWS21BSHUwRjg3di13Vk9NSGItampFOU1zMDBjRy13WmUxYWwtc1VENWhKN3ZTdVIwNEp6UG5ORXRPVlF6dnEzaXhuM3YzS3lLc1hSVThid09XaHByY0xZeEt2N01oSTZ6MDVYZHgwZllWdmxjZ1lGY25ZY3FLWC1mbF9ZQzBQdzBqZ0VYc2VqZw?oc=5",
+      "publicado_em": "2027-01-02T11:29:43Z"
+    },
+    {
+      "titulo": "FIIs ou renda fixa em 2027: Selic a 12,75% define a função",
+      "resumo": "",
+      "fonte": "SpaceMoney",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYXhCam5jVzJYa3ZYVTBqNjAwX2JPNEFwZERkbFczRTFFdWJUVjVoYlExbGdwc21LMmRneGN4Rk05ZTIzNEptaG1XZTZWYmpyMU5pZ1U2UG1DSGsyajBMdkdfTjdyY1YwaFE2SVdlcTZZa213VVlGbXhRSm1ab281Ui1TX05Td0tMQUJ4cHVKR3o0YjZHVUVv?oc=5",
+      "publicado_em": "2027-01-02T11:19:00Z"
+    },
     {
       "titulo": "IFB oferece cursos de Libras, música e mercado financeiro em Ceilândia; inscrições até 15 de janeiro",
       "resumo": "",
@@ -52,14 +82,24 @@
       "publicado_em": "2027-01-02T11:00:00Z"
     },
     {
-      "titulo": "Portugueses adotaram mais depressa IA do que as empresas",
+      "titulo": "Fiz um app com IA. Como colocá-lo no ar?",
       "resumo": "",
-      "fonte": "Observador",
+      "fonte": "Canaltech",
       "tags": [
         "IA"
       ],
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNU0JRdWhFZHlXZ0NVbUlndm9qTTlVcnd3b1g4OFJxTUdYYk9sZU45MDNraVNYeWZfYlllbW5MS05mRTdLMktXUXkzU3NUR1lhOFJBSmpyRUlBZnNYNHVIbE5UbEt3NGhPM18tTnotWV9iRUdhMGc5WGJiRWNZTnFqT0FFRjB3M2t6Z2ppQjdDTUd3Znow?oc=5",
-      "publicado_em": "2027-01-02T10:11:00Z"
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBkNlZuMkFaWndGRFY3cnN4djRYZ1VGSDRacEQ1cHdHOXZjS2ZFTTcxakU2ajhLdGpEWFpEU1A3WVB1QnVNZGN2SVVPdXFPdHVwc2lJU1BFcXpYUXpNel9CakRQZ01NX0JjbFRiUVhuVEtFUC1jNnlMUg?oc=5",
+      "publicado_em": "2027-01-02T11:00:00Z"
+    },
+    {
+      "titulo": "Portugueses adotaram mais depressa IA do que as empresas",
+      "resumo": "",
+      "fonte": "CNN Portugal",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYUlpekltc0lIeDdZNFUxZkxJWE5JSF9QU2Z5ZXp1VkpRcWdmZzRTMXZMNnU1aDBhcU1PejR0cVBmaVVNbmh2c2FDT2luOEZlWG1oU0pfQUlTdEJmU2RmbGUyTFlDNEFRRW1seldSSWwzT3kteW1fcENLblMtVHJOa0ZCYjFwQzZ3RTNhUWowTDI5ODk1aTdGMDFQY0R4bzZROERmVmFMS1VndnZRZ0RQMUZpeDVraHRZaWxJUmRnLWY1UmdJTWpzQks2QVZpRmcwaDd1SndnaGU5ODFVb1p4T3Q4c2s5YVpZMUMw?oc=5",
+      "publicado_em": "2027-01-02T10:18:21Z"
     },
     {
       "titulo": "Portugueses adotaram mais depresa IA do que as empresas",
@@ -460,46 +500,6 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaFNacFJpRTBmb3hwSkV3elRtQWFrM29hUjRkb2J1a01TRzJTVGlEX3ZwUDlJVWVvbEg4T1hsOTZ4ZUF6VkVoNlYtN01aQ19GTjFhTWlBQnNWQjNGeGlqZnBoSGVkZjRwUWIzVXNBTmNyN3lGUWhhY1Zla0cxVmJheWR5amRHNzVyVGhaeGZpLXNPejdWdUxlVW5xQUtvSU5jbFRPcUhDMUZjY2Z5N1pKLTUyRkVCMWlNZHRUME0wYThhVTA?oc=5",
       "publicado_em": "2027-01-01T21:35:09Z"
-    },
-    {
-      "titulo": "IA generativa no mundo jurídico: breve reflexão sobre uso inteligente da tecnologia",
-      "resumo": "",
-      "fonte": "Estadão",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOcnYwVlZJbkw2bkhmXzlNNlp0cnZaZy02WVM3NzlXOVA5ek1yVmI4QzRXdXUxQWxZR282dmNYSEdfaUlndXNCQy1UelE3NEduRmtxeTFBbE1yZ082MHc0eVRWN0N1dmt5clZ4dXhpbndUR0NvNExZUTRKVzNZNkRPMGtjY21EdUpiT3dkUnQ0ZmNTN3U3cmUya1psQVk1QzZtSjVCcDREWUdXT2E4MG16RlYweVl4Wk5wakY2NGx0YnhtQXBuZWdjYTlSWngxVnJ1SHM2V3VBd3VZcUgyQnR0a3Utbw?oc=5",
-      "publicado_em": "2027-01-01T21:23:15Z"
-    },
-    {
-      "titulo": "Inteligência artificial transforma as vendas",
-      "resumo": "",
-      "fonte": "Band",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHVDamhtWmduMEd6b0x0d2hFWHg2d1dIeW5tdWEyWEFlb3JuVVpadENKczh5MDMwSi1EYjRoU1M4TUhDWm1YX0dmM2hucDNFMUFkS0ZUd1NhckZFTi1lZEd6MjRoWUd6OGI2RlRPUHJ2cFJMOXUxMmdYODh2WjdCM2hZTjc2d2xLNHdjM1lyOXdWckk?oc=5",
-      "publicado_em": "2027-01-01T20:55:29Z"
-    },
-    {
-      "titulo": "IA e tecnologia impulsionam mercado de trabalho e devem criar 217 milhões de novas vagas até 2032",
-      "resumo": "",
-      "fonte": "Portal Lago Sul",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPX2prSVpFb0tGZEpVdXVNZ3UtTjNPTml2NnpLd0RUUU43WFpsVG03ZTg5WkJ1NFJhUTlZdkFBeGFPa0szM0IzYlVhNVRrNGVIM2lRaVJ4dnJnVlU3U1ZIajhGN2FDZjJ0VEpiMFNlNjJhOUIwRFdpdVA3RUo5ZVRFSy1nU09Pc01xTDRtSnNLRkVXNGpjMW9Gc082Q0htbjdnS1RzMm9tMFB4QlVjNy1jc25HZUNnSjUwRU0tSGhR?oc=5",
-      "publicado_em": "2027-01-01T20:47:53Z"
-    },
-    {
-      "titulo": "Jovens de 18 a 24 anos são principais vítimas de golpes com IA",
-      "resumo": "",
-      "fonte": "Portal do Marcos Santos",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQc2pYN09XeVZxTHlmSUQtWllJYVdMNmlDcTdZVkY3U0xvNTRzT0pPMVBLYk5zSVQyRWRXWGVEbFdOWEE5dzRaZFYxN2hOV2NndmR2QnRhTV9IbmtUcGRSZW1RNXJ3cE1RRG9Ja1VVOFRUQmlMZlhyQjl5WU9qQVg5NE1ISnk2VDkzM3ZfMVBKMmxpRjR0eUdDamx2OGh4dDVDYnhrcDREVQ?oc=5",
-      "publicado_em": "2027-01-01T20:36:25Z"
     }
   ]
 }
