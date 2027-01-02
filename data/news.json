@@ -1,6 +1,36 @@
 {
-  "atualizado_em": "2027-01-02T04:35:48Z",
+  "atualizado_em": "2027-01-02T05:30:12Z",
   "noticias": [
+    {
+      "titulo": "Mercado financeiro prevê juros altos e inflação persistente no Brasil em 2027",
+      "resumo": "",
+      "fonte": "redeutv.com.br",
+      "tags": [
+        "MERCADO"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY0FFaWZHYVdLYXotY2ZpR20tMmppUTZ0Q3VfQ3JiNWVyZ0R1ZTl1bW9NU1ZlZ3duc2NrU0tmSnhkemRPRFl1TEI0bW50TWxSTjhfVjNRV1NTdVhvX2R0VmJWNTUxYW9ING5zQWVCR2xLSGJkUFVkOUp5LWVJbW04by02clNfVXF0eHBUZXp0TlVicDR4cm9SMkd2STJzWDVkWlE?oc=5",
+      "publicado_em": "2027-01-02T04:50:00Z"
+    },
+    {
+      "titulo": "Expectativas economia brasileira 2027: Juros, inflação e PIB",
+      "resumo": "",
+      "fonte": "Gazeta do Povo",
+      "tags": [
+        "MERCADO"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWnFiOFRaQU1HSUo4VGZCeEtyT3ljaEw4elQ5THdXbHItUS15aC1zZFROSzNTRklMRXpST0Q4Qk9xdDdHc0pMY2tSdnZtb21VUDNldEgtZHFDa2tSMXBLLUVoQkdrOXc3SDVtckw2WV9hMWdVVW1UNmxwQ0dsUkk2Y055dTFmTXI3b1BjanpoMENNeWdDMzhMTUV1cG1ZQ0N5czNGR2RIeFo4WXozRml0ZW0xdmtBRUplQnJB?oc=5",
+      "publicado_em": "2027-01-02T04:37:00Z"
+    },
+    {
+      "titulo": "Grok 5 da SpaceX Super Intelligence estreia em beta com foco em engenharia e sem travas para IA",
+      "resumo": "",
+      "fonte": "Brasil Inovador",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSTk2bm9QSTJoazdfRGxReDR5aElBNFZWTWZvNW5JZ3RmR3VsZkpjUGZHTUtiR2ZmcUhsbzBhLVFfNzFUcDJKcTVrUU5rN202S1Q1dXU0MjJmbGZYVXlqOVVmSWR4NFdKazA2ZERGQzY0TGQ4WGNtZkZmZ2ZUTXZjSENrVlVDT3NsNTJ5UEhBbHNBZkJmd3RWZS00UzQ3M09kekRXQjJPazF4R2FCTmVhNE1Ya3lRTDFkX1E3UE9JN1JzTmRD?oc=5",
+      "publicado_em": "2027-01-02T04:23:44Z"
+    },
     {
       "titulo": "O futuro não vai esperar a gente se atualizar: IA, confiança e os desafios de 2027",
       "resumo": "",
@@ -471,36 +501,6 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNzFkc3Q2TVBsb0hPZEU3bXMwZnN6WGpwemZjeDBVWEZrUVpsQThoZDUwX2tYYkJ5NndFS0hIdHhmTDRFWjRON2k2SXVmbk5ZY0ZSOXRGUUQ0a0RldjdoaWNJd0Z1TmpUaVFlMVFmNDB4YVdHUHc3X0otU2pNN2w4Rzk4VVZsejJDOUZIUzdiUWRfSXJzdzRNUTVBdENpUGRpNG1VbmNWNmhaOUw3VHdZcjNJLWRrQQ?oc=5",
       "publicado_em": "2027-01-01T16:25:46Z"
-    },
-    {
-      "titulo": "China propõe lei para controlar riscos extremos da IA",
-      "resumo": "",
-      "fonte": "Olhar Digital",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMWZJd09IamJVTGRnN3ZmVy1WSkJGN0ZBXzdGeXAxM1ZjMEl4UU5ReEhDc3ROSXIweDBPQUIxQURGcWRCMVJrX2Iyb2llZzJ4MnVZcnUzTzhqUWxqeE9LcEt2bS1CSUlQRV9MN0o1cWRCZGxLanZrYWlUYXNmc3VvWmtTNkRuWEJyQ0FiSmFDejFPNnQ3TXRxMXl5QjhnaF9HVnVsREVBRGFJaHZCaF9OR2I5TWhEcXMz?oc=5",
-      "publicado_em": "2027-01-01T16:23:00Z"
-    },
-    {
-      "titulo": "Nova IA do Detran-MG supera metas e facilita busca por serviços",
-      "resumo": "",
-      "fonte": "MRNews",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZTB2dXhYVW16cnJuSzhuUXY0N3VPdk1CRTJvamJTbTBuMUVWMkI4TzhxdU8tSm5GbEdvNXFiXzdhR3lmMURZN3UwcDc0aHpoSXZ3VHE1aExNM2h3bDh3ZnA3SlVsQkg3dnhTeE9ZWWpQTXhXeXd5bDVNUVdIZ25odXUyX3FzZU9KdzE3MlY4b05nSzI1N1cwbGdYSVZHTjZIdDdKNHVGdF8xTXc?oc=5",
-      "publicado_em": "2027-01-01T16:09:09Z"
-    },
-    {
-      "titulo": "Ataques cibernéticos devem ficar mais sofisticados com avanço da IA",
-      "resumo": "",
-      "fonte": "Fast Company Brasil",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQY3JZSVI1aXd1U0wteThhbGQyN2VZSUpUemhKcDR6cFJWbS1FQTk0T1ZrMDkyTk5fbGhjT1dpdGRyRTVoR0FiNDNkX1BpQkVqSTZPRE96QWRiTVBCbVVmWVdlT2RWU2VkdVltWWFFd0JvdjJZdF9jVnNzeFY3N2U4RGswUjlyZ0tlVU5sYmRncVhzcml0WUhLa2Q4eTNubmdqR19Idkpn?oc=5",
-      "publicado_em": "2027-01-01T16:04:52Z"
     }
   ]
 }
