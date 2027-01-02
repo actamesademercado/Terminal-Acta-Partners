@@ -1,6 +1,37 @@
 {
-  "atualizado_em": "2027-01-02T15:58:14Z",
+  "atualizado_em": "2027-01-02T16:28:30Z",
   "noticias": [
+    {
+      "titulo": "CEO do Xbox acredita que se usada corretamente, IA pode trazer grandes jogos e hardware mais barato",
+      "resumo": "",
+      "fonte": "Hardware.com.br",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPS3MtbmFyeWRPbU5zTzhyMFlKVVRvLVpIZk1mUTlDdjh2Ny1qNm9IdUJWS1BicEt2WW9KU2laTWhRdVZiWnlQSjdOTVNkZ2RQb2ZOb29XS3RBUmNlUEJxajFSelI4QkVkQ3JEdkViQTlRU0JSWlZPRWdPV19Mb0J4Z0FxNkJYN3JSZ0VWTWNUb0YycWN3Mm1sMFZZNDJwZw?oc=5",
+      "publicado_em": "2027-01-02T16:04:56Z"
+    },
+    {
+      "titulo": "Por que o Brasil tem juros tão altos? Entenda os motivos",
+      "resumo": "",
+      "fonte": "BPMoney",
+      "tags": [
+        "MERCADO",
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPa2l4bnlpQ1JIZFQ3eU9YUVlSa3BiZWthaTg4SVNPbEpmYUVrY1l6WHJmZkhWRW9GLTZhbjR3VVNaY0x3aTJmWXVaUG5pYzdqdmJRdVNseF9Gc2lac0YxajNfSlViSE5CQjIxMW5Id0ctZzU2aXMyX3pSbzNoeWdFaWhtamFEZw?oc=5",
+      "publicado_em": "2027-01-02T16:00:00Z"
+    },
+    {
+      "titulo": "Gigante nordestina planeja expansão em meio à queda da receita externa",
+      "resumo": "",
+      "fonte": "Economic News Brasil",
+      "tags": [
+        "MERCADO"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBuUnVEVHVHQW4zd3l5cjhnRFFESUw3RktuQm82MXIybjdzcXl0UkVZZ0R6VkhTQUFpYi1Hb0VMNFNGNTdhbU5ydEYxaHBHdmhUMEZoZW5tTk1NNnZCWjM5Y0lSdzJ2WkVhdzdzTWMtRnNqdEFVQ2c?oc=5",
+      "publicado_em": "2027-01-02T16:00:00Z"
+    },
     {
       "titulo": "A riqueza gerada pela IA pode financiar uma nova filantropia",
       "resumo": "",
@@ -10,6 +41,26 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTmRreVRBT3dvRU9yVjc3bVlhY2UyZmF2OVJUX0gzeGJvVTVvUzJjWGFVLWlRWVJPUXdCUmRQZFJnemVERGV2OFRLUmF4bTR6TTFvclYxaVNnNmw4N254U1VCbGV4d2hsbGVfSHVDc3RpdkJheHByMUhydHltVndUZXVJTHZOVDRDdU5ISDRITWpuSW5QNGZCQlFBM2I1U0Vq?oc=5",
       "publicado_em": "2027-01-02T15:55:36Z"
+    },
+    {
+      "titulo": "EUA restringem acesso da China a chips de IA após escândalo envolvendo Nvidia",
+      "resumo": "",
+      "fonte": "R7",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWm9NRnRtU3JTcHAybUZ5am1ZU01VMzJYTndnWV9HQ3E1YnRhUVFBNGQ4WkJvTWdzWFNGRzBLVGloc0hnRHhpNDB3RWZ1dVo4WFF5VDJ3b0N5RnRCeDVOQ3NmQ1JqWWNBWERPeGdVTTJDTVRsTmFqUF8tV0JCR1NFQTFJYXpub2kyT1ItVW1qaTNUU1BCY2VrdVRITmNiT3Z2SHJIX21YTFBVaW8wT1NneUd1OXBtV0RqNE9JNWtsRGtVM01DOHJxZFVYNTM?oc=5",
+      "publicado_em": "2027-01-02T15:53:19Z"
+    },
+    {
+      "titulo": "Dezembro tem US$ 1,54 bilhão em saídas de ETFs de Bitcoin",
+      "resumo": "",
+      "fonte": "SpaceMoney",
+      "tags": [
+        "MERCADO"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUlR5MlRUMHYzSDI4aUZpdjRrX245SXRKWlFLRWRHbEEyYkhNYXB5NVB4S2pSWFg5dFc5SFNoVXRsdDFWWVEweng0NTlWX2haYW45WF9TYlJyMXZqNXhybTc0QXNHVnlONUZOWU5KVDlxaTBKZDdIUEpjWEs0ejNNY2IwWFY?oc=5",
+      "publicado_em": "2027-01-02T14:37:00Z"
     },
     {
       "titulo": "OpenAI libera agentes de IA sem metas fixas e avança em 3 problemas",
@@ -222,6 +273,16 @@
       "publicado_em": "2027-01-02T12:00:00Z"
     },
     {
+      "titulo": "Transações de varejo baseadas em dados criam a base para um centro financeiro internacional.",
+      "resumo": "",
+      "fonte": "Vietnam.vn",
+      "tags": [
+        "MERCADO"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPT0FlNkFVYkZ5dHNBV2JJVjI3enJoN3dzWWFNRmRmSWVUQXl3Z3BaYkxSSFJPR3Y1RkRDMnFfdnpKbWRXSlItd0xhVUZOTC14LVZnYmZsOTYzcTRfX19JUWdNUFgzVG1IWWI3QzR4UmQ5TVg4bkNHNkRnQmtPV0trTXMtY2VrcDJFc2dMZDlZMkVianAxNXM3TFlpc0xKc0ZlR2hvTEo0OS0yOTV0c2c?oc=5",
+      "publicado_em": "2027-01-02T11:51:40Z"
+    },
+    {
       "titulo": "Mercado espera inflação de 2,30% de dezembro de 2026 a fevereiro de 2027",
       "resumo": "",
       "fonte": "A Tribuna",
@@ -302,16 +363,6 @@
       "publicado_em": "2027-01-02T11:03:59Z"
     },
     {
-      "titulo": "Do ônibus à BMW blindada: como o polonês Jaroslaw Piasecki construiu um um negócio de mobilidade de luxo no Brasil",
-      "resumo": "",
-      "fonte": "Seu Dinheiro",
-      "tags": [
-        "MERCADO"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQR0hLaTFEMklZMXpWdnU1UXd2NlZGOU5ibGZ6cllkMG51NWtqMW9jMFRmYmhtQUkwbUdTbmp3UzlHcnA2NlZSNUJWcE5uT1RkRDMycmp2SW9vVWhiWWd0ZXh6NFd4ekFzSmNMSGR2UnpHWnV1UHFnODJQTmRLSUxWeVMybV9nX3JRMmZYU1hwekgwbG50aVJjd3JrMVRYY1RmNDdyTXhjN3B2LVppN0dPR1JmQXQwNWw3SlJ2a0d5bkwwS2JOcFpyd3Q2dFc1MEh1WjFfWjN1YkRGYWYyTDczbXh5SElWQXZQSzFkVjlFYVprQUZ4?oc=5",
-      "publicado_em": "2027-01-02T11:00:00Z"
-    },
-    {
       "titulo": "Lula 4: quais são os principais desafios econômicos?",
       "resumo": "",
       "fonte": "BPMoney",
@@ -319,6 +370,16 @@
         "MERCADO"
       ],
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPN2NicTNDOC0zNVZleGl4SEdYeEFhNnJiUHN5Tm9XV1YyWG0xX3NxTTZ6R3E0NlU1X0EzaFpMYnpwMmNwYl9oUXMzbFhhZUdVWWxIcFlpQTRkLThQa0JtZThEMUJjejV4S21MZVpiSEVzc2xXN2l1TEtZUGpBc21vYTNhVS1RSFlIa1R3SkVTNDBDLTQ?oc=5",
+      "publicado_em": "2027-01-02T11:00:00Z"
+    },
+    {
+      "titulo": "Do ônibus à BMW blindada: como o polonês Jaroslaw Piasecki construiu um um negócio de mobilidade de luxo no Brasil",
+      "resumo": "",
+      "fonte": "Seu Dinheiro",
+      "tags": [
+        "MERCADO"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQR0hLaTFEMklZMXpWdnU1UXd2NlZGOU5ibGZ6cllkMG51NWtqMW9jMFRmYmhtQUkwbUdTbmp3UzlHcnA2NlZSNUJWcE5uT1RkRDMycmp2SW9vVWhiWWd0ZXh6NFd4ekFzSmNMSGR2UnpHWnV1UHFnODJQTmRLSUxWeVMybV9nX3JRMmZYU1hwekgwbG50aVJjd3JrMVRYY1RmNDdyTXhjN3B2LVppN0dPR1JmQXQwNWw3SlJ2a0d5bkwwS2JOcFpyd3Q2dFc1MEh1WjFfWjN1YkRGYWYyTDczbXh5SElWQXZQSzFkVjlFYVprQUZ4?oc=5",
       "publicado_em": "2027-01-02T11:00:00Z"
     },
     {
@@ -440,66 +501,6 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeU9zcmhtOTlRSU5nVGozdlNiUVVqOE92YnJ5Z2lxOXVfT2tCNzBDclRIQXYyTnJMSVRLMWk0ZWxZZHF1VXlvTGdRNzFZWFdYbl9YQTRiREZIRTRiS1JmQVRsX2s0NE4yU3BBelRqRFZKWXJYbUItM2hCLVpWY1ZEenVLNjBtMmlNRmdFa0U2UQ?oc=5",
       "publicado_em": "2027-01-02T08:45:00Z"
-    },
-    {
-      "titulo": "Marco Legal da IA preocupa empresários mineiros pelo risco de aumento dos custos operacionais",
-      "resumo": "",
-      "fonte": "Diário do Comércio",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUkFFLW92LTBVRU5Wd2xsNnNjTFloUTN1czBzelhwckNaQ0NVZFEzMDM2M2NZZ2pDNzFMdDFpUmMzUW5OUzFiT1BVZ0xfZlJDa181V3ZlVU8wT08xN1ItWmJsLVlfM284MzFZbW5mWVVTaUt4Uk9IRk41aG9qT0VZeDN2WDgxalJLaG1R?oc=5",
-      "publicado_em": "2027-01-02T08:01:00Z"
-    },
-    {
-      "titulo": "Por que o Brasil deixou o topo dos maiores juros reais do mundo sem cortar a Selic?",
-      "resumo": "",
-      "fonte": "Terra",
-      "tags": [
-        "SELIC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPbHZCaDdSTFROdGxuNmIwTHpQdlYzMmNiLUhPeW1rRzhFVDB0Rlh5aXlsdXJZWE1lTS1wM2xDUDh5VWpLcVluN1k0WWxlbmEwV0xjVXlCaWFzc1RYY214VGtJZ0RzUThydEF6R09PSWRKUFBZaml6cTJYVFNONnlycVdmcHpFMnd4d0QxcEo0RzBrbnN5NDVTMThoSHJBZE9YYWQ3ei12UlRucnZBZnBiVVhPWFdrNDJ0QVYtYWpNcW9MTm82ZW1mMnI2S3c4d21LWk5kZ1BBeU1qNEhmMXByTXVyOHFhcGt5Q0FLNE9yYy1pLXRT?oc=5",
-      "publicado_em": "2027-01-02T08:00:00Z"
-    },
-    {
-      "titulo": "IA: «Não podemos deixar apenas aos algoritmos e aos sistemas autónomos a tomada de decisão sobre os conflitos internacionais» – José Fontes",
-      "resumo": "",
-      "fonte": "Agencia Ecclesia",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTjZ6SGV1R2JyNS1HZW1wVU5mTGUtYnJJZjdHa3VuNS0zdFhrNGhnWWhETTltQzFYc3pvWkV0a3Vwb21jVFQxTVB2bnRqZmZISTZ3U1dRNlJGT25hWWdEcVJhbW1WWG1TdWlEdG5kUFhacnpVZTRqSmdWS01qQXNiNHJJLXA0cElFZUQ1cU9BRUx2ekZLMUE4SXNwN2J5ZjZCQmlCZEF1SDJXc0liR2t0S25Kc0VDc0ZxTVVvdmJpTGF0bjlfalR2enRqZGIwZV9HT25admNNT2RwcEdrbkxnOVVFMndaWWZ4enc4Z1RqQ09CMkdfNzBnbGxTRGw2TjQ?oc=5",
-      "publicado_em": "2027-01-02T07:00:00Z"
-    },
-    {
-      "titulo": "Selic pode cair a 12% em 2027, mas governo precisa fazer ‘dever de casa’ no fiscal, vê Asset 1",
-      "resumo": "",
-      "fonte": "Estadão",
-      "tags": [
-        "SELIC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNaVNtUmtEQ2JKcWpiWlZ2TXB2MzZ5VXhSbnJZZmlHLXVEc05hSWFtQXBEXzJTb1hCWHpTS1FwWDdKeHZiMDlhVVE1RUcteThpV3E4Q3RqMU9heS0wWWhFWHBmcHp0MFZEaGFvY3dTQi1jMTF5ZjNUT2lLZElWVzZYUnR2UFl5aW1rOXB2S1F3UnkzVDY0TFl1NnRQdXVhM015OG91V0RzSzFGd0ZNdDJWbjZDQjd5SjRjaTdnOV9IMEdnTUpUVVVDTmFZdWd1c05pdVpwUjBCN3ppNHVsWGoxTEFRUlpub3dDbVN3RnJmdw?oc=5",
-      "publicado_em": "2027-01-02T05:58:09Z"
-    },
-    {
-      "titulo": "Quase 50% das empresas estão complacentes em relação à IA: quem é o responsável?",
-      "resumo": "",
-      "fonte": "Vietnam.vn",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWFh6dEdyaEJVSGJNaGhibVR6U1NUdlZaMTBubUxyOU5BVXZLalNrZkFOQnJPRDNWbHdDTW9HUTRYSDA4QmU0bFR4SGhTc0xROVl4c0dvWVZ5enZHOFlKY0lfaW15cHBuQXNaYzJFR0wyX2dwZEhJS3JEVV9aVlBlNG9kUmktSDB1?oc=5",
-      "publicado_em": "2027-01-02T05:31:37Z"
-    },
-    {
-      "titulo": "Cuba não tem ticker: onde o mercado financeiro precifica o risco do conflito",
-      "resumo": "",
-      "fonte": "Estadão",
-      "tags": [
-        "MERCADO"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOWYwZklvRVc1WjRrVmFGbGdRbVVhV1FnaGpLcXhISzJLZlgzT2EzSDBqdUl4YldoZUpaYXBGQ2lDWjA5NEJjbnlKOEt0dm5MZDNrWGJrMEtibEpzdk00SWpwWVRmX3RMY2FKcFFTbm50SEVSZzNCMjNJQ0tIN3RWTjB4NjkxWDBtWTBMMTRoMWUteTFYVmREMTBpS0x5cVNhSTIwQmgyZGpkME9qT2E2bVZqZDd4SVNrNi10QjdEMEJycWlxTk9JYzZaaHFHWV9yZTJsTmNiNA?oc=5",
-      "publicado_em": "2027-01-02T05:20:50Z"
     }
   ]
 }
