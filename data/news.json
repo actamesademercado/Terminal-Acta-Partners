@@ -1,6 +1,16 @@
 {
-  "atualizado_em": "2027-01-02T06:30:09Z",
+  "atualizado_em": "2027-01-02T07:30:32Z",
   "noticias": [
+    {
+      "titulo": "Selic pode cair a 12% em 2027, mas governo precisa fazer ‘dever de casa’ no fiscal, vê Asset 1",
+      "resumo": "",
+      "fonte": "Estadão",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNaVNtUmtEQ2JKcWpiWlZ2TXB2MzZ5VXhSbnJZZmlHLXVEc05hSWFtQXBEXzJTb1hCWHpTS1FwWDdKeHZiMDlhVVE1RUcteThpV3E4Q3RqMU9heS0wWWhFWHBmcHp0MFZEaGFvY3dTQi1jMTF5ZjNUT2lLZElWVzZYUnR2UFl5aW1rOXB2S1F3UnkzVDY0TFl1NnRQdXVhM015OG91V0RzSzFGd0ZNdDJWbjZDQjd5SjRjaTdnOV9IMEdnTUpUVVVDTmFZdWd1c05pdVpwUjBCN3ppNHVsWGoxTEFRUlpub3dDbVN3RnJmdw?oc=5",
+      "publicado_em": "2027-01-02T05:58:09Z"
+    },
     {
       "titulo": "Quase 50% das empresas estão complacentes em relação à IA: quem é o responsável?",
       "resumo": "",
@@ -100,6 +110,16 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbllnT0RMVG9EcVJlakc4N3lVZF92ZlNNSS1OWG9MSTB6aXdleWJDN3hLY0RPSW9vdGhKazlkSndMU2JmajlyWE9nUnE3SWg3YmJsNlpnX1E5UjZlUVFVWWQ4Rm5rbkJ4VmxPck1ZTWRlVU5MNHRSS0lsVFhtNHZyYnNVMmRwQ1R5dW8wdTlRNENEdWpjNGI0MllpdjFQZUtHQWxTa0U1WGpwTVNXaXZPVmVUMUpFeG1yc1pGMlZn?oc=5",
       "publicado_em": "2027-01-02T01:10:00Z"
+    },
+    {
+      "titulo": "Xbox e o impacto da IA superinteligente nos games em 2027",
+      "resumo": "",
+      "fonte": "Última Ficha",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBHWHNfNV9pTXhuYUUwNWtZZ2k2X3M0Z01mYnFBbml5X2xVR2NGb0xFNWNxNzBqMlIyWXYyc2hLcGxYY0RBazNhYUpmUzlGLW8zdm9aVzAzYklNUEh5R0J6TFJqcDlyTlVzNVdEMjhPNXNJSE42T1pZ?oc=5",
+      "publicado_em": "2027-01-02T00:55:30Z"
     },
     {
       "titulo": "EUA cobram pressa na troca de criptografia por avanço da inteligência artificial",
@@ -230,16 +250,6 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRDY0WkREYnY5UXotaHViT1V3LTlJOGJycWRUZ3Bic1lsYkRNTHZmVW5Rd2NLUVd4OHFLSnRUajF0Y2poVnlnQ0hvLUxibGdfckdjMzFGNTdaVmxiVlBXS3hSSzhUbWFiblcxM0I2bGxaVUtSTTlEUXQta2RGdHE4QVFkMGxDT1o0dFFFMzNHZTFtenVpMzFsQnBfaURVRFpkLTBFT1NsMHBVbzA5NklJcDZkSi03NUNoSGU0c1k2a3lUdw?oc=5",
       "publicado_em": "2027-01-01T21:57:29Z"
-    },
-    {
-      "titulo": "Selic pode cair a 12% em 2027, mas governo precisa fazer ‘dever de casa’ no fiscal, vê Asset 1",
-      "resumo": "",
-      "fonte": "Estadão",
-      "tags": [
-        "SELIC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNaVNtUmtEQ2JKcWpiWlZ2TXB2MzZ5VXhSbnJZZmlHLXVEc05hSWFtQXBEXzJTb1hCWHpTS1FwWDdKeHZiMDlhVVE1RUcteThpV3E4Q3RqMU9heS0wWWhFWHBmcHp0MFZEaGFvY3dTQi1jMTF5ZjNUT2lLZElWVzZYUnR2UFl5aW1rOXB2S1F3UnkzVDY0TFl1NnRQdXVhM015OG91V0RzSzFGd0ZNdDJWbjZDQjd5SjRjaTdnOV9IMEdnTUpUVVVDTmFZdWd1c05pdVpwUjBCN3ppNHVsWGoxTEFRUlpub3dDbVN3RnJmdw?oc=5",
-      "publicado_em": "2027-01-01T21:44:01Z"
     },
     {
       "titulo": "Áudios e vídeos falsos: veja como jovens estão caindo em golpes com inteligência artificial",
@@ -490,17 +500,6 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZTFsMFV3dW16YmN4YzlqX2xJb2FQUDNfMGt4UUZ2YzZHbW9CdDJlVExrRXVva0RBdnhaeVFjRklBdDNWOS13dkxlUWFNQnNaNFhjUGhybTgtNHp2RVNVUkFNY3p5dkZoZVpMNFROZWZyNXE5NXFLblRvbWNlN1k2MmdwamhIclVMVWRB?oc=5",
       "publicado_em": "2027-01-01T16:37:00Z"
-    },
-    {
-      "titulo": "Mercado: B3 reabre segunda com Focus e IPCA no radar Bolsa ficou fechada no dia 31 e no feriado desta sexta (1º) e volta na segunda (4), às 10h; janeiro tem IPCA no dia 12 e reuniões do Copom e do Fed nos dias 26 e 27",
-      "resumo": "",
-      "fonte": "Portal Terra da Luz",
-      "tags": [
-        "MERCADO",
-        "SELIC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUEF6YnEzbFFEeGpzWlBCbEVLOWhuQS1zTENPYWtPeEs3LTMyNXZ5cWpiRkZWTG5pTVIwYjhPdGp4el9yUDdnXzdNaEdvcGQwWW56ZGM3MlFXNGk5NE5WcDk0cE9ZZ25fN1lvUDVXTkc4ZmZOSlFucnNGTUJrVnV4cFFmQWhtQl82aEJodjJydGk0eDl5bC16Q0dMdk5nVGN6V1VGeg?oc=5",
-      "publicado_em": "2027-01-01T16:35:40Z"
     }
   ]
 }
