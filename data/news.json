@@ -1,6 +1,36 @@
 {
-  "atualizado_em": "2027-01-02T17:54:22Z",
+  "atualizado_em": "2027-01-02T18:25:25Z",
   "noticias": [
+    {
+      "titulo": "Petróleo supera US$ 100 em mercado paralelo após ataques ao Irã",
+      "resumo": "",
+      "fonte": "VEJA",
+      "tags": [
+        "MERCADO"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRVI3QlkyOTNXcG03UmVrREhFZm50OENHbmRpeHVkUlYtbURZUjJtNUdDU25lMWppblBaYmhteXZMSWI3ME1HSlZfeGJTSFEzRndKQ1FacmlDWHhLbW9CR3FpdnFiVWJNWWhFX2Uyc21nTjJZcWtmZ2tiS3Jib0d5YVpiMjUyWEk0dk5yaUQwRWtJYnk2NnhXMGhuUy1nMHM?oc=5",
+      "publicado_em": "2027-01-02T18:00:58Z"
+    },
+    {
+      "titulo": "IA em 2027? \"Maior desafio que a nossa espécie alguma vez enfrentou\"",
+      "resumo": "",
+      "fonte": "Notícias ao Minuto",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZ1hyUTJuUXBfOHVQU0daa2hvUGxFS2VOeVdCdEU3QjZfaEdzTXdSYUJDUWRoZmZiLUtMSHlSX0gwdXJJcGNGZUdsNHFsdTNVV3RzZkpJM3NZYnMyWXcyN1VEZkIwbWJKXzY4T0RfWHY1UU92a3VmeEtTSlYzN3lURVctSm8tYjBuM1BDejdGRUNuS2ZYZ19kNHRUWEw4VzR0aU9FVFJPWnVNNFlpeG5Ddw?oc=5",
+      "publicado_em": "2027-01-02T18:00:00Z"
+    },
+    {
+      "titulo": "França à beira do abismo: quando a urna vira a calculadora dos juros",
+      "resumo": "",
+      "fonte": "pravdapt.com",
+      "tags": [
+        "MERCADO"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDVzlnRWVaalBLMEdmOHZPa1lHbHJ1VU1uVEY5TTJTd0NxZkFOX2Rvei1Lc29WYjdiUlplN3NrMGJDaEh4WDdvb0JaMG9YUE1wMTd4eFh1eTdoV1VEZXlScThmM1JTdVpBNTAyTVl3?oc=5",
+      "publicado_em": "2027-01-02T17:54:00Z"
+    },
     {
       "titulo": "Rendimento negativo no Tesouro Direto nem sempre é perda",
       "resumo": "",
@@ -20,6 +50,26 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcUxIaHpsOVpLMVRzSy1jRmQ4VzhtNDNKMmp3Wl9GYVFzY0tmdVNvNzVBVlRDaWl6X2JscTQzMlNhajd6T0F2NTVzc1laR1BmdUxKSjV2czdNRnBuNmcxU1lRYVg4TmR0WHNzdkJZSUZSMTE4T0x3TElhcm9YMGR0TTl0cnQ2LVZqeWFKLWVLdzZlMV93?oc=5",
       "publicado_em": "2027-01-02T17:25:08Z"
+    },
+    {
+      "titulo": "Tesouro Direto: título que chegou a subir 25% em 2026",
+      "resumo": "",
+      "fonte": "NCNews",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaVZQbkdFWGFNTEM2dGh1RTVZR0wwMVNVR0ZhQVFLVnE0ZGxGUkpyNUlqT2Y4RkV6d3VZOW5YNmZVY0k0YTdFY0pNWXdxaU8xaVFNUENyS0FvNEVRaXZBNVhIMUJQZWdXb3BQd19jdUNMRU9kR2g3Y1F0dlZRVlVwMA?oc=5",
+      "publicado_em": "2027-01-02T17:25:08Z"
+    },
+    {
+      "titulo": "IA e pensamento crítico: o que os estudos dizem e como usar a tecnologia",
+      "resumo": "",
+      "fonte": "www.guairanews.com",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMnozZWJxUWpManUwNzdmNkhfcFc2cW9rRTYycUdCcWowWXFnd3phVkEwT0ptUlRXeXFyR1Fpc09FeldIek1nZjVvTnc3dUYtMWt3UFlWN294dXJPSEtyMnFrTEg2QXVwaVhkMHk2OXRuTlRHNVZFLVhpZkhsU3ZxX0tnTHNHMXE3YmJLV3VfbUxSQXI0YjRBN0M5NjdEc2xlN0UyNHZ3bW5Qdw?oc=5",
+      "publicado_em": "2027-01-02T16:26:45Z"
     },
     {
       "titulo": "China propõe nova lei de IA que permite retaliar contra restrições impostas por outros países",
@@ -105,7 +155,7 @@
     {
       "titulo": "OpenAI libera agentes de IA sem metas fixas e avança em 3 problemas",
       "resumo": "",
-      "fonte": "www.ativovirtual.com.br",
+      "fonte": "ativovirtual.com.br",
       "tags": [
         "IA"
       ],
@@ -131,6 +181,16 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdGowemdUdldULTBzaklFN0xlVFpia2ZPY0NHV0owakpVVVdETDEyNlAtS1p1SDN6RlRMd2hMR2FOZG5Xd24wSzZjQ0N1M24tWi02NTZscUNmSmhGVFF0a0g3a0hESlZMbEFIUjF4anRuMmhrM2NJaXVzMUxWeXhaWWMxdGdUV2dzMmZPRjd6MEk0Ykc4cEI4UE83ZTRXN3BsbTdGSVBZSGRwY1NyWHV0UFlJbDFlYVU5OHc?oc=5",
       "publicado_em": "2027-01-02T14:08:27Z"
+    },
+    {
+      "titulo": "Kaspersky indica cenário de cenário de cibersegurança e IA em 2027 - IT Forum",
+      "resumo": "",
+      "fonte": "IT Forum",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wUURUX21FekEyRWJ2OG1GanVQekQyaVU4MEhfN3ZnaE5VMmZFRHUxSVpTa1F2WnFvOENpUExSaDI1MjIzbnRmWXRmcERYNVVreUg2VnlvQ004b3JxejV0SFJ0UmpiX0hnVFE0dEd2dFlMbVI1bFdxTF8zZUVod9IBgwFBVV95cUxNN2FGSUl1OFhwSVR5SG5BeFpfU1BzaV9tZDdBSjkyNHRrckFOd0YwNHVpVldKbEVneEJLSzAtVzNTRHh1Y3JMbmJkdTJxOVBNVmw4NzFXdDlBcTh0d2FwQldSM1VCaFJPUjU3bUtrejRyYlZDTDJWY3RXeUYtQWVBcGdIMA?oc=5",
+      "publicado_em": "2027-01-02T14:01:25Z"
     },
     {
       "titulo": "Bitcoin tem queda inédita de 14,6% na dificuldade de mineração",
@@ -393,6 +453,16 @@
       "publicado_em": "2027-01-02T11:19:00Z"
     },
     {
+      "titulo": "A inteligência artificial aperfeiçoa o discurso, mas não é capaz de sustentar a reputação",
+      "resumo": "",
+      "fonte": "IT Forum",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5EMjlqM0hCVF84T0VsM1dZZVpJSTlrOFZjR2tmMEJ1NlFSZm5JaUg1X3ZKM3FVSmtGZk4yWlh2Ry03Wk9JRGhDT1JsdVp3YWhaOF84U0F2RTFlSGF6b2ZKZ2hySFBBSHhhd1pRSmZjRXNxQdIBd0FVX3lxTE9zdlF1QWZaSi00MTdQNEl5aVdtcWszWU1DNnRYQjYzWWpuY0VDYTJuamR1T293Z0pLVjI4YTUwT21aQkViUFNWamNTUHZPRFBlR2ZxMjcyZEhHU2hKLTNRRlViNVFQWjFlOHFoMWcxSmNDTHNUMmhF?oc=5",
+      "publicado_em": "2027-01-02T11:09:12Z"
+    },
+    {
       "titulo": "IFB oferece cursos de Libras, música e mercado financeiro em Ceilândia; inscrições até 15 de janeiro",
       "resumo": "",
       "fonte": "Site GLP4",
@@ -423,16 +493,6 @@
       "publicado_em": "2027-01-02T11:03:59Z"
     },
     {
-      "titulo": "Lula 4: quais são os principais desafios econômicos?",
-      "resumo": "",
-      "fonte": "BPMoney",
-      "tags": [
-        "MERCADO"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPN2NicTNDOC0zNVZleGl4SEdYeEFhNnJiUHN5Tm9XV1YyWG0xX3NxTTZ6R3E0NlU1X0EzaFpMYnpwMmNwYl9oUXMzbFhhZUdVWWxIcFlpQTRkLThQa0JtZThEMUJjejV4S21MZVpiSEVzc2xXN2l1TEtZUGpBc21vYTNhVS1RSFlIa1R3SkVTNDBDLTQ?oc=5",
-      "publicado_em": "2027-01-02T11:00:00Z"
-    },
-    {
       "titulo": "Do ônibus à BMW blindada: como o polonês Jaroslaw Piasecki construiu um um negócio de mobilidade de luxo no Brasil",
       "resumo": "",
       "fonte": "Seu Dinheiro",
@@ -441,66 +501,6 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQR0hLaTFEMklZMXpWdnU1UXd2NlZGOU5ibGZ6cllkMG51NWtqMW9jMFRmYmhtQUkwbUdTbmp3UzlHcnA2NlZSNUJWcE5uT1RkRDMycmp2SW9vVWhiWWd0ZXh6NFd4ekFzSmNMSGR2UnpHWnV1UHFnODJQTmRLSUxWeVMybV9nX3JRMmZYU1hwekgwbG50aVJjd3JrMVRYY1RmNDdyTXhjN3B2LVppN0dPR1JmQXQwNWw3SlJ2a0d5bkwwS2JOcFpyd3Q2dFc1MEh1WjFfWjN1YkRGYWYyTDczbXh5SElWQXZQSzFkVjlFYVprQUZ4?oc=5",
       "publicado_em": "2027-01-02T11:00:00Z"
-    },
-    {
-      "titulo": "Fiz um app com IA. Como colocá-lo no ar?",
-      "resumo": "",
-      "fonte": "Canaltech",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBkNlZuMkFaWndGRFY3cnN4djRYZ1VGSDRacEQ1cHdHOXZjS2ZFTTcxakU2ajhLdGpEWFpEU1A3WVB1QnVNZGN2SVVPdXFPdHVwc2lJU1BFcXpYUXpNel9CakRQZ01NX0JjbFRiUVhuVEtFUC1jNnlMUg?oc=5",
-      "publicado_em": "2027-01-02T11:00:00Z"
-    },
-    {
-      "titulo": "Portugueses adotaram mais depressa IA do que as empresas",
-      "resumo": "",
-      "fonte": "CNN Portugal",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYUlpekltc0lIeDdZNFUxZkxJWE5JSF9QU2Z5ZXp1VkpRcWdmZzRTMXZMNnU1aDBhcU1PejR0cVBmaVVNbmh2c2FDT2luOEZlWG1oU0pfQUlTdEJmU2RmbGUyTFlDNEFRRW1seldSSWwzT3kteW1fcENLblMtVHJOa0ZCYjFwQzZ3RTNhUWowTDI5ODk1aTdGMDFQY0R4bzZROERmVmFMS1VndnZRZ0RQMUZpeDVraHRZaWxJUmRnLWY1UmdJTWpzQks2QVZpRmcwaDd1SndnaGU5ODFVb1p4T3Q4c2s5YVpZMUMw?oc=5",
-      "publicado_em": "2027-01-02T10:19:14Z"
-    },
-    {
-      "titulo": "Portugueses adotaram mais depresa IA do que as empresas",
-      "resumo": "",
-      "fonte": "Notícias ao Minuto",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeUVJc1doSjlBUUpwc0pzZGw3RnZITmhzamQ0SzlZMHNGOE9Yd2wyM3V0RWJNRFo4TXVwUk1mMUozeUdBdVQ1LW1PMllydE9OVWFObFA2YndiZTlxVWI3ZFNxalF0TFg3alZ2RFM5R2ppY2R0NzNlaFNZeUNxYUhCOWZ6dGx3dXNtUW04bHdVSEkzM1pnNEdQU204VTUzRWx6VkRKOXBzcTlVYTY2?oc=5",
-      "publicado_em": "2027-01-02T09:53:00Z"
-    },
-    {
-      "titulo": "China apresenta projeto da primeira lei geral de inteligência artificial",
-      "resumo": "",
-      "fonte": "O Cafezinho",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPU3YwdU5XLWtxVFNrOGJMQ21hVVZXX013aFdyNVFtaFE1ei1jQ0d2djhmbkpJS1JBOVVUVUhNZnZGdU45VkhDSVc3d3B1bTQxOWZCSElJLXlaWW14TVdIY1JTT3YwdVVPYkI3NVhEWmM1dzhBN3JrX2d4RXBOSHAwT0x2ZFoxRll1RFExaUZGMEFQVk0wd3Rtcy1yWEhvaEJNZjNJQ0l5MkVydWlicncxV9IBtgFBVV95cUxPckJOeXRFbl93N1pmY3J1VTYtM3NPTEEzZkM0XzhQZ3E4VG9VLXRib181elVJRHByOE5OTHVzdjVCWjZnTnYxR2JtclBwUnVYX3FySV9LY0tNS1BuMHZWZWp6bkpPX1FHNXJva3V2cExwNDRCb3dCa1pLQndzYU0wTzFJbmJVQzJEUmltVWhTbGcyaFdMbFFlMkhVRVJBV0VSaU51Wm9lWC1uSUpNRXYyRktERXkwQQ?oc=5",
-      "publicado_em": "2027-01-02T09:30:00Z"
-    },
-    {
-      "titulo": "Saiba as tendências para investir certo e não perder dinheiro em 2027",
-      "resumo": "",
-      "fonte": "A Tribuna",
-      "tags": [
-        "SELIC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMUx4dFJ5TzdzVTJFaHBHd2pjQ0NfUWlLeEFPdFd4c3RoM01zS19zMmViQ3Nod3JDa2VyWXg0cG9ENDdOZG5odUpjdWZpUU5GaFd2N3pzNzBCSXNrbzhKeUM1eTdzWlNXZEtsN2dZQVZUQU9OcFR6VTAzV19xTERVWGI2ZnR4WVY3b296LUlfOVluWlVSaVdsTjBtZWhYcFdxOU5yN1R3bUxManRzVkl5WjFxMFFfTERmTENCR284Q0tTZWRYSllERA?oc=5",
-      "publicado_em": "2027-01-02T09:26:00Z"
-    },
-    {
-      "titulo": "Gemini Live Duplex: como a IA consegue conversar enquanto observa o que acontece ao redor",
-      "resumo": "",
-      "fonte": "Times Brasil | CNBC",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYmI1Z0lPN3BmOGVfS2VzY1FsMDRranBIa09BeVpMTlZncUVOekVjMFBUVGdTbHltajVvV3k5X0dpeVNIWmFfaHVENWhpcWNiWnR1dXhZZEVYSnBEOVNCVDRfLVRSMFAxTUFFem5yRGtPVE5IXzdLYnlMMjBidklHNTNTeWE1MDNZR2lHSG5XbGJnSkRNVEZxQ2NndTJwdVpvRkVGQUhGX19veXlIbDlKclcxRjdhc1g2ai1mcXA1TlhTaG9UYWgtQk5xMlluUQ?oc=5",
-      "publicado_em": "2027-01-02T09:15:00Z"
     }
   ]
 }
