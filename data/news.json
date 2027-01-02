@@ -1,6 +1,56 @@
 {
-  "atualizado_em": "2027-01-02T08:31:40Z",
+  "atualizado_em": "2027-01-02T09:26:35Z",
   "noticias": [
+    {
+      "titulo": "Gemini Live Duplex: como a IA consegue conversar enquanto observa o que acontece ao redor",
+      "resumo": "",
+      "fonte": "Times Brasil | CNBC",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYmI1Z0lPN3BmOGVfS2VzY1FsMDRranBIa09BeVpMTlZncUVOekVjMFBUVGdTbHltajVvV3k5X0dpeVNIWmFfaHVENWhpcWNiWnR1dXhZZEVYSnBEOVNCVDRfLVRSMFAxTUFFem5yRGtPVE5IXzdLYnlMMjBidklHNTNTeWE1MDNZR2lHSG5XbGJnSkRNVEZxQ2NndTJwdVpvRkVGQUhGX19veXlIbDlKclcxRjdhc1g2ai1mcXA1TlhTaG9UYWgtQk5xMlluUQ?oc=5",
+      "publicado_em": "2027-01-02T09:15:00Z"
+    },
+    {
+      "titulo": "Engineering Brasil mapeia avanço de IA no turismo com 43% de adesão em reservas e viagens",
+      "resumo": "",
+      "fonte": "Brasil Inovador",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVzBGNWtZaVpGR0FhVnJaT0xkR2JVREtldkt0eVZ0OHNmN2NmZDd6X2JaNE1TRkxDdEs0YWZMZHgxdTFzRjJaMmZxM2pDRHFjdEJXTkpoeVZLWmNJMVhuTEt0WFlFbUJ1ekU1cEtJY19LcGlrSlNJd2dINmZ0djRCSHp6Y2VzRlU4SFpuQ1NaLXZadGp6ZGhILXZiQWRmd2xzNVFzMEN5QWpMTUZrRFEyLTB2cjNOcFM3b05F?oc=5",
+      "publicado_em": "2027-01-02T09:10:09Z"
+    },
+    {
+      "titulo": "Brasil deixa o topo dos juros reais sem cortar a Selic",
+      "resumo": "",
+      "fonte": "BNT - Boca no Trombone",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZkYwZXNTMmZjV1ZYSE53SFVzU3oyLWpHVU1NSVpzSk1ZbDdFNXdpWlNtN2FURUdhU3lVdkVnOHprUjQwT3lTMkFfaTZwWTQtUXJ2STR5ektsS3ctbm1nSzJYeV9XdWRkZWstb0VpRUE5dVZrd29Bc0V6M1BiME9RQ25B?oc=5",
+      "publicado_em": "2027-01-02T09:04:00Z"
+    },
+    {
+      "titulo": "Alta de juros nos países ricos dificulta queda da Selic em 2027",
+      "resumo": "",
+      "fonte": "Poder360",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRTNoRU5CYkxBUXFjZ1VURDFCSnVSSjNyT2pOdHBqWElEWEVBVDZFQ3dSYnpMVzlidEttbGFhR3htVU9FT2Exa2FRcVpjS2hlc3JRQTRiS2E1Nk51cFh5UzNnTnhLWnB4NENlSDdJRnRscm9RQnVBY1BhTEpBOGlEa1JvYVdlS3pVUzRmT3UtckszTk9ZbkJiYktySmhpSjFxRS1wQmhQdDZYaFk?oc=5",
+      "publicado_em": "2027-01-02T09:02:13Z"
+    },
+    {
+      "titulo": "Órbi ICT lança laboratório de IA para ecossistema de inovação de BH",
+      "resumo": "",
+      "fonte": "Diário do Comércio",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeU9zcmhtOTlRSU5nVGozdlNiUVVqOE92YnJ5Z2lxOXVfT2tCNzBDclRIQXYyTnJMSVRLMWk0ZWxZZHF1VXlvTGdRNzFZWFdYbl9YQTRiREZIRTRiS1JmQVRsX2s0NE4yU3BBelRqRFZKWXJYbUItM2hCLVpWY1ZEenVLNjBtMmlNRmdFa0U2UQ?oc=5",
+      "publicado_em": "2027-01-02T08:45:00Z"
+    },
     {
       "titulo": "Por que o Brasil deixou o topo dos maiores juros reais do mundo sem cortar a Selic?",
       "resumo": "",
@@ -322,6 +372,16 @@
       "publicado_em": "2027-01-01T20:36:25Z"
     },
     {
+      "titulo": "Ranking dos investimentos em 2026: poupança bate o Ibovespa e CDI lidera; veja a conta",
+      "resumo": "",
+      "fonte": "melhorinvestimento.net",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9kR25MUEQ1dElwRUNYem03c25hZ29OVFBJQlcxQXc1SlVXc3BxSmpNMUhndVppYzZOMEVHT0Y1UXhJUzhVODJlV01BNmJ6eUF4T0s3ZEpKdjlaekU3OG1rRERWQWxkT2JqX29EdkZNZExkMFFjbHEzRHNR?oc=5",
+      "publicado_em": "2027-01-01T20:04:47Z"
+    },
+    {
       "titulo": "Falência pode zerar o capital de quem investe em ações",
       "resumo": "",
       "fonte": "SpaceMoney",
@@ -440,66 +500,6 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQTFjZDNyWURRc1JUQVI1LVpUSTZ2Z0R6OFlkNS1LZ1J2Z3ZVWnUzOVg5YmxVdnFFZWpWcTlBTjZUVDExSDNhRWZldkZIcHRteUJCcV9MVVo3ekxUT1ZsUFNDTlZ4enVpdV9XMDl4QjBuVEtqRXBPcTZjdVNFUFRYbkhVbmgyWkExRnpVUHdrd25FLWpUYm5XOA?oc=5",
       "publicado_em": "2027-01-01T18:44:41Z"
-    },
-    {
-      "titulo": "Economia global e El Niño desafiam o mercado de grãos em 2027",
-      "resumo": "",
-      "fonte": "Jornal O Celeiro",
-      "tags": [
-        "MERCADO"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVk1nQ2llaGdYT1M3N0JsZV9EWlJoQVVjN1UzQ3g5b0hORi10dF9DdzZUckRtcHVwbjZQRGZwWTJiVTJQTUZRYTRIdFBJM2Q5MDItYllodjZRTFJhMEthaGc2UlNhME92aFZwY2UyaEJSeVM3TEk4OXpESUJYLUhZZmQ1MXZFbVhqT3ZPZXcxdmVrMERCRWJ5cFhUVjR2eUJZ?oc=5",
-      "publicado_em": "2027-01-01T18:14:33Z"
-    },
-    {
-      "titulo": "EUA exigem comunicação rápida de falhas em IA",
-      "resumo": "",
-      "fonte": "Vero Notícias",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNczR6SUZsMkV4S19YVEtCR2xIZXRrQ1VSNy02NUtqeHFmTi1PVUNFVzFHbUF6alF2WHVnMVQ2WUFBeEdDNWQ5dTdBbnZrZTFYVWh0d3dfVTBJaUJkaXhOWnNnU0U0LU9ia3dDVzZ3MUMtSFpYS2tCUmNja3JZenFjVWJvQ2g0Smc?oc=5",
-      "publicado_em": "2027-01-01T18:10:00Z"
-    },
-    {
-      "titulo": "Nova York estreia regras de segurança para IA com prazos curtos",
-      "resumo": "",
-      "fonte": "SpaceMoney",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMTVMNHl1RkJqdnJZOWhUY1V4QjhhUzJFQnFiNGwyZzJpRkUwZjgwR3RKMTRlYUthbDctMzc5djNJUjI3SWI2Ulh6bEJIeThlWVUtV1pOZ1RNQTJhME9iaTg0eGNMSnIwcG1qOUYzS0ZFODhqLUZUZ2VCZEtiRTB2N3BMVF91QQ?oc=5",
-      "publicado_em": "2027-01-01T17:53:57Z"
-    },
-    {
-      "titulo": "China quer poder desligar e até destruir IA de alto risco",
-      "resumo": "",
-      "fonte": "SpaceMoney",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9fclJIWFV0YXBkeC0yMXFXZC1oMHJ0ZDk0TXVhU2UtMHdBakdtLURONzA1SEVJdHRQVWd5T0RzVHFJUmtXVjNWU0xwdlJCWlZaWWlWQ0lwLVZnRnpfdl9qS2lfQkN2YU9xb2JGSzdWY1NyRzZlUTJnVVhwMUpFQQ?oc=5",
-      "publicado_em": "2027-01-01T17:41:00Z"
-    },
-    {
-      "titulo": "Custos empresariais em 2027 mudam com aluguel, salários e novas regras fiscais",
-      "resumo": "",
-      "fonte": "Economic News Brasil",
-      "tags": [
-        "MERCADO"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5hczZNcHRyLVlMNGRHSDRIc1dyRmRrdEs4Mi0xYlVadWxhWnE0dmx0aXNxRFh6ZWJ3aFFFOW1weVJEdm96LW90ekVKSWRyaUQ2dFR1cUJYUktOS002THgyZkJ2ejc4a0tRbTVhekNwaG83SlBaTXdBZ29kcTdiUQ?oc=5",
-      "publicado_em": "2027-01-01T17:30:00Z"
-    },
-    {
-      "titulo": "Deep tech nos EUA, as 10 empresas para acompanhar em 2027",
-      "resumo": "",
-      "fonte": "Pasquale Pillitteri",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4bGo4TnFaaHdRQmZ4OE5vdlNiUm45Z01VTnhwUnB0bklWbllfZzZIaEJMelo1bThuSGtSM2xka1ZPQVFmUV9CWHh0TmZNNlBDR3BLemZoQUFMRVdQcFdhVXBoS0EtMF9vVV9iaFB5MmZmeU5UTGVMbjlHYmZaUzQ?oc=5",
-      "publicado_em": "2027-01-01T17:08:32Z"
     }
   ]
 }
