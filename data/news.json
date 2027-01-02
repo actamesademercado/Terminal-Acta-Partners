@@ -1,6 +1,36 @@
 {
-  "atualizado_em": "2027-01-02T20:23:18Z",
+  "atualizado_em": "2027-01-02T20:58:14Z",
   "noticias": [
+    {
+      "titulo": "PETKIT na CES 2027: IA para o cuidado de gatos e cães",
+      "resumo": "",
+      "fonte": "Com limão",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90SmVDSG5rWER1ZGpRMVI1RFZBSDZiWVJ3bHpFZVRnT09ZVTZWQWcxeXhDMmZzcF9sQ3FGQnJCNmJTSUVQWXdySmd3UjdlMmNmby1zbVpQb2xWU3V1SUxfek5vdEFHbnUwTkd5T2FYcVM4TU1maDN3U2xIWQ?oc=5",
+      "publicado_em": "2027-01-02T20:49:16Z"
+    },
+    {
+      "titulo": "Óculos com IA reduzem tempo de laudos periciais em MT",
+      "resumo": "",
+      "fonte": "MidiaNews",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTTJDNlpCUmlCcHRmR2s2UnVvZkVvU3Q0bkswbFJsTkItb2JSN2Eteng1UGU5T1l5b0Z2RUJnY3lRaGNDSkJrelRKcXBVOFF1U1ZGMnRWVmoyRWZoYVFsNnRESThyX2k1Uy1DdVZxc1V3ZVRRc04tNmh4WGw0dXZ5enFJQjB3aVVuX2Ffa0twMmJ2Xzd3b3oxYWNtbktDY2RO?oc=5",
+      "publicado_em": "2027-01-02T20:40:00Z"
+    },
+    {
+      "titulo": "Conflito no Oriente Médio acende alerta para economia brasileira em 2027",
+      "resumo": "",
+      "fonte": "www.plantaobrasil.net",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxON0lqaXdxMTNVY290Z1dRNWF2bFVxc3l0QVNiZDB1RU52U0tBcnJWV2dsSFh0N1dxa2V1SW5wcXZmNGpGbmw0c2ZuMEtyY25kbmNaT3p5ZFh5RHRVTjM3S0c0MFI4cFFtemtYOUc0dGJnN0VILWhkZWUwUzROOU9WYVcxRHFqTFA5SjJoOGJlbTFBMy1DUE10VEcwdHFIRVF5RFExbGpWb08waThUdFdWemxrU1hySlBKc1E?oc=5",
+      "publicado_em": "2027-01-02T20:24:54Z"
+    },
     {
       "titulo": "De X para X+IA: a HUNRE molda a nova geração de profissionais na era da inteligência artificial.",
       "resumo": "",
@@ -41,6 +71,16 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQNmRLUFpnN0xTdUMyYzUxMGM0ZjJ0Sy1IWXRIMWd4SjRESHNnQ1lWTS1MWTZIMXNvYm56ai1kTEJGcUZfYk5ZQUhmaFRfREE5QUVGWVdnb29BTHp2YmZlSzJMVGNNeVZFbEJxMHBybkc2MEdKYjUyU2xnOWtxcVZUd3BYbnNTU2VSQkMtLVdtZ1Y3MUo3ZGtKMDNGMVdFWDBMU1JNbU5wTE45elJIZXZBZUdyWlJ4aFkxMUp4OGxqUHdFbmJQMGQ4SHowNlBOZWFyRVZxQkF0YWV1NUtscE1XbFQ1NG1ZTkMxMXk1aFo3Vm1NbUNMTURxTzBB?oc=5",
       "publicado_em": "2027-01-02T19:48:00Z"
+    },
+    {
+      "titulo": "Selic pode cair a 12% em 2027, mas governo precisa fazer ‘dever de casa’ no fiscal, vê Asset 1",
+      "resumo": "",
+      "fonte": "Estadão",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNaVNtUmtEQ2JKcWpiWlZ2TXB2MzZ5VXhSbnJZZmlHLXVEc05hSWFtQXBEXzJTb1hCWHpTS1FwWDdKeHZiMDlhVVE1RUcteThpV3E4Q3RqMU9heS0wWWhFWHBmcHp0MFZEaGFvY3dTQi1jMTF5ZjNUT2lLZElWVzZYUnR2UFl5aW1rOXB2S1F3UnkzVDY0TFl1NnRQdXVhM015OG91V0RzSzFGd0ZNdDJWbjZDQjd5SjRjaTdnOV9IMEdnTUpUVVVDTmFZdWd1c05pdVpwUjBCN3ppNHVsWGoxTEFRUlpub3dDbVN3RnJmdw?oc=5",
+      "publicado_em": "2027-01-02T19:06:09Z"
     },
     {
       "titulo": "Williamson estima avanço de 1.000 a 1 milhão de vezes na matemática da IA",
@@ -334,6 +374,16 @@
       "publicado_em": "2027-01-02T14:00:00Z"
     },
     {
+      "titulo": "Bruxelas quer mudar as regras que permitem treinar a IA",
+      "resumo": "",
+      "fonte": "MaisTecnologia",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaGhUalBpWDVRNmNabTdKOUtXVmwtVnlJZ0VpbW9HaHhzdDlVRk9UVjVqZWs2V0tNVzM5ZTI3V21DUXRWWUc4a0M3VDVFQnRZdm1XX09BLU9EMTJFWlFUV0JWSENFbEtZVGppeDNkalhMM1haM1h6OV9RX0dUaTdHcXVnTlVOeWFEWEhPSkJ6WkM?oc=5",
+      "publicado_em": "2027-01-02T13:41:38Z"
+    },
+    {
       "titulo": "Lula 4 e as bets do cassino financeiro, por Luís Nassif",
       "resumo": "",
       "fonte": "Jornal GGN",
@@ -382,16 +432,6 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcld6WU1iOXZRUm9rTmZUb0U3bnI3aENsVE5UWHh1VXBoSURKWEZpaW1nNFlacW8zT2EyNVZzbFBnQWEtcEt5dVg1Rk5GdTA4elJNYW9DMkxKN3k4SkM5NFY4aDBLak5tUHpfSXlFemFLQl8zZ1lfMWhDaXhWbF9EQWczWGZtZlhsN2sxblR3?oc=5",
       "publicado_em": "2027-01-02T13:00:00Z"
-    },
-    {
-      "titulo": "Bruxelas quer mudar as regras que permitem treinar a IA",
-      "resumo": "",
-      "fonte": "MaisTecnologia",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaGhUalBpWDVRNmNabTdKOUtXVmwtVnlJZ0VpbW9HaHhzdDlVRk9UVjVqZWs2V0tNVzM5ZTI3V21DUXRWWUc4a0M3VDVFQnRZdm1XX09BLU9EMTJFWlFUV0JWSENFbEtZVGppeDNkalhMM1haM1h6OV9RX0dUaTdHcXVnTlVOeWFEWEhPSkJ6WkM?oc=5",
-      "publicado_em": "2027-01-02T12:33:45Z"
     },
     {
       "titulo": "Cotação do dólar hoje: PTAX mais recente é de R$ 5,6768, com mercado fechado",
@@ -462,46 +502,6 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdEdIOUYwOHRRS0gyOTdMWDl0RzR5YXFfcEdZMEE0S19ZN0RFbXhSQ2xwSG9qS2FDVkR3c3hBeEpBbzV6NDlnWkdPYUNYT2FJQlQ3clpHbnRsbUh6Vnpzc0dhREFCT3FDYmRqT2YzaUVsUmt2aEdER1NoYXFtY3FsUm1EbllHbzJxT25RRG1aUGFyZw?oc=5",
       "publicado_em": "2027-01-02T12:03:13Z"
-    },
-    {
-      "titulo": "Tecnologia e inteligência artificial devem devolver tempo ao médico e elevar a precisão diagnóstica",
-      "resumo": "",
-      "fonte": "Saúde Digital News",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWTNiR2tzaThVNFpHS2k0b2RKSVNjb1BsNUFQa0hKb2R0NUN6TUx3dVdCR0FoS0NZc2J1OGI3QXdZSjBkUFV1QjVTSVpwZk5WVElQbFBTMS1TT0FkaHBzNXdWaXpxbjZXcF9kWmk2X3pWUEFVZm83eFE3N2RpZFJodHhnSEx3QWFZQjJsQ2F3eUUtVElPdF9heDZmUGVvbU94Y0Q2ZW92dHNXaUt4ZjNvSjYxQkdlVTIwc1dwY0tDd3VuTGZ0SXJUQ2w1NXdXcXZkYjNjdXBnSWk2aGc?oc=5",
-      "publicado_em": "2027-01-02T12:00:40Z"
-    },
-    {
-      "titulo": "95% das empresas brasileiras planejam adotar IA Agêntica, mas enfrentam desafios de Governança",
-      "resumo": "",
-      "fonte": "Inforchannel",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOV09kV1dCZXgySXAtNVBTU1VkZ2FLU3dtcHpOYkhrcnNBVGt2RXpaZmV0ZDUzRUxVZkc0NUJjM2dPc3hkR3NoTW84T2M2YjktWXk0UGRYNnhZUElQa3p5WnZHcHhpSzhFaUpHUF9qaEpUeVNHOXlkQkw0dklaVWdINGd4aUloZzB0eDVQa3FoaWUzMFpoa3V4Vk8wck1HM0o5MTd5bE1BeWZzMnlzeFJ1ZFZVeU1Rdi1UYXJXSF94bmRSSHVGY2FvYnVlSTI?oc=5",
-      "publicado_em": "2027-01-02T12:00:24Z"
-    },
-    {
-      "titulo": "As gerações perdidas da IA",
-      "resumo": "",
-      "fonte": "Valor Econômico",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5LMzk5ZWs2MmdybDYzZGQ1NUp4V3A3V29JUTlvREZTX2h3SVBIRkdFNTl0bnJ2Nlgwck91YXlFUk54WWxodlpoakdXbTRrVDFiaVE1ZUpzMGxzUTAxdzRGRTBWWUhzQ3hXeFctYkJreHY1TUI5Z0xocFVaMNIBigFBVV95cUxNcWphUzZ5akpwb0JJR2tOSlN4N2pmWFZERDZNcTRWMW5HdmkwQWxqUTJOeXlsOEl5NVJvU0ZvY215ZDVjZWdfVzIwV2ZwZmk3Um1peGUyODFHZThwVXZVY0dlc09fYkRVQ3Brb185YjJ0X0RQT1ZXNlFoNEZncmtyTi1iWGtnbFR3Vnc?oc=5",
-      "publicado_em": "2027-01-02T12:00:00Z"
-    },
-    {
-      "titulo": "Transações de varejo baseadas em dados criam a base para um centro financeiro internacional.",
-      "resumo": "",
-      "fonte": "Vietnam.vn",
-      "tags": [
-        "MERCADO"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPT0FlNkFVYkZ5dHNBV2JJVjI3enJoN3dzWWFNRmRmSWVUQXl3Z3BaYkxSSFJPR3Y1RkRDMnFfdnpKbWRXSlItd0xhVUZOTC14LVZnYmZsOTYzcTRfX19JUWdNUFgzVG1IWWI3QzR4UmQ5TVg4bkNHNkRnQmtPV0trTXMtY2VrcDJFc2dMZDlZMkVianAxNXM3TFlpc0xKc0ZlR2hvTEo0OS0yOTV0c2c?oc=5",
-      "publicado_em": "2027-01-02T11:51:40Z"
     }
   ]
 }
