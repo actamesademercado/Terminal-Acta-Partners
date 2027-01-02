@@ -1,6 +1,36 @@
 {
-  "atualizado_em": "2027-01-01T23:56:35Z",
+  "atualizado_em": "2027-01-02T00:34:52Z",
   "noticias": [
+    {
+      "titulo": "EUA cobram pressa na troca de criptografia por avanço da inteligência artificial",
+      "resumo": "",
+      "fonte": "cadernomercado.com.br",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVlE1QkFHWUNKM0RmSTdjZERsUmNReVJEVXZNM0dET19PZU4zc0hxTlNuMzNTbVgzWGUxZ0EyTEpVVVJVLVlXeDQ0ZjdfSW9KakpaODYzWXZLUmNUek40ODQwQ3JBeFc0VnNUWHRoZExCdm5hSTlHWEJHN1EwVVZuTXFGXzNyZ2x5a3hoQll1bWRGOE9XOGhGTk80RkxSTmZtdi11Qk5OcnpKbHR3YlRpbzBOd2NzMWRPNnVQdDFmTHNpSnRiMXFDSDVB?oc=5",
+      "publicado_em": "2027-01-02T00:11:01Z"
+    },
+    {
+      "titulo": "Gastos em inteligência artificial farão cinco big techs superarem S&P 500",
+      "resumo": "",
+      "fonte": "cadernomercado.com.br",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZFZ4VHl6VFBPTktKN2s3emJEeGtybmdNWEVNXzVCcTl2OFh3NUQ0REFnTXpZREtVOFZtN25wZkliM1htRHNzSlR4T3VrWFBoZm03SUljXy0xNVBLbFAwMUpsOS1pS21uUVhJTVdRdHJ5ZUhvZjdiZjIwb2lVblFyS3ZFS05JbDNERkxyZmpwMjh2ZWZaRUtjZHVPSG9wVk5sNklMNDdocWhLN0libXdsdmtPcnNqaDRpaVdDS0ZMUEZkOVU?oc=5",
+      "publicado_em": "2027-01-02T00:10:32Z"
+    },
+    {
+      "titulo": "Ibovespa teve alta média de 4,80% em janeiro no período",
+      "resumo": "",
+      "fonte": "SpaceMoney",
+      "tags": [
+        "MERCADO"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNS2FSUkp3YS0tbEt1TnhZMTlwT25CS3lwUVA4ZGIzSFpIQ2YzZGV4RnlKc0lfWnFhd3hXQXdCRlVhYlJ3enNJQklwRzdtX3Bfd2dMUWhiazh5X3Zueng3WEJoQXZDTG1SR3dhcnBmcmFqNlV5SXhvQ21tZHpzVmNnREROQQ?oc=5",
+      "publicado_em": "2027-01-01T23:42:00Z"
+    },
     {
       "titulo": "Pulse Mais e Clear IT formam 80 jovens em inteligência artificial",
       "resumo": "",
@@ -199,7 +229,7 @@
         "IA"
       ],
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQTF1Uk0yNUVyY0hPQjVkUE9idFNWWHIyQmMyb0E5UFZqbTRTWWZ1azJaenNDZlNmSjNTazIwMUcwRkRCaG5Kem5HdmhON25XcF96Y0dacVJvdEFyc2doYk5hZ1NockpQazkzYkY3azJaVlJGY2dUbzhLWDBzN3ZHaktXdnNxRDdfQnVOeENydDVvQmRVdFYxd2lR?oc=5",
-      "publicado_em": "2027-01-01T19:18:45Z"
+      "publicado_em": "2027-01-01T19:19:52Z"
     },
     {
       "titulo": "Quais tecnologias foram melhoradas no ano passado e quais ainda precisam de conserto em 2027?",
@@ -230,6 +260,16 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVnRpWTRidUJ0MHloN1k2OEpZY2N6WGpfd0lCVHBXWEhlcVJNa0k4M29LeWtjYUZBUkZJQlNnZFlEd3BTR19heENYVnRRZzRMSHZPcE1SSmVPSHI0cDZuSnZlWnEyNjJJQmxPaG0zNVQ2b2FLekREV2tWa1B2OEMzTGU3aXM3cGJmcGtMcXRQc3Y?oc=5",
       "publicado_em": "2027-01-01T18:54:05Z"
+    },
+    {
+      "titulo": "Dólar e Bovespa encerram 2026 com altas acima de 4% em ano de volatilidade",
+      "resumo": "",
+      "fonte": "Diário do Grande ABC",
+      "tags": [
+        "MERCADO"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWHJKRXZWR2F0bEUxdDY4QlgxcnRLX1hYNWlzaUR0NDRSMWNpNlUyVzBhVlRaSFlKampPbGxPRVF5b0FFNF9Od2ZldW1sS0t2R24tcDFpTTJISXFhTnpac1VfMk4tQm9STGZncy1BUXViT3hkWU9SWUlzaFh5ejNyNEZQV3ptQzl0NGlUaWlRSVlqdlNHQWFhOGg1NzNwd3pQYXFMdkJhRW80VjlwSU1Vd0Vlc1g?oc=5",
+      "publicado_em": "2027-01-01T18:53:00Z"
     },
     {
       "titulo": "Bitcoin cai quase 45% em 2026 e mercado de criptomoedas fecha ano em baixa",
@@ -461,46 +501,6 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdHJpd3F3R3ZLRUhJZDhWcmJiTnlXUFhmbXhQYVNVaEFPdTdIVTdDOXhTbGVaSUhzOUFOU0VTZmhOMVZ4SFBUYVBUa2ZCLXY3QUluV3hyTGxnZXNjR1c2OGxwUHlFZUs4TGtScTFhaG1EWXYzQzc2VXAtNXZqOURUQzFreXdkUDVJbnEybTV5V1pPZlg3b2RxSEZVbFA2LTNVQmd5WUhIV1NlV2NGcjdJT1hyWUo1bTNRM2JuZERGbk9sQQ?oc=5",
       "publicado_em": "2027-01-01T15:02:23Z"
-    },
-    {
-      "titulo": "Brasil terá mais um ano de juros altos, com menor crescimento econômico em 2027",
-      "resumo": "",
-      "fonte": "NSC Total",
-      "tags": [
-        "SELIC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUTAxRFk5bHhjR2huSUx1SVhTeC16V1hXbEJRdGZlRzNTV2FPTUZ1ejB5OERhOVB1N2sxN0N4V0RVaml0WTRwZlNQOFlIWm5rNzBoOHFENGE3Wld4SG5vNVdCSUZRYzVTRWlfNEhaV01WLU8xTW5lS3EyMXFZdDBwcVJqMnJfZEZILTRPTWttNWxXMS1mZmIxMFhwQmlkNE1rb2RKNXNuVm5DTk1UUlZ5SEhFbFZISUdtYVpOR0xtalVMYjRSLWV5Q0RiMA?oc=5",
-      "publicado_em": "2027-01-01T15:00:00Z"
-    },
-    {
-      "titulo": "“Na última semana de 2026, ganharam as manchetes as declarações de Alexandr Wang, diretor de inteligência artificial da Meta, referindo-se aos seres humanos, ele próprio incluso, como “retardados”. Depois, pediu desculpas. Ironicamente, Wang encerro",
-      "resumo": "",
-      "fonte": "Instagram",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tNjhpWENMamlDbmZJdHpGWFJUenNuaEE2NWRINkRzOEdWUG1YX3k1Z3pJcFRzUURJVkswVGdyN0E2aS1aY3pjd21RNFBGRW9hOFE?oc=5",
-      "publicado_em": "2027-01-01T14:54:11Z"
-    },
-    {
-      "titulo": "2027 é o ano para a IA mostrar a que veio",
-      "resumo": "",
-      "fonte": "Fast Company Brasil",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPM1VrOFFaSVMwTkRJVUlNTGI1Q3NfNVRiMS0zb2lqWTh4R1IzUEdndW11Rk1mLVNydjBVR1BMSXJZOEo2dlNBTnNIb29KSlF1cVJOMjhEMFRhQjBjYkpmRFVYOHJPUEZURVp4aDlUTWJuLWNNVDJPZjJ3Q05xTl8wdg?oc=5",
-      "publicado_em": "2027-01-01T14:49:51Z"
-    },
-    {
-      "titulo": "Veja tendências para agro, energia, farma, tecnologia e bancos em 2027, segundo 5 especialistas",
-      "resumo": "",
-      "fonte": "Jornal de Brasília",
-      "tags": [
-        "SELIC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWXhEbWtJMlFQRlNlNC1FdXpYWVB5blVjUkRiRjJ4STFYRk1RODg3YUFqN0t3dnpfV2otVjBybTQ1bWw5NVdaZ3RxNy1OeHZZdGpfY1JDM0d1b3hGSDFrTVdldWpwZXFoNDJQMXVERkt1YXRHckJYaDRGVWpFNFQtYjhoVWhwS0p6dXlHRTZJRk9ycWIwb1poUUVZWmc2eXBwd2hrMG05dkNZb094UFhXcXFVdTVlU0U5YmlkbjF3SEhFZllkX0g4RmVUWlFZYXNZVDRvVFpQZF9sZw?oc=5",
-      "publicado_em": "2027-01-01T14:38:24Z"
     }
   ]
 }
