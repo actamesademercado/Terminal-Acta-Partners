@@ -1,6 +1,36 @@
 {
-  "atualizado_em": "2027-01-02T11:56:05Z",
+  "atualizado_em": "2027-01-02T12:29:25Z",
   "noticias": [
+    {
+      "titulo": "BB Seguridade (BBSE3) pode cair a R$ 19? O risco por trás dos dividendos de 12%",
+      "resumo": "",
+      "fonte": "O Petróleo",
+      "tags": [
+        "MERCADO"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPS0I3Y21zQTV1YWQzdHNhV1BrS2haRDdHd0FDMHY2NDBxVGt1V3ZLZUlzN2w5TTgzNm5HaEEyTUE2cU9FemlwX2hfcWhoV1NSM1FwaFFXVVZSeWY1M0luWWl6dnhSVFJ6ejRhWHYzYWVXMVdrMHpnVVIybVZYN3ZSY2JpSWdQcElHaEFSVlhiWloxYXBuWXMyck1SbkZvXy1iVHc?oc=5",
+      "publicado_em": "2027-01-02T12:18:07Z"
+    },
+    {
+      "titulo": "Mega da Virada: quanto R$ 129 milhões podem render por mês?",
+      "resumo": "",
+      "fonte": "Guia do Investidor",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdEdIOUYwOHRRS0gyOTdMWDl0RzR5YXFfcEdZMEE0S19ZN0RFbXhSQ2xwSG9qS2FDVkR3c3hBeEpBbzV6NDlnWkdPYUNYT2FJQlQ3clpHbnRsbUh6Vnpzc0dhREFCT3FDYmRqT2YzaUVsUmt2aEdER1NoYXFtY3FsUm1EbllHbzJxT25RRG1aUGFyZw?oc=5",
+      "publicado_em": "2027-01-02T12:03:13Z"
+    },
+    {
+      "titulo": "Tecnologia e inteligência artificial devem devolver tempo ao médico e elevar a precisão diagnóstica",
+      "resumo": "",
+      "fonte": "Saúde Digital News",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWTNiR2tzaThVNFpHS2k0b2RKSVNjb1BsNUFQa0hKb2R0NUN6TUx3dVdCR0FoS0NZc2J1OGI3QXdZSjBkUFV1QjVTSVpwZk5WVElQbFBTMS1TT0FkaHBzNXdWaXpxbjZXcF9kWmk2X3pWUEFVZm83eFE3N2RpZFJodHhnSEx3QWFZQjJsQ2F3eUUtVElPdF9heDZmUGVvbU94Y0Q2ZW92dHNXaUt4ZjNvSjYxQkdlVTIwc1dwY0tDd3VuTGZ0SXJUQ2w1NXdXcXZkYjNjdXBnSWk2aGc?oc=5",
+      "publicado_em": "2027-01-02T12:00:40Z"
+    },
     {
       "titulo": "Mercado espera inflação de 2,30% de dezembro de 2026 a fevereiro de 2027",
       "resumo": "",
@@ -332,6 +362,16 @@
       "publicado_em": "2027-01-02T02:00:53Z"
     },
     {
+      "titulo": "Nova regra contábil muda balanço das empresas a partir de janeiro",
+      "resumo": "",
+      "fonte": "TV Sim Brasil",
+      "tags": [
+        "MERCADO"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWkUzbndteV9ZemN4UXZ3dzBPRjBKamg3eDBkWjYzQlhheFlCYWVLV3l1VFd3SFE3NkEwUjFIUUk3b3JYV1JIMzFSamFwVUV5WFI2S1ZMOEhYcENPTUo4VlkxSG5yX1F0cE0wZHNtOU1LeXlGRGZDaGxpMVhhSHN3MXliWmh4LXdacXMxS2FYTHF4YWNvOVFvVE8tbTM5bjZYdlhpUFRkeFdueUhaSmFKS25DeHYzU2hrOVE?oc=5",
+      "publicado_em": "2027-01-02T01:15:00Z"
+    },
+    {
       "titulo": "Só 3% dos economistas preveem queda de empregos pela IA em 2027",
       "resumo": "",
       "fonte": "TV Sim Brasil",
@@ -442,7 +482,7 @@
       "publicado_em": "2027-01-01T23:00:00Z"
     },
     {
-      "titulo": "Venda da CSN Cimentos depende de aprvações e o entrave que mantém a operacão de CSN Cimentos em aberto",
+      "titulo": "Venda da CSN Cimentos depende de aprovações regulatórias e mantém a operação em aberto",
       "resumo": "",
       "fonte": "Crusoé",
       "tags": [
@@ -452,54 +492,14 @@
       "publicado_em": "2027-01-01T22:38:00Z"
     },
     {
-      "titulo": "Hakeem Jeffries, futuro chefe da Câmara dos EUA, pede pausa na IA",
+      "titulo": "Venda da CSN Cimentos depende de aprvações e o entrave que mantém a operacão de CSN Cimentos em aberto",
       "resumo": "",
-      "fonte": "TV Sim Brasil",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdllXRENYNmtra09LWTZLb3Q4RXRFbnlZaUczS0Q0ZXFlX2lwclFPTTJzLUx1UGtCZngtcmhCMFFzc2taNDBsN1p6ajRFLVFJLUp2QUw2emV6cUE1b2JRc3NhNndsZEt2MUh0NjFEc3ZzZHlMcGwxaW9GMl81eWcwcG52NmJtWlBtMUxiT0wybVRIeldXMTZlcGVGUFlmaHBsejAzQm50eFhYMzI5cjNmTk9UOWJ3UlNO?oc=5",
-      "publicado_em": "2027-01-01T22:17:35Z"
-    },
-    {
-      "titulo": "Google cria barreiras para impedir que Gemini seja usado para quebrar sistemas de criptografia",
-      "resumo": "",
-      "fonte": "Times Brasil | CNBC",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQQlhXZktveE5ZNmVOdlhXVkp6Q1dGWXZlUWtRZTNJemxVOGVoTmpDRWpqd2ZSVVZwLV9hUExuaHdNbDJoa0ZEamZLYUpOaUVmazhRTTdUYk1ZN1U0M2R6Tm5NR2ZXNlFPS0VnNG1qTXlIUU14N3Y4bXRQV19TTlpfLUFUY3FXVGRtblBfc3YxSUZoODVsSDdCTXJHcFljbW9rZElmREFJSGctY0tTNUt4WDBmZmdEb3NoOEJRd2JkM1E0TzMtQU03dmJIdzBOUV9LYklLT3d6aU5FMVFjUEREdGVKYU8xODlmTnNvWmdlejhVTGJKd2tn?oc=5",
-      "publicado_em": "2027-01-01T22:00:00Z"
-    },
-    {
-      "titulo": "EDITORIAL | Ministérios a granel – “A escolha de mais de 40 ministérios na Esplanada mostra que o PT segue fiel à sua fórmula mágica de resolver os problemas do País por meio da criação de repartições públicas, expediente que tem a inegável virtude de",
-      "resumo": "",
-      "fonte": "Instagram",
+      "fonte": "Crusoé",
       "tags": [
         "MERCADO"
       ],
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRRUJ5ZmdNaE1fT1hPbGY2TU9VLWw3dUZFSTRiSGZKLUZ1VGtVcTNpN0VJeXdBR01oTmhSLXFla2dnMEY4a05yNjZFekhiNk53Wnc?oc=5",
-      "publicado_em": "2027-01-01T21:59:43Z"
-    },
-    {
-      "titulo": "Anthropic se desculpa por compartilhar dados de conversas e de localização do Claude",
-      "resumo": "",
-      "fonte": "Bloomberg Línea Brasil",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRDY0WkREYnY5UXotaHViT1V3LTlJOGJycWRUZ3Bic1lsYkRNTHZmVW5Rd2NLUVd4OHFLSnRUajF0Y2poVnlnQ0hvLUxibGdfckdjMzFGNTdaVmxiVlBXS3hSSzhUbWFiblcxM0I2bGxaVUtSTTlEUXQta2RGdHE4QVFkMGxDT1o0dFFFMzNHZTFtenVpMzFsQnBfaURVRFpkLTBFT1NsMHBVbzA5NklJcDZkSi03NUNoSGU0c1k2a3lUdw?oc=5",
-      "publicado_em": "2027-01-01T21:57:29Z"
-    },
-    {
-      "titulo": "Áudios e vídeos falsos: veja como jovens estão caindo em golpes com inteligência artificial",
-      "resumo": "",
-      "fonte": "Aratu On",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaFNacFJpRTBmb3hwSkV3elRtQWFrM29hUjRkb2J1a01TRzJTVGlEX3ZwUDlJVWVvbEg4T1hsOTZ4ZUF6VkVoNlYtN01aQ19GTjFhTWlBQnNWQjNGeGlqZnBoSGVkZjRwUWIzVXNBTmNyN3lGUWhhY1Zla0cxVmJheWR5amRHNzVyVGhaeGZpLXNPejdWdUxlVW5xQUtvSU5jbFRPcUhDMUZjY2Z5N1pKLTUyRkVCMWlNZHRUME0wYThhVTA?oc=5",
-      "publicado_em": "2027-01-01T21:35:09Z"
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1vSGhBb2FhZTZXcGJUeXhSb2dDemd0alEyNUR5TGdTTkZ5dlo0Ykt2Q2QwLTY4VEpYY0t0NEdFWGFTR21XcEdUdlJpQVNfcXNDY1ZPQzV5LUV2dXRscUVubmlfNjk3UFJONVRrSTV5RHo2YVNBZENvTA?oc=5",
+      "publicado_em": "2027-01-01T22:38:00Z"
     }
   ]
 }
