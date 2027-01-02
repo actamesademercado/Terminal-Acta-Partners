@@ -1,6 +1,37 @@
 {
-  "atualizado_em": "2027-01-02T19:57:07Z",
+  "atualizado_em": "2027-01-02T20:23:18Z",
   "noticias": [
+    {
+      "titulo": "De X para X+IA: a HUNRE molda a nova geração de profissionais na era da inteligência artificial.",
+      "resumo": "",
+      "fonte": "Vietnam.vn",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbDVHWjR5VWttR2thYXNOVjZvaF9OellYOW9uU2hwWW5GVzlhQ2p6ZEwtaG52ejRPSkQyVWJwQVZRRUxNX0d1VEl0VHFjNDIzbUFxbkZ3b21BQllKclFJYUZYTDlhSGZlaXJld3hud2FmVXdJN0szcUJOemtRaHhsMUF4ZjZWdGhGNTcwZHppeldHMURqRHF1LXNEOHpqQ1ZLVk1UUXRmWXRZNzV4?oc=5",
+      "publicado_em": "2027-01-02T20:18:43Z"
+    },
+    {
+      "titulo": "Da mensalidade dos presos à Faria Lima: como o PCC construiu seu poder financeiro",
+      "resumo": "",
+      "fonte": "Brasil Paralelo",
+      "tags": [
+        "MERCADO"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcnRIQkFwbWE5d0k0eG1XZjl2WnFSLUVYMWVTTkRvS1hnY1VKN1JOeGJwR2FRNHZYLU0xR3ZpclVwNGRqVHZqeDFPOVlkYnlTeXN0alJmd0NGMUxuVks3TFJucnhkd0hXbTlUcVRZS01zRmtSOHItNHJUeE1IcXZYRTE2Q3ZUeXhvd0JISQ?oc=5",
+      "publicado_em": "2027-01-02T20:10:16Z"
+    },
+    {
+      "titulo": "Retrospectiva 2026 do mercado: o que mexeu com Ibovespa, dólar e Selic mês a mês",
+      "resumo": "",
+      "fonte": "melhorinvestimento.net",
+      "tags": [
+        "MERCADO",
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMUtwUi1KUWZRYlF2T1JfelhhZ0Izalc3X2MybnVleVEzY1NyZWg1ZEYyR1hMRmNLaThpaFo2N2J3c0RCRmlTZTdVU3ZacFF0WE5FTDJBTWpxRkNPRUFDWklpelBZRG1fV1dUYW9tb2RfbnlGbGFMdDNwbUtlQXFqejFnMA?oc=5",
+      "publicado_em": "2027-01-02T20:06:20Z"
+    },
     {
       "titulo": "Enquanto Arnaldo Cezar Coelho apitava jogos de futebol, seu irmão construía uma fortuna hoje estimada em R$ 5,1 bilhões",
       "resumo": "",
@@ -60,6 +91,16 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaXRoVEY1a3pVeDJTSVRLUXdlY2stVmI3UEc4VVN4RHZRTlZub0RwYndoSnRSTnp5eGMwSzZ4SE92RzlaRW16MUVyODY2cnhVOVJxeVI5ZWpnNzVBb0F4VzhLbFQ1cVJDa21lY1N0RzJmbEVKSVBxUC12TmRKRWpPcmJwYS0ybWJacXI0QnA5VUFPOE5IMkl3QWs4UFZ0Yi1CSWczYzBkTS1TTHFiVkpCTFZ5NNIBuAFBVV95cUxNZkFLdERIOHlOSGp5X2xzeHRtRGhZSDFNQjB3U2wyNkUyNWZabXA1T1V3Q2w1dFlESzVwS2xnTDEwZjdXR1NNcl9rbzBjNXota0J4QU9NSUVvSUZyNmdGazREZWU5UUtGcGZ4amhKYXdweWM3LVN1Tnd5UVU5Q2Jqc2Z3S3JFdzBvRjFvSEsxWDhETUZoakpEdzV6b2pCU3NlQXNLMi1IMWpYX1BnbXkxQ3E0c2ZWOVlk?oc=5",
       "publicado_em": "2027-01-02T18:32:00Z"
+    },
+    {
+      "titulo": "PME industrial soma R$ 112.225 no Ano 1 com energia livre ACL, Tema 69 e fim do CIAP 48×",
+      "resumo": "",
+      "fonte": "PIRANOT",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV1Y0UHNSSXQ5V1JCTUFlVi0tazZZZGF5a0tETU9zS1NEYlMtV2h4RmlhUFJGVFFpd3NRNDlfcTlkVzcxampabnlwSC1DeFF0VUxiSmc3WFhoNmhKbXFLMmN5SllNTFpwYVphajByRHlPS21DZ0hSUWhjZ3FMRzdRaVJVcFVZNkFxQWZvRG5IRGJaSEpaWTZTTDBvNA?oc=5",
+      "publicado_em": "2027-01-02T18:15:23Z"
     },
     {
       "titulo": "Petróleo supera US$ 100 em mercado paralelo após ataques ao Irã",
@@ -223,6 +264,16 @@
       "publicado_em": "2027-01-02T14:37:00Z"
     },
     {
+      "titulo": "Escalada militar no Oriente Médio faz mercado prever petróleo a US$ 100",
+      "resumo": "",
+      "fonte": "Plantão Brasil",
+      "tags": [
+        "MERCADO"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQm1VbEJsX3NfakVTVENQaExPVGxFWUlwM2FpakNvOGRFQnZWVmJnUXpsOEJselpDZDUxV0pzQlhlWkdlMjJHTjFCNWZ0SWR1TDY3Zm1Jem8yNDVNUXc5SFVLY2U3X3dOYmd4dWhZdjlOZ0UyeWRMM3AxcXRlaHRYWTRqcHV6R3R1TVhFZVhBWVg4d1F0N0tQcVFlbTdjVXh2aDA1STBOVkxhR1doZXJmcWhnQlJFbGs?oc=5",
+      "publicado_em": "2027-01-02T14:34:46Z"
+    },
+    {
       "titulo": "OpenAI libera agentes de IA sem metas fixas e avança em 3 problemas",
       "resumo": "",
       "fonte": "ativovirtual.com.br",
@@ -231,16 +282,6 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWTl6ZkxfRlJIb0FVTi13MmVwSG5wZ09TYXROQ2FIUk4walhKQV9FNVVhUUwwV3N0MmtkM2daTVliZHZpVXJEUEdIT2FDTFBVQ3Uzcm5TbHA0UVh4Q2hYX1AyQVhuMGRsOFQ4SFladlM4aUdwaTdLUUU0Mnd6WWVucWxtQzBBMDNkVUQwYUtSbDYtMG1MbVR2eHJmVHB1SkdyRlRYOHFkZThZNDBydHpVeFBTYmI?oc=5",
       "publicado_em": "2027-01-02T14:32:47Z"
-    },
-    {
-      "titulo": "Escalada militar no Oriente Médio faz mercado prever petróleo a US$ 100",
-      "resumo": "",
-      "fonte": "Plantão Brasil",
-      "tags": [
-        "MERCADO"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQm1VbEJsX3NfakVTVENQaExPVGxFWUlwM2FpakNvOGRFQnZWVmJnUXpsOEJselpDZDUxV0pzQlhlWkdlMjJHTjFCNWZ0SWR1TDY3Zm1Jem8yNDVNUXc5SFVLY2U3X3dOYmd4dWhZdjlOZ0UyeWRMM3AxcXRlaHRYWTRqcHV6R3R1TVhFZVhBWVg4d1F0N0tQcVFlbTdjVXh2aDA1STBOVkxhR1doZXJmcWhnQlJFbGs?oc=5",
-      "publicado_em": "2027-01-02T14:14:55Z"
     },
     {
       "titulo": "Saiba as 7 Medidas Necessárias para Adotar Agentes de IA com Mais Segurança",
@@ -461,46 +502,6 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPT0FlNkFVYkZ5dHNBV2JJVjI3enJoN3dzWWFNRmRmSWVUQXl3Z3BaYkxSSFJPR3Y1RkRDMnFfdnpKbWRXSlItd0xhVUZOTC14LVZnYmZsOTYzcTRfX19JUWdNUFgzVG1IWWI3QzR4UmQ5TVg4bkNHNkRnQmtPV0trTXMtY2VrcDJFc2dMZDlZMkVianAxNXM3TFlpc0xKc0ZlR2hvTEo0OS0yOTV0c2c?oc=5",
       "publicado_em": "2027-01-02T11:51:40Z"
-    },
-    {
-      "titulo": "Mercado espera inflação de 2,30% de dezembro de 2026 a fevereiro de 2027",
-      "resumo": "",
-      "fonte": "A Tribuna",
-      "tags": [
-        "MERCADO"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWVdpYkxrMklVRHJhcDlieDR0bGhYaHAwTWhia0g1N0Ixdjg5WFRldWtMSlYwR2FoZ2JSUUZmeDZxZFNDbURfRVRWNGwwZjhjc2pfZWV0c0VKaFIyeFpKTUxUbGU2WVZYTmVZUlpYc2dvcWR1ZVdXZTRlZHdKS1ZVTkNiVkRST1BtaFZWU2RGd2pVZW42dlpKRURtNE1yN19vSnluMUxnd014MVpsOUtyVjM4eTBMdG84bWY3Q0NkNEJlTm9BMnpEYlRPc2dxZVVx?oc=5",
-      "publicado_em": "2027-01-02T11:33:00Z"
-    },
-    {
-      "titulo": "Lei de IA chinesa blinda código aberto e prevê multa de 10 milhões de yuan",
-      "resumo": "",
-      "fonte": "ativovirtual.com.br",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOS1CbUZrWGhta2xBaWl0cmg5czI5NU5QU3JydkhvZTQtUkt3NnBkRFpVcndsM3JldjlvVmNUT25JOF8tMjlBX1l3clIzQTlFRl9MdnhtQ2k3aFVoVHNkMDZKNkpQRHNpQmtWeXFTem1wcW9OcjRjS3FVUXJ3ZzhGVXlhd1hCSDVWRUp1aF9vbDE1OXVhZ09TR2t0RjBmMHR2UWZ2UDdLYl9GRjVJSUZFbTRnRXZiUFhsX21zTGhR?oc=5",
-      "publicado_em": "2027-01-02T11:32:05Z"
-    },
-    {
-      "titulo": "Pela segunda semana seguida, mercado financeiro reduz a estimativa de inflação para este ano no Brasil",
-      "resumo": "",
-      "fonte": "Jornal O Sul",
-      "tags": [
-        "MERCADO"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQelFzcENRWENVSV9NM2oxWWJkT1V4YS1hWHZ0Mi0wWElSX2NPdGpzNkppSzVRYVEtOHVnSHBDV2F2SnpHS2VlMXR3TjhYOTNJbmJBbXpkWk1sUHVKNkZSbWUteEZEMFFYZVBRRGZHazRvVWRweWR1RkthcnFkQlI5NTZtOTFyazMxeDhuSnV0WUdBUXExMWE2YkEtNlVzQm95RnVEZDVjS05MOHl0bVpYVV9MX25vUVY4UUp5VVhfVDNZWFVMOExXNlRUUTFTT2duSlFKVGNR0gHKAUFVX3lxTE5lSWpET2xacTZfekJTNDE0MHBLamdKd25Ba3RySXJPd1hoeEJiV2R3aURmZTlfbWhaRmJHNzFPRnB6RVZjZk9LRVp6c3MwWUcxcWFGRTNhMUZNSEpCV3NoZE9JQzRDZVBIRVpvUVRxdFdZR2ZEdkVEYk9TX0ZjcG9PbGpCb2tFd2ZNZV9IempSRGxZMHJ4ZkwxWGlFSF9BQ0dRMkhpc2FvLVF5UWZ1QzJxWVNpcURITVNIMjBzQ2Q0c0hMazA0Snp0N0E?oc=5",
-      "publicado_em": "2027-01-02T11:29:45Z"
-    },
-    {
-      "titulo": "Portugueses adotaram IA mais depressa do que as empresas se prepararam",
-      "resumo": "",
-      "fonte": "24 Notícias",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZnhJY1p0UjdneVRrVzFUcDdKOE1YUXZJb2pPcHNNdEhyUHQwaXVNb0pHN3pDaUtNREEwbklQZ3FhMHExRThwZWdjaUZqUnExOTZabkFtMDBuNW16aGNWS21BSHUwRjg3di13Vk9NSGItampFOU1zMDBjRy13WmUxYWwtc1VENWhKN3ZTdVIwNEp6UG5ORXRPVlF6dnEzaXhuM3YzS3lLc1hSVThid09XaHByY0xZeEt2N01oSTZ6MDVYZHgwZllWdmxjZ1lGY25ZY3FLWC1mbF9ZQzBQdzBqZ0VYc2VqZw?oc=5",
-      "publicado_em": "2027-01-02T11:29:43Z"
     }
   ]
 }
