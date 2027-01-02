@@ -1,6 +1,26 @@
 {
-  "atualizado_em": "2027-01-02T09:26:35Z",
+  "atualizado_em": "2027-01-02T10:03:44Z",
   "noticias": [
+    {
+      "titulo": "Portugueses adotaram mais depresa IA do que as empresas",
+      "resumo": "",
+      "fonte": "Notícias ao Minuto",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeUVJc1doSjlBUUpwc0pzZGw3RnZITmhzamQ0SzlZMHNGOE9Yd2wyM3V0RWJNRFo4TXVwUk1mMUozeUdBdVQ1LW1PMllydE9OVWFObFA2YndiZTlxVWI3ZFNxalF0TFg3alZ2RFM5R2ppY2R0NzNlaFNZeUNxYUhCOWZ6dGx3dXNtUW04bHdVSEkzM1pnNEdQU204VTUzRWx6VkRKOXBzcTlVYTY2?oc=5",
+      "publicado_em": "2027-01-02T09:53:00Z"
+    },
+    {
+      "titulo": "China apresenta projeto da primeira lei geral de inteligência artificial",
+      "resumo": "",
+      "fonte": "O Cafezinho",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPU3YwdU5XLWtxVFNrOGJMQ21hVVZXX013aFdyNVFtaFE1ei1jQ0d2djhmbkpJS1JBOVVUVUhNZnZGdU45VkhDSVc3d3B1bTQxOWZCSElJLXlaWW14TVdIY1JTT3YwdVVPYkI3NVhEWmM1dzhBN3JrX2d4RXBOSHAwT0x2ZFoxRll1RFExaUZGMEFQVk0wd3Rtcy1yWEhvaEJNZjNJQ0l5MkVydWlicncxV9IBtgFBVV95cUxPckJOeXRFbl93N1pmY3J1VTYtM3NPTEEzZkM0XzhQZ3E4VG9VLXRib181elVJRHByOE5OTHVzdjVCWjZnTnYxR2JtclBwUnVYX3FySV9LY0tNS1BuMHZWZWp6bkpPX1FHNXJva3V2cExwNDRCb3dCa1pLQndzYU0wTzFJbmJVQzJEUmltVWhTbGcyaFdMbFFlMkhVRVJBV0VSaU51Wm9lWC1uSUpNRXYyRktERXkwQQ?oc=5",
+      "publicado_em": "2027-01-02T09:30:00Z"
+    },
     {
       "titulo": "Gemini Live Duplex: como a IA consegue conversar enquanto observa o que acontece ao redor",
       "resumo": "",
@@ -230,6 +250,16 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNS2FSUkp3YS0tbEt1TnhZMTlwT25CS3lwUVA4ZGIzSFpIQ2YzZGV4RnlKc0lfWnFhd3hXQXdCRlVhYlJ3enNJQklwRzdtX3Bfd2dMUWhiazh5X3Zueng3WEJoQXZDTG1SR3dhcnBmcmFqNlV5SXhvQ21tZHpzVmNnREROQQ?oc=5",
       "publicado_em": "2027-01-01T23:42:00Z"
+    },
+    {
+      "titulo": "Projeto de lei de IA da China une segurança a contramedidas",
+      "resumo": "",
+      "fonte": "remio",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNalpOamxYSktZcXU3TFUzaDJyVUtGekhiYnZyeEhxUGJIeXR4V0tYU2plNHRkdmc2Zjl6NTJKZzRYS1ZUc2ZmcVlUTFlJZ0tVLXhHVkE2bU9EY2FFNUFKNzB4NjlPcW5RTEJSZGpIV0poNTZFTG4wN1FFZ2Vfenp1YWtzLUFQTzg?oc=5",
+      "publicado_em": "2027-01-01T23:17:09Z"
     },
     {
       "titulo": "Segurança financeira na era da IA: Novos desafios para o sistema bancário.",
@@ -470,36 +500,6 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVnRpWTRidUJ0MHloN1k2OEpZY2N6WGpfd0lCVHBXWEhlcVJNa0k4M29LeWtjYUZBUkZJQlNnZFlEd3BTR19heENYVnRRZzRMSHZPcE1SSmVPSHI0cDZuSnZlWnEyNjJJQmxPaG0zNVQ2b2FLekREV2tWa1B2OEMzTGU3aXM3cGJmcGtMcXRQc3Y?oc=5",
       "publicado_em": "2027-01-01T18:54:05Z"
-    },
-    {
-      "titulo": "Dólar e Bovespa encerram 2026 com altas acima de 4% em ano de volatilidade",
-      "resumo": "",
-      "fonte": "Diário do Grande ABC",
-      "tags": [
-        "MERCADO"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWHJKRXZWR2F0bEUxdDY4QlgxcnRLX1hYNWlzaUR0NDRSMWNpNlUyVzBhVlRaSFlKampPbGxPRVF5b0FFNF9Od2ZldW1sS0t2R24tcDFpTTJISXFhTnpac1VfMk4tQm9STGZncy1BUXViT3hkWU9SWUlzaFh5ejNyNEZQV3ptQzl0NGlUaWlRSVlqdlNHQWFhOGg1NzNwd3pQYXFMdkJhRW80VjlwSU1Vd0Vlc1g?oc=5",
-      "publicado_em": "2027-01-01T18:53:00Z"
-    },
-    {
-      "titulo": "Governo inicia 2027 com nova tributação sobre investimentos do agro e setor imobiliário",
-      "resumo": "",
-      "fonte": "Plantão Brasil",
-      "tags": [
-        "MERCADO"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQldFU1UzOG9PcmVvQXYxbUctdnlMX2J2akRqTW9IRVk2TXQ4dHYtcm5ZSUg3cWY5OHpKMGN6OUphRzBJN2pLY0hYUUkwb3lBNUpsalBXLURtN3NyMFV4UmJoWnNoZU1pVTdtVlpGeGI5TVgwYjM2aFhfa2xmNzFBeS0teHAwUUN0RmpFUGZnM1lXQU5tOURLWlYzOWF4R1RCVU1UdHNGRVNxMU8xYk93QmZnS0syVS05UlVFUExxLU14YjBrZTduODlabWR6Zw?oc=5",
-      "publicado_em": "2027-01-01T18:44:42Z"
-    },
-    {
-      "titulo": "Bitcoin cai quase 45% em 2026 e mercado de criptomoedas fecha ano em baixa",
-      "resumo": "",
-      "fonte": "melhorinvestimento.net",
-      "tags": [
-        "MERCADO"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQTFjZDNyWURRc1JUQVI1LVpUSTZ2Z0R6OFlkNS1LZ1J2Z3ZVWnUzOVg5YmxVdnFFZWpWcTlBTjZUVDExSDNhRWZldkZIcHRteUJCcV9MVVo3ekxUT1ZsUFNDTlZ4enVpdV9XMDl4QjBuVEtqRXBPcTZjdVNFUFRYbkhVbmgyWkExRnpVUHdrd25FLWpUYm5XOA?oc=5",
-      "publicado_em": "2027-01-01T18:44:41Z"
     }
   ]
 }
