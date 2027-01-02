@@ -1,6 +1,16 @@
 {
-  "atualizado_em": "2027-01-02T02:35:25Z",
+  "atualizado_em": "2027-01-02T03:34:37Z",
   "noticias": [
+    {
+      "titulo": "Conectando recursos para o desenvolvimento autônomo de IA.",
+      "resumo": "",
+      "fonte": "Vietnam.vn",
+      "tags": [
+        "IA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA1RGNVQWVfaFRDak8wcktyOVVIb00wd0NOTFA1dmxaWEg3SXdkQ2dtcEVVRWptYjVGTk9YZWJLdGdveFBmRVdiSndlQXZYd1VVMzdnQmU1cjBVR2dGR0tBUzd3S0xEbExkUmFjR2YtdnNtdw?oc=5",
+      "publicado_em": "2027-01-02T02:27:49Z"
+    },
     {
       "titulo": "Só 3% dos economistas preveem queda de empregos pela IA em 2027",
       "resumo": "",
@@ -30,6 +40,16 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZFZ4VHl6VFBPTktKN2s3emJEeGtybmdNWEVNXzVCcTl2OFh3NUQ0REFnTXpZREtVOFZtN25wZkliM1htRHNzSlR4T3VrWFBoZm03SUljXy0xNVBLbFAwMUpsOS1pS21uUVhJTVdRdHJ5ZUhvZjdiZjIwb2lVblFyS3ZFS05JbDNERkxyZmpwMjh2ZWZaRUtjZHVPSG9wVk5sNklMNDdocWhLN0libXdsdmtPcnNqaDRpaVdDS0ZMUEZkOVU?oc=5",
       "publicado_em": "2027-01-02T00:10:32Z"
+    },
+    {
+      "titulo": "CDI rende 12,72% em 2026 e supera Ibovespa e poupança",
+      "resumo": "",
+      "fonte": "BNT - Boca no Trombone",
+      "tags": [
+        "SELIC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OVmkxMkJtNV9ycXJSUzk3STJNZDliZTBGbjFWeEJGVEJaT0F3TFFSSC15emE3MzNtMElaWEV1RkVPLXRJRTMzY3BPNjA0aTlzb1hNX1JFcElDaTVTYTVtQk05UHg2R0pVN2dnc04tbm1OS3F0WmhqVHlBZ19UMnc?oc=5",
+      "publicado_em": "2027-01-01T23:55:00Z"
     },
     {
       "titulo": "Ibovespa teve alta média de 4,80% em janeiro no período",
@@ -481,26 +501,6 @@
       ],
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBtZmJzMVE2UmE0ZHpRQzgwYWxUZFlmNXVhcGRUM3hha2RydHFjcmxuazVBQzc5NmZLSGFQa1p2QnYwR2U0WWM0SVI5NEVfV1pmS1JBZzhORm9NWHRGS1AwQ3pZazFpdHBULWpFRjdydjV5alV4TFVhaVBuT0N1QQ?oc=5",
       "publicado_em": "2027-01-01T15:48:57Z"
-    },
-    {
-      "titulo": "Previsão para 2027: Riscos que podem afetar negativamente o mercado financeiro.",
-      "resumo": "",
-      "fonte": "Vietnam.vn",
-      "tags": [
-        "MERCADO"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNczZMcW5LZThLSi1MNFQxeEI5TDcyMHZNNzVoY1NaWmwzWWp1WGtMUldrb2Ridm1IYUJpMTI4bGdjSm1oTmF5ekFvOXRFSzVCNjREeGhWbXE4RGVPTFVJeDdlbmc2MC1EVkhRTjRwZ2N3UTI2S01JQzE1dWhlR09jN05ERGk3LVJUWHlrcUdHczJzTWhGR1lr?oc=5",
-      "publicado_em": "2027-01-01T15:47:55Z"
-    },
-    {
-      "titulo": "US$ 1,2 tri em IA: a aposta que pode custar caro às big techs",
-      "resumo": "",
-      "fonte": "BlockTrends",
-      "tags": [
-        "IA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWGhidTgtY1hQb1NLTDFidFBGM0RkekJOTjRxdjJqQjFuNHJnUUxYM0pQTXZ6MkdqRHpvcTUwZkNER0EyRHVraTNTUHVIYjhXOHVkaTNFSUttd245amVYNXlZTWZjWlB5UU9aQXJrcVBSeUhVU2NERUY3YVFnRjFkcTdEYS1vUzBwZFFOODVuWUVndzgybzE0N1ItajJQQWM?oc=5",
-      "publicado_em": "2027-01-01T15:35:37Z"
     }
   ]
 }
